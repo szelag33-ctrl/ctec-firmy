@@ -1,0 +1,32 @@
+name: Oferty ze stron firm
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['firmy.json', 'zbieracz/**', '.github/workflows/zbieracz.yml']
+permissions:
+  contents: write
+concurrency:
+  group: zbieracz
+  cancel-in-progress: true
+jobs:
+  zbieraj:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-save --no-package-lock playwright@1.56.1 && npx playwright install --with-deps chromium
+      - run: node zbieracz/zbieraj.js
+      - name: Zapisz wynik
+        run: |
+          git config user.name "zbieracz-ofert"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add strony.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Oferty ze stron firm"
+          for i in 1 2 3; do git pull --rebase origin main && git push && exit 0; sleep 5; done; exit 1

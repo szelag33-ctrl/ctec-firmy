@@ -1,0 +1,145 @@
+// Obchodzi publiczne strony kariery firm z firmy.json i zapisuje do strony.json oferty związane z badaniami klinicznymi w Polsce.
+// Zasady: przestrzega robots.txt, przedstawia się, nie omija zabezpieczeń (odmowa = pominięcie), nie wchodzi na portale z ogłoszeniami.
+const fs = require('fs'), path = require('path');
+const { chromium } = require('playwright');
+const ROOT = path.join(__dirname, '..'), UA = 'CTEC-jobs/1.0 (+https://www.ct-ec.eu/jobs/)';
+const TYLKO = process.argv[2] ? new RegExp(process.argv[2], 'i') : null, WYJ = process.argv[3] || path.join(ROOT, 'strony.json');
+const NARAZ = 6, MAX_STRON = 5, MAX_OFERT = 40, NA_FIRME = 150e3, KONIEC = Date.now() + 40 * 60e3, DZIS = new Date().toISOString().slice(0, 10), STARE = 120;
+const ZAKAZ = /(^|\.)(linkedin|pracuj|praca|indeed|jooble|facebook|instagram|youtube|twitter|x|google|olx|goldenline|glassdoor|aplikuj|gowork|rocketjobs|nofluffjobs|justjoin|mp)\.(com|pl|it)$/;
+
+const KLIN = /clinical|\bCRAs?\b|\bCTAs?\b|\bCRC\b|trial|study (start|coord|manag|deliver|assoc)|site (activation|contract|monitor|manag|coord)|start.?up (spec|assoc|manag|lead)|\bSSU\b|regulatory|pharmacovig|drug safety|patient safety|biostat|statistical program|\bSAS\b|\be?TMF\b|\bGCP\b|medical (monitor|writ|advis|affairs|scien)|feasib|epidemiolog|badani\p{L}*[\s-]+klinicz|badacz|badawcz|farmakowigil|rejestracj\p{L}* lek/iu;
+const TRESC = /badani\p{L}*\s+klinicz\p{L}*|clinical (trial|research|stud|operation|development)\p{L}*|\bGCP\b|protoko\p{L}* badania|pharmacovigilance/giu;
+const ROLA = /koordynator|specjalist|asystent|pielęgniar|położn|lekarz|badacz|kierowni|dyrektor|menedżer|menadżer|manager|associate|co-?ordinator|specialist|scientist|monitor\b|\bCRA\b|\bCTA\b|\bCRC\b|analyst|analityk|director|\blead\b|\bhead\b|physician|nurse|programmer|programist|developer|engineer|inżynier|writer|statisti|statysty|officer|expert|ekspert|staż|intern\b|internship|trainee|technik|technician|laborant|diagnost|administrator|assistant|advis|doradc|rejestrator|recepcjon|farmaceut|pharmacist|partner|consultant|konsultant|researcher|naukow|biotechnolog|biolog|chemi[ks]|postdoc|adiunkt/iu;
+const NIE = /cookie|polityk|regulamin|rodo|privacy|umów|umawia|rejestracja online|nasi (lekarze|specjaliści)|znajdź lekarza|cennik|poradni|przeczytaj|blog|webinar|konferenc|szkoleni|przetarg|zapytani\p{L}* ofert|employee spotlight|historia|dla (lekarz|pacjent)|case stud|whitepaper|spotkaj|poznaj|meet /iu;
+const KARIERA = /karier|career|oferty.{0,3}pracy|\/praca\b|^praca|rekrutac|recruit|\bjobs?\b|vacanc|open.positions|dołącz|join.(us|our)|pracuj.z|work.with.us|zatrudni|ogłoszenia.o.prac|wolne.(stanow|etat)|elevato|erecruiter|traffit|pracujunas|teamtailor|personio|recruitee|workable|bamboohr|talentlyft/iu;
+const NIEKAR = /rekrutac\p{L}* (do badani|pacjent|uczestnik)|udział w bada|patient recruit|przetarg|studi(a|ów)|klauzul|\.pdf|mailto:|tel:|privacy|rodo/iu;
+const ATS = /elevato\.net|erecruiter\.pl|traffit\.com|pracujunas\.pl|teamtailor\.com|personio\.(com|de)|recruitee\.com|workable\.com|bamboohr\.com|talentlyft\.com|smartrecruiters\.com|greenhouse\.io|lever\.co|ashbyhq\.com|emplo\.com|tomhrm\.com|hrlink|myworkdayjobs\.com/i;
+const MIASTA = { Warszawa: 'Warszaw|Warsaw', Kraków: 'Krak[oó]w|Cracow', Gdańsk: 'Gda[nń]sk', Wrocław: 'Wroc[lł]aw', Poznań: 'Pozna[nń]', Łódź: '[LŁ][oó]d[zź]', Katowice: 'Katowic', Lublin: 'Lublin', Szczecin: 'Szczecin', Bydgoszcz: 'Bydgoszcz', Gdynia: 'Gdyni', Rzeszów: 'Rzesz[oó]w', Białystok: 'Bia[lł]ystok', Częstochowa: 'Częstochow', Kielce: 'Kielc', Toruń: 'Toru[nń]', Olsztyn: 'Olsztyn', Gliwice: 'Gliwic', Zabrze: 'Zabrz', Opole: 'Opol[eu]', Tarnów: 'Tarn[oó]w', Radom: 'Radom', Puławy: 'Puław', Siedlce: 'Siedlc', Sopot: 'Sopo[ct]', 'Zielona Góra': 'Zielon\\p{L}+ G[oó]r', Elbląg: 'Elbl[aą]g', Legnica: 'Legnic', Grudziądz: 'Grudzi[aą]d', Piaseczno: 'Piaseczn', 'Bielsko-Biała': 'Bielsk' };
+const M = Object.entries(MIASTA).map(([m, w]) => [m, new RegExp('(?<!\\p{L})(' + w + ')', 'iu')]);
+const miasta = t => M.filter(([, w]) => w.test(t)).map(([m]) => m);
+const ZAGR = /\b(Germany|Spain|Italy|France|United Kingdom|\bUK\b|United States|\bUSA?\b|India|China|Japan|Hungary|Romania|Czech|Belgium|Netherlands|Switzerland|Denmark|Sweden|Ireland|Brazil|Mexico|Canada|Singapore|Austria|Portugal|Croatia|Zagreb|Bulgaria|Serbia|Ukraine|London|Basel|Boston)\b/i;
+const norm = s => (s || '').replace(/\s+/g, ' ').trim();
+
+/* robots.txt: najdłuższa pasująca reguła wygrywa */
+const RB = {};
+async function robots(u) {
+  const o = new URL(u); if (!/^https?:$/.test(o.protocol) || ZAKAZ.test(o.hostname)) return false;
+  if (!(o.origin in RB)) RB[o.origin] = (async () => {
+    try {
+      const r = await fetch(o.origin + '/robots.txt', { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(12e3) });
+      if (r.status >= 500) return [[false, '/']]; if (!r.ok) return [];
+      const t = await r.text(); if (/<html/i.test(t.slice(0, 500))) return [];
+      const g = { '*': [], ctec: [] }; let kto = [], reg = false;
+      for (const l of t.split(/\r?\n/)) { const m = l.replace(/#.*/, '').match(/^\s*([\w-]+)\s*:\s*(.*?)\s*$/); if (!m) continue; const k = m[1].toLowerCase();
+        if (k === 'user-agent') { if (reg) { kto = []; reg = false; } kto.push(m[2].toLowerCase()); }
+        else if (k === 'allow' || k === 'disallow') { reg = true; if (!m[2]) continue; for (const a of kto) if (a === '*') g['*'].push([k === 'allow', m[2]]); else if (/^ctec/.test(a)) g.ctec.push([k === 'allow', m[2]]); } }
+      return g.ctec.length ? g.ctec : g['*'];
+    } catch { return []; }
+  })();
+  let w = [true, '']; for (const r of await RB[o.origin]) { const re = new RegExp('^' + r[1].replace(/[.+?^{}()|[\]\\]/g, '\\$&').replace(/\*/g, '.*').replace(/\\?\$$/, '$').replace(/\$(?!$)/g, '\\$')); if (re.test(o.pathname + o.search) && (r[1].length > w[1].length || (r[1].length === w[1].length && r[0]))) w = r; }
+  return w[0];
+}
+
+/* otwiera stronę i zbiera to, co widzi człowiek */
+async function otworz(ctx, u, czekaj = 1500) {
+  if (!await robots(u)) return { blad: 'robots' };
+  const p = await ctx.newPage();
+  try {
+    const r = await p.goto(u, { waitUntil: 'domcontentloaded', timeout: 25e3 });
+    if (!r || r.status() >= 400) return { blad: 'HTTP ' + (r ? r.status() : '?') };
+    if (!await robots(p.url())) return { blad: 'robots' };
+    await p.waitForLoadState('networkidle', { timeout: 6e3 }).catch(() => {}); await p.waitForTimeout(czekaj);
+    if (/just a moment|attention required|security check|access denied/i.test(await p.title())) return { blad: 'zabezpieczenie' };
+    const w = { url: p.url(), tytul: '', linki: [], nag: [], tekst: '', ld: [], data: '' };
+    for (const f of p.frames()) {
+      if (f !== p.mainFrame() && (!/^https?:/.test(f.url()) || !(KARIERA.test(f.url()) || ATS.test(f.url())) || !await robots(f.url()))) continue;
+      const d = await f.evaluate(() => {
+        const c = s => (s || '').replace(/\s+/g, ' ').trim(), menu = e => !!e.closest('nav,header,footer,[role=navigation],[class*=breadcrumb],[class*=cookie],[id*=cookie]');
+        const L = [...document.querySelectorAll('a[href]')].slice(0, 1500).map(a => {
+          const h = a.querySelector('h1,h2,h3,h4,h5,[class*=title],[class*=name]'); let t = c(h ? h.innerText : a.innerText) || c(a.getAttribute('aria-label') || a.title), b = '';
+          const k = a.closest('li,tr,article,[class*=item],[class*=offer],[class*=job],[class*=card]');
+          if (k && k.innerText.length < 700) { b = c(k.innerText); if (/^(aplikuj|zobacz|więcej|czytaj|szczegóły|sprawdź|apply|read|view|see|learn|details|more|dowiedz)/i.test(t) || !t) { const n = k.querySelector('h1,h2,h3,h4,h5,[class*=title],strong,b'); if (n) t = c(n.innerText); } }
+          return { u: a.href, t: t.slice(0, 200), b: b.slice(0, 500), m: menu(a) };
+        });
+        const k = document.querySelector('main,article,[role=main]'), kl = (k && k.innerText.length > 400 ? k : document.body).cloneNode(true);
+        kl.querySelectorAll('nav,header,footer,script,style,noscript,[class*=cookie],[id*=cookie],[class*=menu],[class*=related],aside').forEach(e => e.remove());
+        const g = s => document.querySelector(s)?.getAttribute('content') || '';
+        return { L, nag: [...document.querySelectorAll('h2,h3,h4,h5,summary,button,[role=button],[class*=accordion] [class*=title]')].filter(e => !menu(e) && !e.closest('a')).map(e => { let k = e, i = 0; while (k.parentElement && k.innerText.length < 250 && i++ < 4) k = k.parentElement; return { t: c(e.innerText).slice(0, 200), b: c(k.textContent).slice(0, 4000) }; }), tekst: c(kl.textContent).slice(0, 20000), h1: c(document.querySelector('h1')?.innerText), data: g('meta[property="article:published_time"]') || document.querySelector('time[datetime]')?.getAttribute('datetime') || '',
+          ld: [...document.querySelectorAll('script[type="application/ld+json"]')].map(s => s.textContent) };
+      }).catch(() => null);
+      if (!d) continue; w.linki.push(...d.L); w.nag.push(...d.nag); w.tekst += ' ' + d.tekst; w.tytul = w.tytul || d.h1; w.data = w.data || d.data;
+      for (const s of d.ld) try { const zb = x => { if (Array.isArray(x)) x.forEach(zb); else if (x && typeof x === 'object') { if ([].concat(x['@type']).includes('JobPosting')) w.ld.push(x); if (x['@graph']) zb(x['@graph']); if (x.itemListElement) zb(x.itemListElement); if (x.item) zb(x.item); } }; zb(JSON.parse(s)); } catch {}
+    }
+    return w;
+  } catch (e) { return { blad: String(e.message).split('\n')[0].slice(0, 90) }; } finally { await p.close().catch(() => {}); }
+}
+const dzien = s => { const d = new Date(s || NaN); return isNaN(d) ? '' : d.toISOString().slice(0, 10); };
+const wiek = d => (Date.parse(DZIS) - Date.parse(d)) / 864e5;
+const MIES = { stycznia: 1, lutego: 2, marca: 3, kwietnia: 4, maja: 5, czerwca: 6, lipca: 7, sierpnia: 8, września: 9, października: 10, listopada: 11, grudnia: 12 };
+const dataPL = t => { const m = t.match(/(\d{1,2}) (stycznia|lutego|marca|kwietnia|maja|czerwca|lipca|sierpnia|września|października|listopada|grudnia) (20\d\d)/i); return m ? `${m[3]}-${String(MIES[m[2].toLowerCase()]).padStart(2, '0')}-${m[1].padStart(2, '0')}` : ''; };
+const miejsceLD = x => [].concat(x.jobLocation || []).map(l => { const a = l?.address || {}; return typeof a === 'string' ? a : [a.addressLocality, a.addressCountry?.name || a.addressCountry].filter(Boolean).join(', '); }).join('; ');
+const czyPL = s => /\bPL\b|\bPOL\b|Poland|Polska/i.test(s) || miasta(s).length > 0;
+
+async function firma(ctx, f) {
+  const T0 = Date.now(), w = { nazwa: f.nazwa, stan: '', odwiedzone: 0, oferty: [] }, byly = new Set(), kol = [[f.url, 0]], kand = new Map(), global = !!f.swiat;
+  const klucz = u => u.replace(/#(?!\/).*$/, '').replace(/\/$/, '');
+  const host = new URL(f.url).hostname.replace(/^www\./, '').split('.').slice(-2).join('.');
+  while (kol.length && w.odwiedzone < MAX_STRON && Date.now() - T0 < NA_FIRME) {
+    kol.sort((a, b) => b[1] - a[1]); const [u, pkt] = kol.shift(); if (byly.has(klucz(u))) continue; byly.add(klucz(u));
+    const s = await otworz(ctx, u, 2500); if (s.blad) { w.stan = w.stan || s.blad; continue; }
+    w.odwiedzone++; byly.add(klucz(s.url)); const kar = KARIERA.test(new URL(s.url).pathname + new URL(s.url).hostname) || pkt >= 3;
+    w.kariera = w.kariera || kar;
+    for (const x of s.ld) kand.set(x.url || s.url + '#' + x.title, { t: norm(x.title), u: x.url || s.url, ld: x, b: '' });
+    if (kar) for (const h of s.nag) if (h.t.length >= 5 && h.t.length <= 120 && KLIN.test(h.t) && ROLA.test(h.t) && !NIE.test(h.t)) kand.set(s.url + '#' + h.t, { t: h.t, u: s.url, b: '', nag: h.b });
+    for (const l of s.linki) {
+      let o; try { o = new URL(l.u); } catch { continue; } if (!/^https?:$/.test(o.protocol) || ZAKAZ.test(o.hostname)) continue;
+      const swoj = o.hostname.endsWith(host) || ATS.test(o.hostname), k = klucz(l.u); if (byly.has(k) && !/#./.test(l.u)) continue;
+      if (kar && !l.m && swoj && l.t.length >= 5 && l.t.length <= 160 && ROLA.test(l.t) && !NIE.test(l.t) && !/\.pdf$/i.test(o.pathname) === true && o.pathname.length > 1) { if (!kand.has(k)) kand.set(k, { t: l.t, u: l.u, b: l.b }); continue; }
+      const op = l.t.slice(0, 60) + ' ' + decodeURIComponent(o.pathname.replace(/%(?![0-9a-f]{2})/gi, '')) + ' ' + (ATS.test(o.hostname) ? o.hostname : '');
+      if (l.t.length < 70 && KARIERA.test(op) && !NIEKAR.test(op + l.u) && (swoj || KARIERA.test(o.hostname + o.pathname))) {
+        const wsz = /oferty.{0,3}pracy|aktualne|wszystkie|vacanc|open.positions|current|opportunit|search|view all|find|ogłoszenia/iu.test(op); kol.push([l.u, (ATS.test(o.hostname) ? 5 : 0) + (wsz ? 3 : 0) + (KARIERA.test(o.pathname) ? 2 : 1)]);
+      }
+    }
+  }
+  w.kandydatow = kand.size;
+  const L = [...kand.values()].sort((a, b) => KLIN.test(b.t) - KLIN.test(a.t)).slice(0, MAX_OFERT), po = new Set();
+  for (const k of L) {
+    if (Date.now() - T0 > NA_FIRME) { w.stan = w.stan || 'limit czasu'; break; }
+    let { t, u } = k, ld = k.ld, tekst = k.nag || '', data = '', s = null;
+    if (!k.nag && (!ld || !ld.description)) { s = await otworz(ctx, u, 800); if (s.blad) { if (/^HTTP 4/.test(s.blad)) continue; if (s.blad === 'robots') continue; continue; } tekst = s.tekst; data = dzien(s.data); ld = s.ld.length === 1 ? s.ld[0] : ld; }
+    if (ld) { tekst = tekst || norm(String(ld.description || '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/<[^>]+>/g, ' ')); data = dzien(ld.datePosted) || data; if (ld.validThrough && dzien(ld.validThrough) && dzien(ld.validThrough) < DZIS) continue; t = norm(ld.title) || t; }
+    data = data || dataPL(k.b); if (data && wiek(data) > STARE) continue;
+    if (/oferta (jest )?(nieaktualna|wygasła|zakończona)|rekrutacja zakończona|no longer (available|accepting)|job (has )?expired/i.test(tekst)) continue;
+    const tr = (tekst.match(TRESC) || []).length; if (!KLIN.test(t) && tr < 3) continue;           // sam tytuł albo wyraźny temat w treści
+    if (!ROLA.test(t) || NIE.test(t)) continue;
+    if (!ld && !/aplikuj|wyślij|cv\b|apply|wymagania|oczekujemy|oferujemy|requirements|responsibilit|obowiązk|qualifications|zakres zada/i.test(tekst)) continue; // to musi być ogłoszenie
+    const gd = ld ? miejsceLD(ld) : '', blisko = gd || [t, k.b, u].join(' '), pocz = tekst.slice(0, 1500);
+    if (gd ? !czyPL(gd) : global ? !(czyPL(blisko) || czyPL(pocz)) : (ZAGR.test(blisko) && !czyPL(blisko))) continue;
+    let m = miasta(blisko); if (!m.length) m = miasta(pocz).slice(0, 2); if (!m.length && !global) m = miasta(f.nazwa);
+    const n = norm(t).toLowerCase() + m; if (po.has(n)) continue; po.add(n);
+    const link = u.replace(/^http:/, 'https:'); if (!/^https:\/\/[^\s"'<>]+$/.test(link)) continue;
+    w.oferty.push({ tytul: norm(t).slice(0, 160), miasta: m, data: data || '', zdalna: /zdaln|remote|home.?(office|based)/i.test(blisko + ' ' + pocz.slice(0, 500)) && !m.length, url: link });
+  }
+  if (!w.odwiedzone) w.ok = false; else { w.ok = true; w.stan = w.kariera ? '' : 'nie znaleziono strony kariery'; }
+  return w;
+}
+
+(async () => {
+  const F = JSON.parse(fs.readFileSync(path.join(ROOT, 'firmy.json'), 'utf8')).firmy.filter(x => x.system === 'link' && /^https:/.test(x.url) && (!TYLKO || TYLKO.test(x.nazwa)));
+  let st = { firmy: [] }; try { st = JSON.parse(fs.readFileSync(WYJ, 'utf8')); } catch {}
+  const b = await chromium.launch(process.env.CHROME ? { executablePath: process.env.CHROME } : {}), wyn = []; let i = 0;
+  await Promise.all(Array.from({ length: NARAZ }, async () => {
+    while (i < F.length) { const f = F[i++], ctx = await b.newContext({ userAgent: UA, locale: 'pl-PL', viewport: { width: 1280, height: 900 } });
+      await ctx.route('**/*', r => ['image', 'media', 'font'].includes(r.request().resourceType()) ? r.abort() : r.continue());
+      let w; if (Date.now() > KONIEC) w = { nazwa: f.nazwa, ok: false, stan: 'zabrakło czasu', oferty: [] };
+      else try { w = await firma(ctx, f); } catch (e) { w = { nazwa: f.nazwa, ok: false, stan: String(e.message).slice(0, 90), oferty: [] }; }
+      await ctx.close().catch(() => {});
+      const s = st.firmy.find(x => x.nazwa === f.nazwa); // awaria strony: poprzednie oferty zostają najwyżej 7 dni
+      if (w.ok) w.ostatnio = DZIS; else if (s && s.ostatnio && wiek(s.ostatnio) < 7) { w.oferty = s.oferty; w.ostatnio = s.ostatnio; }
+      for (const o of w.oferty) if (!o.data) { const p = s?.oferty.find(x => x.url === o.url); o.data = p?.data || DZIS; }
+      delete w.kariera; wyn.push(w); console.log(`${w.ok ? 'OK ' : 'NIE'} ${f.nazwa} | stron ${w.odwiedzone || 0}, kandydatów ${w.kandydatow || 0}, ofert ${w.oferty.length} ${w.stan}`); }
+  }));
+  await b.close(); const kol = F.map(f => wyn.find(w => w.nazwa === f.nazwa)).filter(Boolean);
+  fs.writeFileSync(WYJ, JSON.stringify({ zaktualizowano: new Date().toISOString(), ofert: kol.reduce((a, w) => a + w.oferty.length, 0), firmy: kol }, null, 1) + '\n');
+  console.log('RAZEM ofert:', kol.reduce((a, w) => a + w.oferty.length, 0), 'firm z ofertami:', kol.filter(w => w.oferty.length).length, 'nie odpowiada:', kol.filter(w => !w.ok).length);
+})();
