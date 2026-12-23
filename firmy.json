@@ -1,0 +1,13 @@
+{"firmy": [
+  {"nazwa": "Bristol Myers Squibb", "system": "link", "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS"},
+  {"nazwa": "Pfizer", "system": "link", "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers"},
+  {"nazwa": "Novartis", "system": "link", "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers"},
+  {"nazwa": "Roche", "system": "link", "url": "https://roche.wd3.myworkdayjobs.com/roche-ext"},
+  {"nazwa": "Sanofi", "system": "link", "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers"},
+  {"nazwa": "Johnson & Johnson", "system": "link", "url": "https://jj.wd5.myworkdayjobs.com/JJ"},
+  {"nazwa": "Amgen", "system": "link", "url": "https://amgen.wd1.myworkdayjobs.com/Careers"},
+  {"nazwa": "Polpharma", "system": "link", "url": "https://polpharma.wd3.myworkdayjobs.com/Polpharma"},
+  {"nazwa": "Adamed", "system": "link", "url": "https://www.adamed.com/en/career"},
+  {"nazwa": "Celon Pharma", "system": "link", "url": "https://celonpharma.com/en/careers/"},
+  {"nazwa": "Selvita", "system": "link", "url": "https://selvita.com/careers"}
+]}
