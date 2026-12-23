@@ -1,24 +1,24 @@
 {
- "zaktualizowano": "2026-12-23T22:46:03.544Z",
- "ofert": 86,
+ "zaktualizowano": "2026-12-23T23:17:01.480Z",
+ "ofert": 64,
  "firmy": [
   {
    "nazwa": "Bristol Myers Squibb",
    "stan": "",
-   "odwiedzone": 7,
+   "odwiedzone": 6,
    "oferty": [],
    "tytul": "Search for Jobs",
-   "kandydatow": 24,
+   "kandydatow": 23,
    "ok": true,
    "ostatnio": "2026-12-23"
   },
   {
    "nazwa": "Pfizer",
    "stan": "",
-   "odwiedzone": 7,
+   "odwiedzone": 6,
    "oferty": [],
    "tytul": "Search for Jobs",
-   "kandydatow": 20,
+   "kandydatow": 19,
    "ok": true,
    "ostatnio": "2026-12-23"
   },
@@ -74,11 +74,13 @@
   },
   {
    "nazwa": "Polpharma",
-   "stan": "HTTP 429",
-   "odwiedzone": 0,
+   "stan": "",
+   "odwiedzone": 5,
    "oferty": [],
-   "kandydatow": 0,
-   "ok": false
+   "tytul": "Szukaj ofert pracy",
+   "kandydatow": 4,
+   "ok": true,
+   "ostatnio": "2026-12-23"
   },
   {
    "nazwa": "Adamed",
@@ -92,11 +94,11 @@
   },
   {
    "nazwa": "Celon Pharma",
-   "stan": "HTTP 403",
-   "odwiedzone": 1,
+   "stan": "",
+   "odwiedzone": 5,
    "oferty": [],
    "tytul": "Join us - Celon Pharma",
-   "kandydatow": 0,
+   "kandydatow": 2,
    "ok": true,
    "ostatnio": "2026-12-23"
   },
@@ -192,7 +194,7 @@
   },
   {
    "nazwa": "Boehringer Ingelheim",
-   "stan": "",
+   "stan": "HTTP 403",
    "odwiedzone": 9,
    "oferty": [],
    "tytul": "Poland - BoehringerPRD Jobs",
@@ -216,7 +218,7 @@
    "odwiedzone": 9,
    "oferty": [],
    "tytul": "Find Your Career with Eli Lilly | Lilly Careers",
-   "kandydatow": 5,
+   "kandydatow": 0,
    "ok": true,
    "ostatnio": "2026-12-23"
   },
@@ -251,9 +253,9 @@
       "Warszawa"
      ],
      "data": "",
+     "inne": false,
      "zdalna": false,
-     "url": "https://careers.emdgroup.com/us/en/job/307063/Senior-Central-Data-Monitor-all-genders",
-     "inne": false
+     "url": "https://careers.emdgroup.com/us/en/job/307063/Senior-Central-Data-Monitor-all-genders"
     }
    ],
    "tytul": "Careers | EMD Group",
@@ -265,9 +267,28 @@
    "nazwa": "MSD",
    "stan": "",
    "odwiedzone": 9,
-   "oferty": [],
+   "oferty": [
+    {
+     "tytul": "Director, EU Regulatory Policy",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-22",
+     "inne": true,
+     "zdalna": false,
+     "url": "https://msd.wd5.myworkdayjobs.com/pl-PL/SearchJobs/job/ESP---Madrid---Madrid-Josefa-Valcarcel/Director--EU-Regulatory-Policy_R432417-1?q=Poland+clinical"
+    },
+    {
+     "tytul": "Zast. gł. naukowiec, bezpieczeństwo leków",
+     "miasta": [],
+     "data": "2026-12-10",
+     "inne": true,
+     "zdalna": true,
+     "url": "https://msd.wd5.myworkdayjobs.com/pl-PL/SearchJobs/job/CZE--Praga--Five/Clinical-Safety-and-Risk-Management-Associate-Principal-Scientist_R405854-1?q=Poland"
+    }
+   ],
    "tytul": "Discover Career Opportunities at MSD | MSD Careers",
-   "kandydatow": 24,
+   "kandydatow": 17,
    "ok": true,
    "ostatnio": "2026-12-23"
   },
@@ -300,97 +321,97 @@
      "tytul": "Medical Writer II",
      "miasta": [],
      "data": "2026-12-02",
+     "inne": true,
      "zdalna": true,
-     "url": "https://jobs.parexel.com/en/job/poland/medical-writer-ii/877/104088213568",
-     "inne": false
+     "url": "https://jobs.parexel.com/en/job/poland/medical-writer-ii/877/104088213568"
     },
     {
      "tytul": "Clinical Writer - Regulatory Affairs Consultant - Homebased",
      "miasta": [],
      "data": "2026-12-11",
+     "inne": true,
      "zdalna": true,
-     "url": "https://jobs.parexel.com/en/job/romania/clinical-writer-regulatory-affairs-consultant-homebased/877/104477801440",
-     "inne": true
+     "url": "https://jobs.parexel.com/en/job/romania/clinical-writer-regulatory-affairs-consultant-homebased/877/104477801440"
     },
     {
      "tytul": "Site Payment Lead - Clinical Research",
      "miasta": [],
      "data": "2026-12-21",
+     "inne": false,
      "zdalna": true,
-     "url": "https://jobs.parexel.com/en/job/poland/site-payment-lead-clinical-research/877/104889975136",
-     "inne": false
+     "url": "https://jobs.parexel.com/en/job/poland/site-payment-lead-clinical-research/877/104889975136"
     },
     {
      "tytul": "Senior Statistical Programmer - FSP",
      "miasta": [],
      "data": "2026-12-21",
+     "inne": false,
      "zdalna": true,
-     "url": "https://jobs.parexel.com/en/job/poland/senior-statistical-programmer-fsp/877/104889955648",
-     "inne": false
+     "url": "https://jobs.parexel.com/en/job/poland/senior-statistical-programmer-fsp/877/104889955648"
     },
     {
      "tytul": "Regulatory Affairs Consultant - Regulatory Compliance (Home based)",
      "miasta": [],
      "data": "2026-12-18",
+     "inne": true,
      "zdalna": true,
-     "url": "https://jobs.parexel.com/en/job/poland/regulatory-affairs-consultant-regulatory-compliance-home-based/877/104757557504",
-     "inne": false
+     "url": "https://jobs.parexel.com/en/job/poland/regulatory-affairs-consultant-regulatory-compliance-home-based/877/104757557504"
     },
     {
      "tytul": "Regulatory Affairs Consultant - CMC sm",
      "miasta": [],
      "data": "2026-12-11",
+     "inne": true,
      "zdalna": true,
-     "url": "https://jobs.parexel.com/en/job/romania/regulatory-affairs-consultant-cmc-sm/877/104484341440",
-     "inne": true
+     "url": "https://jobs.parexel.com/en/job/romania/regulatory-affairs-consultant-cmc-sm/877/104484341440"
     },
     {
      "tytul": "Senior Regulatory Affairs Consultant - CMC Bio",
      "miasta": [],
      "data": "2026-12-11",
+     "inne": true,
      "zdalna": true,
-     "url": "https://jobs.parexel.com/en/job/italy/senior-regulatory-affairs-consultant-cmc-bio/877/104484338032",
-     "inne": true
+     "url": "https://jobs.parexel.com/en/job/italy/senior-regulatory-affairs-consultant-cmc-bio/877/104484338032"
     },
     {
      "tytul": "Regulatory Affairs Consultant - Global Submission Coordinator",
      "miasta": [],
      "data": "2026-12-11",
+     "inne": true,
      "zdalna": true,
-     "url": "https://jobs.parexel.com/en/job/romania/regulatory-affairs-consultant-global-submission-coordinator/877/104477798240",
-     "inne": true
+     "url": "https://jobs.parexel.com/en/job/romania/regulatory-affairs-consultant-global-submission-coordinator/877/104477798240"
     },
     {
      "tytul": "Senior Regulatory Affairs Associate - Safety Labelling",
      "miasta": [],
      "data": "2026-12-11",
+     "inne": true,
      "zdalna": true,
-     "url": "https://jobs.parexel.com/en/job/romania/senior-regulatory-affairs-associate-safety-labelling/877/104477797664",
-     "inne": true
+     "url": "https://jobs.parexel.com/en/job/romania/senior-regulatory-affairs-associate-safety-labelling/877/104477797664"
     },
     {
      "tytul": "Senior Regulatory Affairs Associate - Safety Labelling (home or office based)",
      "miasta": [],
      "data": "2026-12-07",
+     "inne": true,
      "zdalna": true,
-     "url": "https://jobs.parexel.com/en/job/romania/senior-regulatory-affairs-associate-safety-labelling-home-or-office-based/877/104297465136",
-     "inne": true
+     "url": "https://jobs.parexel.com/en/job/romania/senior-regulatory-affairs-associate-safety-labelling-home-or-office-based/877/104297465136"
     },
     {
      "tytul": "Regulatory Affairs Consultant - Global Submissions Coordinator",
      "miasta": [],
      "data": "2026-12-02",
+     "inne": true,
      "zdalna": true,
-     "url": "https://jobs.parexel.com/en/job/romania/regulatory-affairs-consultant-global-submissions-coordinator/877/104088219648",
-     "inne": true
+     "url": "https://jobs.parexel.com/en/job/romania/regulatory-affairs-consultant-global-submissions-coordinator/877/104088219648"
     },
     {
      "tytul": "Senior Statistical Programmer - Poland or Serbia - FSP",
      "miasta": [],
      "data": "2026-11-24",
+     "inne": true,
      "zdalna": true,
-     "url": "https://jobs.parexel.com/en/job/poland/senior-statistical-programmer-poland-or-serbia-fsp/877/103727850816",
-     "inne": true
+     "url": "https://jobs.parexel.com/en/job/poland/senior-statistical-programmer-poland-or-serbia-fsp/877/103727850816"
     },
     {
      "tytul": "Clinical Study Administrator Payments- 3 days Office based - Warsaw - Poland - FSP",
@@ -398,17 +419,17 @@
       "Warszawa"
      ],
      "data": "2026-12-01",
+     "inne": false,
      "zdalna": false,
-     "url": "https://jobs.parexel.com/en/job/poland/clinical-study-administrator-payments-3-days-office-based-warsaw-poland-fsp/877/104046579808",
-     "inne": false
+     "url": "https://jobs.parexel.com/en/job/poland/clinical-study-administrator-payments-3-days-office-based-warsaw-poland-fsp/877/104046579808"
     },
     {
      "tytul": "Trial Vendor Senior Manager - Poland/ Spain/ Serbia/ Romania - FSP",
      "miasta": [],
      "data": "2026-12-01",
+     "inne": true,
      "zdalna": true,
-     "url": "https://jobs.parexel.com/en/job/poland/trial-vendor-senior-manager-poland-spain-serbia-romania-fsp/877/104046579760",
-     "inne": true
+     "url": "https://jobs.parexel.com/en/job/poland/trial-vendor-senior-manager-poland-spain-serbia-romania-fsp/877/104046579760"
     },
     {
      "tytul": "Regulatory Affairs Consultant CMC small molecules",
@@ -416,17 +437,17 @@
       "Warszawa"
      ],
      "data": "2026-11-30",
+     "inne": true,
      "zdalna": false,
-     "url": "https://jobs.parexel.com/en/job/bucharest/regulatory-affairs-consultant-cmc-small-molecules/877/103998247264",
-     "inne": true
+     "url": "https://jobs.parexel.com/en/job/bucharest/regulatory-affairs-consultant-cmc-small-molecules/877/103998247264"
     },
     {
      "tytul": "Statistical Programmer II / III - Poland or Serbia - FSP",
      "miasta": [],
      "data": "2026-11-24",
+     "inne": true,
      "zdalna": true,
-     "url": "https://jobs.parexel.com/en/job/poland/statistical-programmer-ii-iii-poland-or-serbia-fsp/877/103727850752",
-     "inne": true
+     "url": "https://jobs.parexel.com/en/job/poland/statistical-programmer-ii-iii-poland-or-serbia-fsp/877/103727850752"
     },
     {
      "tytul": "Clinical Trial Coordinator Regulatory - Poland (Warsaw Office based) - FSP",
@@ -434,9 +455,9 @@
       "Warszawa"
      ],
      "data": "2026-11-04",
+     "inne": false,
      "zdalna": false,
-     "url": "https://jobs.parexel.com/en/job/poland/clinical-trial-coordinator-regulatory-poland-warsaw-office-based-fsp/877/102843192832",
-     "inne": false
+     "url": "https://jobs.parexel.com/en/job/poland/clinical-trial-coordinator-regulatory-poland-warsaw-office-based-fsp/877/102843192832"
     },
     {
      "tytul": "Clinical Research Associate - Poland (Warsaw/ Lodz/ Trojmiasto / Koszalin / Szczecin/ Poznan/Bydgoszcz)- FSP",
@@ -445,9 +466,9 @@
       "Poznań"
      ],
      "data": "2026-10-22",
+     "inne": false,
      "zdalna": false,
-     "url": "https://jobs.parexel.com/en/job/poland/clinical-research-associate-poland-warsaw-lodz-trojmiasto-koszalin-szczecin-poznan-bydgoszcz-fsp/877/102299069632",
-     "inne": false
+     "url": "https://jobs.parexel.com/en/job/poland/clinical-research-associate-poland-warsaw-lodz-trojmiasto-koszalin-szczecin-poznan-bydgoszcz-fsp/877/102299069632"
     },
     {
      "tytul": "Senior Clinical Research Associate - Poland (Trojmiasto / Koszalin / Poznan / Bydgoszcz / Torun) - FSP",
@@ -456,37 +477,45 @@
       "Bydgoszcz"
      ],
      "data": "2026-10-22",
+     "inne": false,
      "zdalna": false,
-     "url": "https://jobs.parexel.com/en/job/poland/senior-clinical-research-associate-poland-trojmiasto-koszalin-poznan-bydgoszcz-torun-fsp/877/102299069552",
-     "inne": false
+     "url": "https://jobs.parexel.com/en/job/poland/senior-clinical-research-associate-poland-trojmiasto-koszalin-poznan-bydgoszcz-torun-fsp/877/102299069552"
+    },
+    {
+     "tytul": "Associate Site Payment Lead/SPL - WRITTEN FRENCH FLUENCY",
+     "miasta": [],
+     "data": "2026-12-22",
+     "inne": true,
+     "zdalna": true,
+     "url": "https://jobs.parexel.com/en/job/serbia/associate-site-payment-lead-spl-written-french-fluency/877/104937002464"
     },
     {
      "tytul": "Senior Software Engineer (Senior Veeva Vault Configuration Developer)",
      "miasta": [],
      "data": "2026-11-17",
+     "inne": true,
      "zdalna": true,
-     "url": "https://jobs.parexel.com/en/job/poland/senior-software-engineer-senior-veeva-vault-configuration-developer/877/103435219824",
-     "inne": false
+     "url": "https://jobs.parexel.com/en/job/poland/senior-software-engineer-senior-veeva-vault-configuration-developer/877/103435219824"
     },
     {
      "tytul": "Medical Director/Study Physician (Ophthalmology) - Home Based",
      "miasta": [],
      "data": "2026-11-18",
+     "inne": true,
      "zdalna": true,
-     "url": "https://jobs.parexel.com/en/job/united-kingdom/medical-director-study-physician-ophthalmology-home-based/877/103459372512",
-     "inne": true
+     "url": "https://jobs.parexel.com/en/job/united-kingdom/medical-director-study-physician-ophthalmology-home-based/877/103459372512"
     },
     {
      "tytul": "Medical Director - Rheumatology",
      "miasta": [],
      "data": "2026-10-29",
+     "inne": true,
      "zdalna": true,
-     "url": "https://jobs.parexel.com/en/job/serbia/medical-director-rheumatology/877/102605158832",
-     "inne": true
+     "url": "https://jobs.parexel.com/en/job/serbia/medical-director-rheumatology/877/102605158832"
     }
    ],
    "tytul": "Search Poland Jobs at Parexel",
-   "kandydatow": 80,
+   "kandydatow": 79,
    "ok": true,
    "ostatnio": "2026-12-23"
   },
@@ -499,17 +528,17 @@
      "tytul": "Clinical Lead II",
      "miasta": [],
      "data": "2026-12-23",
-     "zdalna": false,
-     "url": "https://premierresearch.wd12.myworkdayjobs.com/en-US/PremierResearch/job/Poland/Clinical-Lead-II_R7377",
-     "inne": false
+     "inne": false,
+     "zdalna": true,
+     "url": "https://premierresearch.wd12.myworkdayjobs.com/en-US/PremierResearch/job/Poland/Clinical-Lead-II_R7377"
     },
     {
      "tytul": "Regulatory Submissions Lead II",
      "miasta": [],
      "data": "2026-12-23",
+     "inne": true,
      "zdalna": true,
-     "url": "https://premierresearch.wd12.myworkdayjobs.com/en-US/PremierResearch/job/Spain/Regulatory-Submissions-Lead-II_R7127",
-     "inne": true
+     "url": "https://premierresearch.wd12.myworkdayjobs.com/en-US/PremierResearch/job/Spain/Regulatory-Submissions-Lead-II_R7127"
     }
    ],
    "tytul": "Careers at Premier Research",
@@ -519,7 +548,7 @@
   },
   {
    "nazwa": "Worldwide Clinical Trials",
-   "stan": "HTTP 429",
+   "stan": "",
    "odwiedzone": 9,
    "oferty": [],
    "tytul": "Working at Worldwide Clinical Trials | Jobs and Careers",
@@ -538,9 +567,9 @@
       "Kraków"
      ],
      "data": "",
+     "inne": false,
      "zdalna": false,
-     "url": "https://kcri.org/job-offers/clinical-trial-administrator-cta/",
-     "inne": false
+     "url": "https://kcri.org/job-offers/clinical-trial-administrator-cta/"
     }
    ],
    "tytul": "Careers - KCRI",
@@ -582,7 +611,7 @@
    "odwiedzone": 5,
    "oferty": [],
    "tytul": "Praca | Centrum Medyczne Medicover",
-   "kandydatow": 49,
+   "kandydatow": 50,
    "ok": true,
    "ostatnio": "2026-12-23"
   },
@@ -592,17 +621,19 @@
    "odwiedzone": 5,
    "oferty": [],
    "tytul": "Kariera w Grupie LUX MED | LUX MED",
-   "kandydatow": 6,
+   "kandydatow": 4,
    "ok": true,
    "ostatnio": "2026-12-23"
   },
   {
    "nazwa": "enel-med",
-   "stan": "HTTP 403",
-   "odwiedzone": 0,
+   "stan": "",
+   "odwiedzone": 5,
    "oferty": [],
-   "kandydatow": 0,
-   "ok": false
+   "tytul": "Kariera | enel-med",
+   "kandydatow": 15,
+   "ok": true,
+   "ostatnio": "2026-12-23"
   },
   {
    "nazwa": "Diagnostyka",
@@ -634,11 +665,11 @@
   },
   {
    "nazwa": "Affidea",
-   "stan": "HTTP 403",
-   "odwiedzone": 2,
+   "stan": "",
+   "odwiedzone": 5,
    "oferty": [],
    "tytul": "Sieć centrów diagnostyki obrazowej i onkologii | Affidea Polska",
-   "kandydatow": 0,
+   "kandydatow": 2,
    "ok": true,
    "ostatnio": "2026-12-23"
   },
@@ -694,11 +725,11 @@
   },
   {
    "nazwa": "Captor Therapeutics",
-   "stan": "HTTP 403",
-   "odwiedzone": 2,
+   "stan": "",
+   "odwiedzone": 5,
    "oferty": [],
    "tytul": "Captor Therapeutics",
-   "kandydatow": 0,
+   "kandydatow": 2,
    "ok": true,
    "ostatnio": "2026-12-23"
   },
@@ -714,7 +745,7 @@
   },
   {
    "nazwa": "FamiCordTx",
-   "stan": "page.goto: net::ERR_ABORTED at https://www.famicordtx.com/",
+   "stan": "page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.famicordtx.com/",
    "odwiedzone": 0,
    "oferty": [],
    "kandydatow": 0,
@@ -763,7 +794,7 @@
   {
    "nazwa": "Mabion",
    "stan": "",
-   "odwiedzone": 3,
+   "odwiedzone": 5,
    "oferty": [],
    "tytul": "Careers - Mabion",
    "kandydatow": 1,
@@ -809,9 +840,9 @@
      "tytul": "Clinical Project Manager",
      "miasta": [],
      "data": "",
+     "inne": false,
      "zdalna": false,
-     "url": "https://poltreg.bio/pl/kariera/",
-     "inne": false
+     "url": "https://poltreg.bio/pl/kariera/"
     }
    ],
    "tytul": "Poltreg – The future of medicine",
@@ -901,11 +932,11 @@
   },
   {
    "nazwa": "Bioton (Macierzysz)",
-   "stan": "HTTP 403",
-   "odwiedzone": 4,
+   "stan": "",
+   "odwiedzone": 5,
    "oferty": [],
    "tytul": "W Bioton zapewniamy kompleksowe rozwiązania w leczeniu cukrzycy",
-   "kandydatow": 0,
+   "kandydatow": 2,
    "ok": true,
    "ostatnio": "2026-12-23"
   },
@@ -1341,7 +1372,18 @@
    "nazwa": "EMC Szpital Geriatryczny im. Jana Pawła II (Katowice)",
    "stan": "",
    "odwiedzone": 5,
-   "oferty": [],
+   "oferty": [
+    {
+     "tytul": "Pielęgniarka / Pielęgniarz – Badania Kliniczne - Wrocław",
+     "miasta": [
+      "Wrocław"
+     ],
+     "data": "",
+     "inne": false,
+     "zdalna": false,
+     "url": "https://www.emc-sa.pl/pracuj-z-nami/oferty-pracy/pielegniarka-pielegniarz-badania-kliniczne-wroclaw?callback=L3ByYWN1ai16LW5hbWkvb2ZlcnR5LXByYWN5"
+    }
+   ],
    "tytul": "Katowice - Szpital Geriatryczny im. Jana Pawła II - EMC Instytut Medyczny SA",
    "kandydatow": 24,
    "ok": true,
@@ -1383,7 +1425,7 @@
    "odwiedzone": 5,
    "oferty": [],
    "tytul": "Kliniki leczenia niepłodności i laboratoria medyczne | Grupa INVICTA",
-   "kandydatow": 16,
+   "kandydatow": 13,
    "ok": true,
    "ostatnio": "2026-12-23"
   },
@@ -1699,7 +1741,7 @@
   },
   {
    "nazwa": "IQVIA",
-   "stan": "HTTP 404",
+   "stan": "HTTP 403",
    "odwiedzone": 0,
    "oferty": [],
    "kandydatow": 0,
@@ -1716,9 +1758,9 @@
       "Warszawa"
      ],
      "data": "2026-12-14",
+     "inne": true,
      "zdalna": false,
-     "url": "https://careers.iconplc.com/job/warsaw/project-manager-feasibility-site-activation-pm-senior-pm/3784/47775132288",
-     "inne": false
+     "url": "https://careers.iconplc.com/job/warsaw/project-manager-feasibility-site-activation-pm-senior-pm/3784/47775132288"
     },
     {
      "tytul": "Clinical Data Engineer",
@@ -1726,9 +1768,9 @@
       "Warszawa"
      ],
      "data": "2026-12-02",
+     "inne": true,
      "zdalna": false,
-     "url": "https://careers.iconplc.com/job/warsaw/clinical-data-engineer/3784/46881851968",
-     "inne": false
+     "url": "https://careers.iconplc.com/job/warsaw/clinical-data-engineer/3784/46881851968"
     },
     {
      "tytul": "Senior/Clinical Trial Manager - Biotech",
@@ -1737,9 +1779,9 @@
       "Gdańsk"
      ],
      "data": "2026-12-15",
+     "inne": true,
      "zdalna": false,
-     "url": "https://careers.iconplc.com/job/bucharest/senior-clinical-trial-manager-biotech/3784/46672263168",
-     "inne": true
+     "url": "https://careers.iconplc.com/job/bucharest/senior-clinical-trial-manager-biotech/3784/46672263168"
     },
     {
      "tytul": "Global Study Manager",
@@ -1747,9 +1789,9 @@
       "Warszawa"
      ],
      "data": "2026-10-21",
+     "inne": true,
      "zdalna": false,
-     "url": "https://careers.iconplc.com/job/madrid/global-study-manager/3784/46562888128",
-     "inne": true
+     "url": "https://careers.iconplc.com/job/madrid/global-study-manager/3784/46562888128"
     },
     {
      "tytul": "Clinical Data Risk Analyst - Mandarin speaker",
@@ -1757,9 +1799,9 @@
       "Warszawa"
      ],
      "data": "2026-12-10",
+     "inne": true,
      "zdalna": false,
-     "url": "https://careers.iconplc.com/job/sofia/clinical-data-risk-analyst-mandarin-speaker/3784/46562886080",
-     "inne": true
+     "url": "https://careers.iconplc.com/job/sofia/clinical-data-risk-analyst-mandarin-speaker/3784/46562886080"
     },
     {
      "tytul": "Senior Biostatistician",
@@ -1767,9 +1809,9 @@
       "Warszawa"
      ],
      "data": "2026-12-10",
+     "inne": true,
      "zdalna": false,
-     "url": "https://careers.iconplc.com/job/warsaw/senior-biostatistician/3784/46562882880",
-     "inne": false
+     "url": "https://careers.iconplc.com/job/warsaw/senior-biostatistician/3784/46562882880"
     },
     {
      "tytul": "Clinical Data Science Lead",
@@ -1777,9 +1819,9 @@
       "Warszawa"
      ],
      "data": "2026-12-11",
+     "inne": true,
      "zdalna": false,
-     "url": "https://careers.iconplc.com/job/johannesburg/clinical-data-science-lead/3784/46562881792",
-     "inne": true
+     "url": "https://careers.iconplc.com/job/johannesburg/clinical-data-science-lead/3784/46562881792"
     },
     {
      "tytul": "Clinical Data Risk Analyst",
@@ -1787,9 +1829,9 @@
       "Warszawa"
      ],
      "data": "2026-12-10",
+     "inne": true,
      "zdalna": false,
-     "url": "https://careers.iconplc.com/job/sofia/clinical-data-risk-analyst/3784/46565690688",
-     "inne": true
+     "url": "https://careers.iconplc.com/job/sofia/clinical-data-risk-analyst/3784/46565690688"
     },
     {
      "tytul": "Global Clinical Project Manager",
@@ -1797,9 +1839,9 @@
       "Warszawa"
      ],
      "data": "2026-12-21",
+     "inne": true,
      "zdalna": false,
-     "url": "https://careers.iconplc.com/job/barcelona/global-clinical-project-manager/3784/46565685568",
-     "inne": true
+     "url": "https://careers.iconplc.com/job/barcelona/global-clinical-project-manager/3784/46565685568"
     },
     {
      "tytul": "Clinical Python Developer",
@@ -1807,9 +1849,9 @@
       "Warszawa"
      ],
      "data": "2026-12-10",
+     "inne": true,
      "zdalna": false,
-     "url": "https://careers.iconplc.com/job/dublin/clinical-python-developer/3784/46565684800",
-     "inne": true
+     "url": "https://careers.iconplc.com/job/dublin/clinical-python-developer/3784/46565684800"
     },
     {
      "tytul": "Senior Regulatory Advisor",
@@ -1817,9 +1859,9 @@
       "Warszawa"
      ],
      "data": "2026-12-18",
+     "inne": true,
      "zdalna": false,
-     "url": "https://careers.iconplc.com/job/dublin/senior-regulatory-advisor/3784/47851507392",
-     "inne": true
+     "url": "https://careers.iconplc.com/job/dublin/senior-regulatory-advisor/3784/47851507392"
     },
     {
      "tytul": "Principal Medical Writer",
@@ -1827,209 +1869,9 @@
       "Gdańsk"
      ],
      "data": "2026-12-03",
+     "inne": true,
      "zdalna": false,
-     "url": "https://careers.iconplc.com/job/paris/principal-medical-writer/3784/47450112448",
-     "inne": true
-    },
-    {
-     "tytul": "Clinical Associate",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-12-10",
-     "zdalna": false,
-     "url": "https://careers.iconplc.com/job/warsaw/clinical-associate/3784/47646291840",
-     "inne": false
-    },
-    {
-     "tytul": "Integrated Timelines Study Manager",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-12-07",
-     "zdalna": false,
-     "url": "https://careers.iconplc.com/job/reading/integrated-timelines-study-manager/3784/47490283968",
-     "inne": true
-    },
-    {
-     "tytul": "Clinical Data Coordinator II",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-12-02",
-     "zdalna": false,
-     "url": "https://careers.iconplc.com/job/warsaw/clinical-data-coordinator-ii/3784/47427697792",
-     "inne": false
-    },
-    {
-     "tytul": "Senior Medical Writer",
-     "miasta": [
-      "Gdańsk"
-     ],
-     "data": "2026-11-17",
-     "zdalna": false,
-     "url": "https://careers.iconplc.com/job/reading/senior-medical-writer/3784/46989304256",
-     "inne": true
-    },
-    {
-     "tytul": "RWE Senior Medical Writer",
-     "miasta": [
-      "Gdańsk"
-     ],
-     "data": "2026-11-09",
-     "zdalna": false,
-     "url": "https://careers.iconplc.com/job/reading/rwe-senior-medical-writer/3784/46750137984",
-     "inne": true
-    },
-    {
-     "tytul": "Senior CRA",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-12-09",
-     "zdalna": false,
-     "url": "https://careers.iconplc.com/job/warsaw/senior-cra/3784/46621868864",
-     "inne": false
-    },
-    {
-     "tytul": "TMF Lead",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-11-23",
-     "zdalna": false,
-     "url": "https://careers.iconplc.com/job/warsaw/tmf-lead/3784/47165720000",
-     "inne": false
-    },
-    {
-     "tytul": "Clinical Research Coordinator",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-12-15",
-     "zdalna": false,
-     "url": "https://careers.iconplc.com/job/warsaw/clinical-research-coordinator/3784/46562886528",
-     "inne": false
-    },
-    {
-     "tytul": "Study Start Up Associate II (Italian Speaker)",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-12-10",
-     "zdalna": false,
-     "url": "https://careers.iconplc.com/job/warsaw/study-start-up-associate-ii-italian-speaker/3784/46562885312",
-     "inne": false
-    },
-    {
-     "tytul": "Principal Biostatistician",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-10-01",
-     "zdalna": false,
-     "url": "https://careers.iconplc.com/job/warsaw/principal-biostatistician/3784/46565690112",
-     "inne": false
-    },
-    {
-     "tytul": "Clinical Data Coordinator I",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-12-18",
-     "zdalna": false,
-     "url": "https://careers.iconplc.com/job/warsaw/clinical-data-coordinator-i/3784/47870339136",
-     "inne": false
-    },
-    {
-     "tytul": "Senior Medical Writer",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-11-11",
-     "zdalna": false,
-     "url": "https://careers.iconplc.com/job/swansea/senior-medical-writer/3784/46565687232",
-     "inne": true
-    },
-    {
-     "tytul": "Site Management Associate",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-12-01",
-     "zdalna": false,
-     "url": "https://careers.iconplc.com/job/warsaw/site-management-associate/3784/46565685952",
-     "inne": false
-    },
-    {
-     "tytul": "Global Clinical Delivery Manager",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-12-21",
-     "zdalna": false,
-     "url": "https://careers.iconplc.com/job/sofia/global-clinical-delivery-manager/3784/46565685824",
-     "inne": true
-    },
-    {
-     "tytul": "Site Management Associate II with German",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-12-21",
-     "zdalna": false,
-     "url": "https://careers.iconplc.com/job/sofia/site-management-associate-ii-with-german/3784/47953192960",
-     "inne": true
-    },
-    {
-     "tytul": "Clinical Trial Supply Manager",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-12-17",
-     "zdalna": false,
-     "url": "https://careers.iconplc.com/job/warsaw/clinical-trial-supply-manager/3784/47851506176",
-     "inne": false
-    },
-    {
-     "tytul": "Clinical Supplies Project Manager",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-12-17",
-     "zdalna": false,
-     "url": "https://careers.iconplc.com/job/warsaw/clinical-supplies-project-manager/3784/47851505664",
-     "inne": false
-    },
-    {
-     "tytul": "Manager, Feasibility and Site Activation",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-12-16",
-     "zdalna": false,
-     "url": "https://careers.iconplc.com/job/sofia/manager-feasibility-and-site-activation/3784/47818467968",
-     "inne": true
-    },
-    {
-     "tytul": "Study Start Up Associate I",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-12-21",
-     "zdalna": false,
-     "url": "https://careers.iconplc.com/job/czechia/study-start-up-associate-i/3784/47958954688",
-     "inne": true
-    },
-    {
-     "tytul": "TMF Specialist I",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-12-09",
-     "zdalna": false,
-     "url": "https://careers.iconplc.com/job/warsaw/tmf-specialist-i/3784/47623638976",
-     "inne": false
+     "url": "https://careers.iconplc.com/job/paris/principal-medical-writer/3784/47450112448"
     },
     {
      "tytul": "Project Manager - Independent DMC and Endpoint Adjudication",
@@ -2037,9 +1879,9 @@
       "Warszawa"
      ],
      "data": "2026-09-24",
+     "inne": true,
      "zdalna": false,
-     "url": "https://careers.iconplc.com/job/reading/project-manager-independent-dmc-and-endpoint-adjudication/3784/46562885440",
-     "inne": true
+     "url": "https://careers.iconplc.com/job/reading/project-manager-independent-dmc-and-endpoint-adjudication/3784/46562885440"
     },
     {
      "tytul": "COA Project Manager, Author Collaboration Unit",
@@ -2048,9 +1890,9 @@
       "Gdańsk"
      ],
      "data": "2026-12-21",
+     "inne": true,
      "zdalna": false,
-     "url": "https://careers.iconplc.com/job/budapest/coa-project-manager-author-collaboration-unit/3784/47967750976",
-     "inne": true
+     "url": "https://careers.iconplc.com/job/budapest/coa-project-manager-author-collaboration-unit/3784/47967750976"
     },
     {
      "tytul": "Senior Project Manager",
@@ -2058,9 +1900,9 @@
       "Warszawa"
      ],
      "data": "2026-12-21",
+     "inne": true,
      "zdalna": false,
-     "url": "https://careers.iconplc.com/job/paris/senior-project-manager/3784/47962265792",
-     "inne": true
+     "url": "https://careers.iconplc.com/job/paris/senior-project-manager/3784/47962265792"
     },
     {
      "tytul": "Project Manager – Risk Surveillance Team",
@@ -2068,9 +1910,9 @@
       "Warszawa"
      ],
      "data": "2026-12-15",
+     "inne": true,
      "zdalna": false,
-     "url": "https://careers.iconplc.com/job/madrid/project-manager-risk-surveillance-team/3784/47680828288",
-     "inne": true
+     "url": "https://careers.iconplc.com/job/madrid/project-manager-risk-surveillance-team/3784/47680828288"
     },
     {
      "tytul": "Global submission manager",
@@ -2078,9 +1920,9 @@
       "Warszawa"
      ],
      "data": "2026-12-11",
+     "inne": false,
      "zdalna": false,
-     "url": "https://careers.iconplc.com/job/warsaw/global-submission-manager/3784/47462054208",
-     "inne": false
+     "url": "https://careers.iconplc.com/job/warsaw/global-submission-manager/3784/47462054208"
     },
     {
      "tytul": "Senior Medical Coding Specialist",
@@ -2088,9 +1930,9 @@
       "Warszawa"
      ],
      "data": "2026-12-02",
+     "inne": true,
      "zdalna": false,
-     "url": "https://careers.iconplc.com/job/warsaw/senior-medical-coding-specialist/3784/47421712256",
-     "inne": false
+     "url": "https://careers.iconplc.com/job/warsaw/senior-medical-coding-specialist/3784/47421712256"
     },
     {
      "tytul": "CSM/ Project Manager",
@@ -2098,9 +1940,9 @@
       "Warszawa"
      ],
      "data": "2026-12-21",
+     "inne": false,
      "zdalna": false,
-     "url": "https://careers.iconplc.com/job/warsaw/csm-project-manager/3784/47953906368",
-     "inne": false
+     "url": "https://careers.iconplc.com/job/warsaw/csm-project-manager/3784/47953906368"
     },
     {
      "tytul": "Group Lead, FSA",
@@ -2108,63 +1950,13 @@
       "Warszawa"
      ],
      "data": "2026-12-15",
+     "inne": true,
      "zdalna": false,
-     "url": "https://careers.iconplc.com/job/bucharest/group-lead-fsa/3784/47792108864",
-     "inne": true
-    },
-    {
-     "tytul": "Project Analyst I",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-12-15",
-     "zdalna": false,
-     "url": "https://careers.iconplc.com/job/warsaw/project-analyst-i/3784/47792108736",
-     "inne": false
-    },
-    {
-     "tytul": "Medical Director - Immunology",
-     "miasta": [
-      "Gdańsk"
-     ],
-     "data": "2026-11-24",
-     "zdalna": false,
-     "url": "https://careers.iconplc.com/job/livingston/medical-director-immunology/3784/47195354240",
-     "inne": true
-    },
-    {
-     "tytul": "Senior Programmer",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-12-16",
-     "zdalna": false,
-     "url": "https://careers.iconplc.com/job/johannesburg/senior-programmer/3784/46672263232",
-     "inne": true
-    },
-    {
-     "tytul": "Lead, Site Resourcing",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-10-09",
-     "zdalna": false,
-     "url": "https://careers.iconplc.com/job/warsaw/lead-site-resourcing/3784/46562886912",
-     "inne": false
-    },
-    {
-     "tytul": "Site Specialist II",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-12-15",
-     "zdalna": false,
-     "url": "https://careers.iconplc.com/job/czechia/site-specialist-ii/3784/46562884096",
-     "inne": true
+     "url": "https://careers.iconplc.com/job/bucharest/group-lead-fsa/3784/47792108864"
     }
    ],
    "tytul": "Search Poland Jobs at ICON",
-   "kandydatow": 80,
+   "kandydatow": 42,
    "ok": true,
    "ostatnio": "2026-12-23"
   },
@@ -2202,7 +1994,7 @@
    "odwiedzone": 5,
    "oferty": [],
    "tytul": "Aktualne oferty pracy | Centrum Medyczne Medicover",
-   "kandydatow": 42,
+   "kandydatow": 43,
    "ok": true,
    "ostatnio": "2026-12-23"
   },
@@ -2394,11 +2186,11 @@
   },
   {
    "nazwa": "Gdański Uniwersytet Medyczny",
-   "stan": "HTTP 403",
+   "stan": "",
    "odwiedzone": 5,
    "oferty": [],
    "tytul": "Strona Główna | Gdański Uniwersytet Medyczny",
-   "kandydatow": 4,
+   "kandydatow": 2,
    "ok": true,
    "ostatnio": "2026-12-23"
   },
@@ -2421,61 +2213,77 @@
      "tytul": "Asystent badań klinicznych (CTA) - staż | praktyki płatne",
      "miasta": [],
      "data": "",
+     "inne": false,
      "zdalna": false,
-     "url": "https://www.biostat.com.pl/cta-staz-praktyki.php",
-     "inne": false
+     "url": "https://www.biostat.com.pl/cta-staz-praktyki.php"
     },
     {
      "tytul": "Account Specialist – Clinical Research (Entry Level)",
      "miasta": [],
      "data": "",
+     "inne": false,
      "zdalna": false,
-     "url": "https://www.biostat.com.pl/account-specialist-entry-level.php",
-     "inne": false
+     "url": "https://www.biostat.com.pl/account-specialist-entry-level.php"
     },
     {
      "tytul": "Project Manager / CRA",
      "miasta": [],
      "data": "",
+     "inne": false,
      "zdalna": false,
-     "url": "https://www.biostat.com.pl/praca-project-manager-cra.php",
-     "inne": false
+     "url": "https://www.biostat.com.pl/praca-project-manager-cra.php"
     },
     {
      "tytul": "Monitor Badań Klinicznych - CRA",
      "miasta": [],
      "data": "",
+     "inne": false,
      "zdalna": false,
-     "url": "https://www.biostat.com.pl/monitor-badan-klinicznych.php",
-     "inne": false
+     "url": "https://www.biostat.com.pl/monitor-badan-klinicznych.php"
     },
     {
      "tytul": "Project Manager - Badania Kliniczne",
      "miasta": [],
      "data": "",
+     "inne": false,
      "zdalna": false,
-     "url": "https://www.biostat.com.pl/clinical-project-manager.php",
-     "inne": false
+     "url": "https://www.biostat.com.pl/clinical-project-manager.php"
     },
     {
      "tytul": "Clinical Research Associate (CRA)",
      "miasta": [],
      "data": "",
+     "inne": false,
      "zdalna": false,
-     "url": "https://www.biostat.com.pl/cra.php",
-     "inne": false
+     "url": "https://www.biostat.com.pl/cra.php"
     },
     {
      "tytul": "Clinical Trial Assistant",
      "miasta": [],
      "data": "",
+     "inne": false,
      "zdalna": false,
-     "url": "https://www.biostat.com.pl/clinical-trail-assistant.php",
-     "inne": false
+     "url": "https://www.biostat.com.pl/clinical-trail-assistant.php"
+    },
+    {
+     "tytul": "Nasi klienci i partnerzy w Badaniach Klinicznych i Obserwacyjnych",
+     "miasta": [],
+     "data": "",
+     "inne": false,
+     "zdalna": false,
+     "url": "https://www.biostat.com.pl/praca-badania-kliniczne.php"
+    },
+    {
+     "tytul": "Artykuły o praktykach, stażach i pracy w Biostat",
+     "miasta": [],
+     "data": "",
+     "inne": false,
+     "zdalna": false,
+     "url": "https://www.biostat.com.pl/kariera/praktyki"
     }
    ],
    "tytul": "Biostat® kompleksowe CRO | Badania kliniczne | Statystyka | | Analizy",
-   "kandydatow": 41,
+   "kandydatow": 39,
    "ok": true,
    "ostatnio": "2026-12-23"
   },
@@ -2518,9 +2326,9 @@
      "tytul": "Senior Project Manager",
      "miasta": [],
      "data": "2026-12-07",
+     "inne": true,
      "zdalna": false,
-     "url": "https://optimapharm-doo.talentlyft.com/optimapharm-doo-epx-eut/jobs/senior-project-manager-cmwZ",
-     "inne": false
+     "url": "https://optimapharm-doo.talentlyft.com/optimapharm-doo-epx-eut/jobs/senior-project-manager-cmwZ"
     }
    ],
    "tytul": "Optimapharm | Global CRO Services | 40+ Countries",
@@ -2580,12 +2388,11 @@
   },
   {
    "nazwa": "Medicalgorithmics",
-   "stan": "",
-   "odwiedzone": 5,
+   "stan": "HTTP 403",
+   "odwiedzone": 0,
    "oferty": [],
-   "tytul": "Medicalgorithmics - The most effective technology solutions for cardiology",
-   "kandydatow": 5,
-   "ok": true,
+   "kandydatow": 0,
+   "ok": false,
    "ostatnio": "2026-12-23"
   },
   {
@@ -2620,11 +2427,11 @@
   },
   {
    "nazwa": "Scope Fluidics",
-   "stan": "HTTP 403",
-   "odwiedzone": 3,
+   "stan": "",
+   "odwiedzone": 5,
    "oferty": [],
    "tytul": "Scope Fluidics - SCOPE FLUIDICS",
-   "kandydatow": 0,
+   "kandydatow": 2,
    "ok": true,
    "ostatnio": "2026-12-23"
   },
@@ -2779,9 +2586,9 @@
       "Warszawa"
      ],
      "data": "2026-12-23",
+     "inne": false,
      "zdalna": false,
-     "url": "https://astrazeneca.wd3.myworkdayjobs.com/pl-PL/Careers/job/Poland---Warsaw/Associate-Director--Senior-Patient-Safety-Scientist_R-267240?q=Poland+clinical",
-     "inne": false
+     "url": "https://astrazeneca.wd3.myworkdayjobs.com/pl-PL/Careers/job/Poland---Warsaw/Associate-Director--Senior-Patient-Safety-Scientist_R-267240?q=Poland+clinical"
     },
     {
      "tytul": "Clinical Supply Associate (12 months fixed term/secondment)",
@@ -2789,9 +2596,9 @@
       "Warszawa"
      ],
      "data": "2026-12-22",
+     "inne": false,
      "zdalna": false,
-     "url": "https://astrazeneca.wd3.myworkdayjobs.com/pl-PL/Careers/job/Poland---Warsaw/Clinical-Supply-Associate--12-months-fixed-term-secondment-_R-267146?q=Poland+clinical",
-     "inne": false
+     "url": "https://astrazeneca.wd3.myworkdayjobs.com/pl-PL/Careers/job/Poland---Warsaw/Clinical-Supply-Associate--12-months-fixed-term-secondment-_R-267146?q=Poland+clinical"
     },
     {
      "tytul": "Senior Statistical Programmer I / II",
@@ -2799,9 +2606,9 @@
       "Warszawa"
      ],
      "data": "2026-12-11",
+     "inne": false,
      "zdalna": false,
-     "url": "https://astrazeneca.wd3.myworkdayjobs.com/pl-PL/Careers/job/Poland---Warsaw/Senior-Statistical-Programmer-I---II_R-261639?q=Poland+clinical",
-     "inne": false
+     "url": "https://astrazeneca.wd3.myworkdayjobs.com/pl-PL/Careers/job/Poland---Warsaw/Senior-Statistical-Programmer-I---II_R-261639?q=Poland+clinical"
     }
    ],
    "tytul": "Working at AstraZeneca",
@@ -2811,42 +2618,11 @@
   },
   {
    "nazwa": "GSK",
-   "stan": "",
+   "stan": "HTTP 429",
    "odwiedzone": 9,
-   "oferty": [
-    {
-     "tytul": "Regulatory Manager, Delivery - CMC RA Excellence, New Registration",
-     "miasta": [
-      "Poznań"
-     ],
-     "data": "2026-12-21",
-     "zdalna": false,
-     "url": "https://gsk.wd5.myworkdayjobs.com/pl-PL/GSKCareers/job/Poznan-Grunwaldzka/Regulatory-Manager--Delivery---CMC-RA-Excellence--New-Registration_452791-1?q=Poland+clinical",
-     "inne": false
-    },
-    {
-     "tytul": "Clinical Operations Specialist",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-12-09",
-     "zdalna": false,
-     "url": "https://gsk.wd5.myworkdayjobs.com/pl-PL/GSKCareers/job/Warsaw/Clinical-Operations-Specialist_452639-2?q=Poland+clinical",
-     "inne": false
-    },
-    {
-     "tytul": "Data Management Quality Lead (Data Lead)",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-12-22",
-     "zdalna": false,
-     "url": "https://gsk.wd5.myworkdayjobs.com/pl-PL/GSKCareers/job/Warsaw/Data-Management-Quality-Lead--Data-Lead-_452688-2?q=Poland+clinical",
-     "inne": false
-    }
-   ],
+   "oferty": [],
    "tytul": "Szukaj ofert pracy",
-   "kandydatow": 17,
+   "kandydatow": 21,
    "ok": true,
    "ostatnio": "2026-12-23"
   },
@@ -2862,12 +2638,11 @@
   },
   {
    "nazwa": "Syneos Health",
-   "stan": "",
-   "odwiedzone": 3,
+   "stan": "HTTP 403",
+   "odwiedzone": 0,
    "oferty": [],
-   "tytul": "Syneos Health | Biopharma Solutions Organization & CRO",
-   "kandydatow": 2,
-   "ok": true,
+   "kandydatow": 0,
+   "ok": false,
    "ostatnio": "2026-12-23"
   },
   {
