@@ -1,10 +1,10 @@
 // Obchodzi publiczne strony kariery firm z firmy.json i zapisuje do strony.json oferty związane z badaniami klinicznymi w Polsce.
 // Zasady: przestrzega robots.txt, przedstawia się, nie omija zabezpieczeń (odmowa = pominięcie), nie wchodzi na portale z ogłoszeniami.
 const fs = require('fs'), path = require('path');
-const { chromium } = require('playwright');
+let pw; try { pw = require('playwright-core'); } catch { pw = require('playwright'); } const { chromium } = pw;
 const ROOT = path.join(__dirname, '..'), UA = 'CTEC-jobs/1.0 (+https://www.ct-ec.eu/jobs/)';
 const TYLKO = process.argv[2] ? new RegExp(process.argv[2], 'i') : null, WYJ = process.argv[3] || path.join(ROOT, 'strony.json');
-const NARAZ = 6, MAX_STRON = 5, MAX_OFERT = 40, NA_FIRME = 150e3, KONIEC = Date.now() + 40 * 60e3, DZIS = new Date().toISOString().slice(0, 10), STARE = 120;
+const NARAZ = 8, MAX_STRON = 5, MAX_OFERT = 40, NA_FIRME = 240e3, KONIEC = Date.now() + 40 * 60e3, DZIS = new Date().toISOString().slice(0, 10), STARE = 120;
 const ZAKAZ = /(^|\.)(linkedin|pracuj|praca|indeed|jooble|facebook|instagram|youtube|twitter|x|google|olx|goldenline|glassdoor|aplikuj|gowork|rocketjobs|nofluffjobs|justjoin|mp)\.(com|pl|it)$/;
 
 const KLIN = /clinical|\bCRAs?\b|\bCTAs?\b|\bCRC\b|trial|study (start|coord|manag|deliver|assoc)|site (activation|contract|monitor|manag|coord)|start.?up (spec|assoc|manag|lead)|\bSSU\b|regulatory|pharmacovig|drug safety|patient safety|biostat|statistical program|\bSAS\b|\be?TMF\b|\bGCP\b|medical (monitor|writ|advis|affairs|scien)|feasib|epidemiolog|badani\p{L}*[\s-]+klinicz|badacz|badawcz|farmakowigil|rejestracj\p{L}* lek/iu;
@@ -50,7 +50,7 @@ async function otworz(ctx, u, czekaj = 1500) {
     if (!await robots(p.url())) return { blad: 'robots' };
     await p.waitForLoadState('networkidle', { timeout: 6e3 }).catch(() => {}); await p.waitForTimeout(czekaj);
     if (/just a moment|attention required|security check|access denied/i.test(await p.title())) return { blad: 'zabezpieczenie' };
-    const w = { url: p.url(), tytul: '', linki: [], nag: [], tekst: '', ld: [], data: '' };
+    const w = { strona: norm(await p.title()).slice(0, 90), url: p.url(), tytul: '', linki: [], nag: [], tekst: '', ld: [], data: '' };
     for (const f of p.frames()) {
       if (f !== p.mainFrame() && (!/^https?:/.test(f.url()) || !(KARIERA.test(f.url()) || ATS.test(f.url())) || !await robots(f.url()))) continue;
       const d = await f.evaluate(() => {
@@ -80,14 +80,19 @@ const dataPL = t => { const m = t.match(/(\d{1,2}) (stycznia|lutego|marca|kwietn
 const miejsceLD = x => [].concat(x.jobLocation || []).map(l => { const a = l?.address || {}; return typeof a === 'string' ? a : [a.addressLocality, a.addressCountry?.name || a.addressCountry].filter(Boolean).join(', '); }).join('; ');
 const czyPL = s => /\bPL\b|\bPOL\b|Poland|Polska/i.test(s) || miasta(s).length > 0;
 
+const NR = '(\\d{1,2})[.\\/-](\\d{1,2})[.\\/-](20\\d\\d)', TERMIN = /(termin\p{L}*|do dnia|składa\p{L}*|nadsyła\p{L}*|ważn\p{L}* do|aplikuj do|deadline|closing date|apply by|expires?)/giu;
+function poTerminie(t) { // termin składania zgłoszeń minął?
+  let ost = ''; for (const m of t.matchAll(TERMIN)) { const c = t.slice(m.index, m.index + 160), n = c.match(new RegExp(NR)), i = c.match(/20\d\d-\d\d-\d\d/), d = n ? `${n[3]}-${n[2].padStart(2, '0')}-${n[1].padStart(2, '0')}` : i ? i[0] : dataPL(c); if (d > ost) ost = d; }
+  return ost !== '' && ost < DZIS;
+}
 async function firma(ctx, f) {
   const T0 = Date.now(), w = { nazwa: f.nazwa, stan: '', odwiedzone: 0, oferty: [] }, byly = new Set(), kol = [[f.url, 0]], kand = new Map(), global = !!f.swiat;
   const klucz = u => u.replace(/#(?!\/).*$/, '').replace(/\/$/, '');
   const host = new URL(f.url).hostname.replace(/^www\./, '').split('.').slice(-2).join('.');
-  while (kol.length && w.odwiedzone < MAX_STRON && Date.now() - T0 < NA_FIRME) {
+  while (kol.length && w.odwiedzone < (global ? 9 : MAX_STRON) && Date.now() - T0 < NA_FIRME) {
     kol.sort((a, b) => b[1] - a[1]); const [u, pkt] = kol.shift(); if (byly.has(klucz(u))) continue; byly.add(klucz(u));
     const s = await otworz(ctx, u, 2500); if (s.blad) { w.stan = w.stan || s.blad; continue; }
-    w.odwiedzone++; byly.add(klucz(s.url)); const kar = KARIERA.test(new URL(s.url).pathname + new URL(s.url).hostname) || pkt >= 3;
+    w.odwiedzone++; w.tytul = w.tytul || s.strona; byly.add(klucz(s.url)); const kar = KARIERA.test(new URL(s.url).pathname + new URL(s.url).hostname) || pkt >= 3;
     w.kariera = w.kariera || kar;
     for (const x of s.ld) kand.set(x.url || s.url + '#' + x.title, { t: norm(x.title), u: x.url || s.url, ld: x, b: '' });
     if (kar) for (const h of s.nag) if (h.t.length >= 5 && h.t.length <= 120 && KLIN.test(h.t) && ROLA.test(h.t) && !NIE.test(h.t)) kand.set(s.url + '#' + h.t, { t: h.t, u: s.url, b: '', nag: h.b });
@@ -95,6 +100,7 @@ async function firma(ctx, f) {
       let o; try { o = new URL(l.u); } catch { continue; } if (!/^https?:$/.test(o.protocol) || ZAKAZ.test(o.hostname)) continue;
       const swoj = o.hostname.endsWith(host) || ATS.test(o.hostname), k = klucz(l.u); if (byly.has(k) && !/#./.test(l.u)) continue;
       if (kar && !l.m && swoj && l.t.length >= 5 && l.t.length <= 160 && ROLA.test(l.t) && !NIE.test(l.t) && !/\.pdf$/i.test(o.pathname) === true && o.pathname.length > 1) { if (!kand.has(k)) kand.set(k, { t: l.t, u: l.u, b: l.b }); continue; }
+      if (kar && swoj && (/^(następna|next|dalej|›|»|>|older|load more|pokaż więcej)/i.test(l.t) || (/^\d{1,2}$/.test(l.t) && +l.t > 1 && +l.t < 12)) && /page|strona|\bp=|offset|start|[&?/]\w*=?\d+/i.test(l.u)) { kol.push([l.u, 4]); continue; }
       const op = l.t.slice(0, 60) + ' ' + decodeURIComponent(o.pathname.replace(/%(?![0-9a-f]{2})/gi, '')) + ' ' + (ATS.test(o.hostname) ? o.hostname : '');
       if (l.t.length < 70 && KARIERA.test(op) && !NIEKAR.test(op + l.u) && (swoj || KARIERA.test(o.hostname + o.pathname))) {
         const wsz = /oferty.{0,3}pracy|aktualne|wszystkie|vacanc|open.positions|current|opportunit|search|view all|find|ogłoszenia/iu.test(op); kol.push([l.u, (ATS.test(o.hostname) ? 5 : 0) + (wsz ? 3 : 0) + (KARIERA.test(o.pathname) ? 2 : 1)]);
@@ -102,7 +108,7 @@ async function firma(ctx, f) {
     }
   }
   w.kandydatow = kand.size;
-  const L = [...kand.values()].sort((a, b) => KLIN.test(b.t) - KLIN.test(a.t)).slice(0, MAX_OFERT), po = new Set();
+  const L = [...kand.values()].sort((a, b) => KLIN.test(b.t) - KLIN.test(a.t)).slice(0, global ? 70 : MAX_OFERT), po = new Set();
   for (const k of L) {
     if (Date.now() - T0 > NA_FIRME) { w.stan = w.stan || 'limit czasu'; break; }
     let { t, u } = k, ld = k.ld, tekst = k.nag || '', data = '', s = null;
@@ -110,6 +116,7 @@ async function firma(ctx, f) {
     if (ld) { tekst = tekst || norm(String(ld.description || '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/<[^>]+>/g, ' ')); data = dzien(ld.datePosted) || data; if (ld.validThrough && dzien(ld.validThrough) && dzien(ld.validThrough) < DZIS) continue; t = norm(ld.title) || t; }
     data = data || dataPL(k.b); if (data && wiek(data) > STARE) continue;
     if (/oferta (jest )?(nieaktualna|wygasła|zakończona)|rekrutacja zakończona|no longer (available|accepting)|job (has )?expired/i.test(tekst)) continue;
+    if (poTerminie(tekst) || /archiwaln/i.test(u + ' ' + t)) continue;
     const tr = (tekst.match(TRESC) || []).length; if (!KLIN.test(t) && tr < 3) continue;           // sam tytuł albo wyraźny temat w treści
     if (!ROLA.test(t) || NIE.test(t)) continue;
     if (!ld && !/aplikuj|wyślij|cv\b|apply|wymagania|oczekujemy|oferujemy|requirements|responsibilit|obowiązk|qualifications|zakres zada/i.test(tekst)) continue; // to musi być ogłoszenie
