@@ -4,16 +4,17 @@ const fs = require('fs'), path = require('path');
 let pw; try { pw = require('playwright-core'); } catch { pw = require('playwright'); } const { chromium } = pw;
 const ROOT = path.join(__dirname, '..'), UA = 'CTEC-jobs/1.0 (+https://www.ct-ec.eu/jobs/)';
 const TYLKO = process.argv[2] ? new RegExp(process.argv[2], 'i') : null, WYJ = process.argv[3] || path.join(ROOT, 'strony.json');
-const NARAZ = 8, MAX_STRON = 5, MAX_OFERT = 40, NA_FIRME = 240e3, KONIEC = Date.now() + 40 * 60e3, DZIS = new Date().toISOString().slice(0, 10), STARE = 120;
+const NARAZ = 10, MAX_STRON = 5, MAX_OFERT = 40, NA_FIRME = 240e3, KONIEC = Date.now() + 45 * 60e3, DZIS = new Date().toISOString().slice(0, 10), STARE = 120;
 const ZAKAZ = /(^|\.)(linkedin|pracuj|praca|indeed|jooble|facebook|instagram|youtube|twitter|x|google|olx|goldenline|glassdoor|aplikuj|gowork|rocketjobs|nofluffjobs|justjoin|mp)\.(com|pl|it)$/;
 
-const KLIN = /clinical|\bCRAs?\b|\bCTAs?\b|\bCRC\b|trial|study (start|coord|manag|deliver|assoc)|site (activation|contract|monitor|manag|coord)|start.?up (spec|assoc|manag|lead)|\bSSU\b|regulatory|pharmacovig|drug safety|patient safety|biostat|statistical program|\bSAS\b|\be?TMF\b|\bGCP\b|medical (monitor|writ|advis|affairs|scien)|feasib|epidemiolog|badani\p{L}*[\s-]+klinicz|badacz|badawcz|farmakowigil|rejestracj\p{L}* lek/iu;
+const KLIN = /clinical|\bCRAs?\b|\bCTAs?\b|\bCRC\b|trial|study (start|coord|manag|deliver|assoc)|site (activation|contract|monitor|manag|coord)|start.?up (spec|assoc|manag|lead)|\bSSU\b|regulatory|pharmacovig|drug safety|patient safety|biostat|statistical program|\bSAS\b|\be?TMF\b|\bGCP\b|medical (monitor|writ|advis|affairs|scien)|feasib|epidemiologist|badani\p{L}*[\s-]+klinicz|badacz|badawcz|farmakowigil|rejestracj\p{L}* lek/iu;
 const TRESC = /badani\p{L}*\s+klinicz\p{L}*|clinical (trial|research|stud|operation|development)\p{L}*|\bGCP\b|protoko\p{L}* badania|pharmacovigilance/giu;
 const ROLA = /koordynator|specjalist|asystent|pielęgniar|położn|lekarz|badacz|kierowni|dyrektor|menedżer|menadżer|manager|associate|co-?ordinator|specialist|scientist|monitor\b|\bCRA\b|\bCTA\b|\bCRC\b|analyst|analityk|director|\blead\b|\bhead\b|physician|nurse|programmer|programist|developer|engineer|inżynier|writer|statisti|statysty|officer|expert|ekspert|staż|intern\b|internship|trainee|technik|technician|laborant|diagnost|administrator|assistant|advis|doradc|rejestrator|recepcjon|farmaceut|pharmacist|partner|consultant|konsultant|researcher|naukow|biotechnolog|biolog|chemi[ks]|postdoc|adiunkt/iu;
-const NIE = /cookie|polityk|regulamin|rodo|privacy|umów|umawia|rejestracja online|nasi (lekarze|specjaliści)|znajdź lekarza|cennik|poradni|przeczytaj|blog|webinar|konferenc|szkoleni|przetarg|zapytani\p{L}* ofert|employee spotlight|historia|dla (lekarz|pacjent)|case stud|whitepaper|spotkaj|poznaj|meet /iu;
+const NIE = /kurs\b|pakiet|szkole[nń]|zyskasz|zobacz więcej|sprawdź|statystyka w|cookie|polityk|regulamin|rodo|privacy|umów|umawia|rejestracja online|nasi (lekarze|specjaliści)|znajdź lekarza|cennik|poradni|przeczytaj|blog|webinar|konferenc|szkoleni|przetarg|zapytani\p{L}* ofert|employee spotlight|historia|dla (lekarz|pacjent)|case stud|whitepaper|spotkaj|poznaj|meet /iu;
+const INNE = /marketing|\bseo\b|grafik|copywriter|social media|content|prawn|kadr|płac|księg|ekonomist|socjolog|zarządu|recepcj|kierowc|sprząt|magazyn|kucharz|epidemiologiczn|zakup|sprzedaż|sales|account|business|finan|\bhr\b|payroll|legal|spawacz|elektryk|konserwator/iu; // przy ogólnym tytule: na pewno nie badania kliniczne
 const KARIERA = /karier|career|oferty.{0,3}pracy|\/praca\b|^praca|rekrutac|recruit|\bjobs?\b|vacanc|open.positions|dołącz|join.(us|our)|pracuj.z|work.with.us|zatrudni|ogłoszenia.o.prac|wolne.(stanow|etat)|elevato|erecruiter|traffit|pracujunas|teamtailor|personio|recruitee|workable|bamboohr|talentlyft/iu;
 const NIEKAR = /rekrutac\p{L}* (do badani|pacjent|uczestnik)|udział w bada|patient recruit|przetarg|studi(a|ów)|klauzul|\.pdf|mailto:|tel:|privacy|rodo/iu;
-const ATS = /elevato\.net|erecruiter\.pl|traffit\.com|pracujunas\.pl|teamtailor\.com|personio\.(com|de)|recruitee\.com|workable\.com|bamboohr\.com|talentlyft\.com|smartrecruiters\.com|greenhouse\.io|lever\.co|ashbyhq\.com|emplo\.com|tomhrm\.com|hrlink|myworkdayjobs\.com/i;
+const ATS = /elevato\.net|erecruiter\.pl|traffit\.com|pracujunas\.pl|teamtailor\.com|personio\.(com|de)|recruitee\.com|workable\.com|bamboohr\.com|talentlyft\.com|smartrecruiters\.com|greenhouse\.io|lever\.co|ashbyhq\.com|emplo\.com|tomhrm\.com|hrlink|myworkdayjobs\.com|icims\.com/i;
 const MIASTA = { Warszawa: 'Warszaw|Warsaw', Kraków: 'Krak[oó]w|Cracow', Gdańsk: 'Gda[nń]sk', Wrocław: 'Wroc[lł]aw', Poznań: 'Pozna[nń]', Łódź: '[LŁ][oó]d[zź]', Katowice: 'Katowic', Lublin: 'Lublin', Szczecin: 'Szczecin', Bydgoszcz: 'Bydgoszcz', Gdynia: 'Gdyni', Rzeszów: 'Rzesz[oó]w', Białystok: 'Bia[lł]ystok', Częstochowa: 'Częstochow', Kielce: 'Kielc', Toruń: 'Toru[nń]', Olsztyn: 'Olsztyn', Gliwice: 'Gliwic', Zabrze: 'Zabrz', Opole: 'Opol[eu]', Tarnów: 'Tarn[oó]w', Radom: 'Radom', Puławy: 'Puław', Siedlce: 'Siedlc', Sopot: 'Sopo[ct]', 'Zielona Góra': 'Zielon\\p{L}+ G[oó]r', Elbląg: 'Elbl[aą]g', Legnica: 'Legnic', Grudziądz: 'Grudzi[aą]d', Piaseczno: 'Piaseczn', 'Bielsko-Biała': 'Bielsk' };
 const M = Object.entries(MIASTA).map(([m, w]) => [m, new RegExp('(?<!\\p{L})(' + w + ')', 'iu')]);
 const miasta = t => M.filter(([, w]) => w.test(t)).map(([m]) => m);
@@ -86,7 +87,7 @@ function poTerminie(t) { // termin składania zgłoszeń minął?
   return ost !== '' && ost < DZIS;
 }
 async function firma(ctx, f) {
-  const T0 = Date.now(), w = { nazwa: f.nazwa, stan: '', odwiedzone: 0, oferty: [] }, byly = new Set(), kol = [[f.url, 0]], kand = new Map(), global = !!f.swiat;
+  const T0 = Date.now(), w = { nazwa: f.nazwa, stan: '', odwiedzone: 0, oferty: [] }, byly = new Set(), kol = [f.url, ...(f.strony || [])].map((u, i) => [u, i || f.strony ? 6 : 0]), kand = new Map(), global = !!f.swiat;
   const klucz = u => u.replace(/#(?!\/).*$/, '').replace(/\/$/, '');
   const host = new URL(f.url).hostname.replace(/^www\./, '').split('.').slice(-2).join('.');
   while (kol.length && w.odwiedzone < (global ? 9 : MAX_STRON) && Date.now() - T0 < NA_FIRME) {
@@ -109,30 +110,32 @@ async function firma(ctx, f) {
   }
   w.kandydatow = kand.size;
   const L = [...kand.values()].sort((a, b) => KLIN.test(b.t) - KLIN.test(a.t)).slice(0, global ? 70 : MAX_OFERT), po = new Set();
+  const nie = (t, p) => { if (KLIN.test(t)) console.log(`   - ${f.nazwa}: ${t.slice(0, 80)} [${p}]`); };
   for (const k of L) {
     if (Date.now() - T0 > NA_FIRME) { w.stan = w.stan || 'limit czasu'; break; }
     let { t, u } = k, ld = k.ld, tekst = k.nag || '', data = '', s = null;
-    if (!k.nag && (!ld || !ld.description)) { s = await otworz(ctx, u, 800); if (s.blad) { if (/^HTTP 4/.test(s.blad)) continue; if (s.blad === 'robots') continue; continue; } tekst = s.tekst; data = dzien(s.data); ld = s.ld.length === 1 ? s.ld[0] : ld; }
+    if (!k.nag && (!ld || !ld.description)) { s = await otworz(ctx, u, 800); if (s.blad) { nie(t, s.blad); continue; } tekst = s.tekst; data = dzien(s.data); ld = s.ld.length === 1 ? s.ld[0] : ld; }
     if (ld) { tekst = tekst || norm(String(ld.description || '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/<[^>]+>/g, ' ')); data = dzien(ld.datePosted) || data; if (ld.validThrough && dzien(ld.validThrough) && dzien(ld.validThrough) < DZIS) continue; t = norm(ld.title) || t; }
-    data = data || dataPL(k.b); if (data && wiek(data) > STARE) continue;
+    data = data || dataPL(k.b); if (data && wiek(data) > STARE) { nie(t, 'stare ' + data); continue; }
     if (/oferta (jest )?(nieaktualna|wygasła|zakończona)|rekrutacja zakończona|no longer (available|accepting)|job (has )?expired/i.test(tekst)) continue;
-    if (poTerminie(tekst) || /archiwaln/i.test(u + ' ' + t)) continue;
-    const tr = (tekst.match(TRESC) || []).length; if (!KLIN.test(t) && tr < 3) continue;           // sam tytuł albo wyraźny temat w treści
+    if (poTerminie(tekst) || /archiwaln/i.test(u + ' ' + t)) { nie(t, 'po terminie'); continue; }
+    const tr = (tekst.match(TRESC) || []).length; if (!KLIN.test(t) && (tr < 3 || INNE.test(t))) continue;           // sam tytuł albo wyraźny temat w treści
     if (!ROLA.test(t) || NIE.test(t)) continue;
-    if (!ld && !/aplikuj|wyślij|cv\b|apply|wymagania|oczekujemy|oferujemy|requirements|responsibilit|obowiązk|qualifications|zakres zada/i.test(tekst)) continue; // to musi być ogłoszenie
+    if (!ld && !/aplikuj|wyślij|cv\b|apply|wymagania|oczekujemy|oferujemy|requirements|responsibilit|obowiązk|qualifications|zakres zada/i.test(tekst)) { nie(t, 'to nie ogłoszenie'); continue; } // to musi być ogłoszenie
     const gd = ld ? miejsceLD(ld) : '', blisko = gd || [t, k.b, u].join(' '), pocz = tekst.slice(0, 1500);
-    if (gd ? !czyPL(gd) : global ? !(czyPL(blisko) || czyPL(pocz)) : (ZAGR.test(blisko) && !czyPL(blisko))) continue;
+    if (!global && !czyPL(gd + ' ' + blisko) && ZAGR.test(gd + ' ' + blisko + ' ' + tekst.slice(0, 6000)) && !czyPL(tekst)) { nie(t, 'zagranica'); continue; }
+    if (gd ? !czyPL(gd) && !czyPL(tekst.slice(0, 400)) : global ? !(czyPL(blisko) || czyPL(pocz)) : (ZAGR.test(blisko) && !czyPL(blisko))) { nie(t, 'miejsce ' + gd.slice(0, 40)); continue; }
     let m = miasta(blisko); if (!m.length) m = miasta(pocz).slice(0, 2); if (!m.length && !global) m = miasta(f.nazwa);
     const n = norm(t).toLowerCase() + m; if (po.has(n)) continue; po.add(n);
     const link = u.replace(/^http:/, 'https:'); if (!/^https:\/\/[^\s"'<>]+$/.test(link)) continue;
-    w.oferty.push({ tytul: norm(t).slice(0, 160), miasta: m, data: data || '', zdalna: /zdaln|remote|home.?(office|based)/i.test(blisko + ' ' + pocz.slice(0, 500)) && !m.length, url: link });
+    w.oferty.push({ tytul: norm(t).replace(/\s*\|\s*praca\s*$/i, '').slice(0, 160), miasta: m, data: data || '', zdalna: /zdaln|remote|home.?(office|based)/i.test(blisko + ' ' + pocz.slice(0, 500)) && !m.length, url: link });
   }
   if (!w.odwiedzone) w.ok = false; else { w.ok = true; w.stan = w.kariera ? '' : 'nie znaleziono strony kariery'; }
   return w;
 }
 
 (async () => {
-  const F = JSON.parse(fs.readFileSync(path.join(ROOT, 'firmy.json'), 'utf8')).firmy.filter(x => x.system === 'link' && /^https:/.test(x.url) && (!TYLKO || TYLKO.test(x.nazwa)));
+  const F = JSON.parse(fs.readFileSync(path.join(ROOT, 'firmy.json'), 'utf8')).firmy.filter(x => x.system === 'link' && !x.bez_ofert && /^https:/.test(x.url) && (!TYLKO || TYLKO.test(x.nazwa)));
   let st = { firmy: [] }; try { st = JSON.parse(fs.readFileSync(WYJ, 'utf8')); } catch {}
   const b = await chromium.launch(process.env.CHROME ? { executablePath: process.env.CHROME } : {}), wyn = []; let i = 0;
   await Promise.all(Array.from({ length: NARAZ }, async () => {
@@ -143,10 +146,13 @@ async function firma(ctx, f) {
       await ctx.close().catch(() => {});
       const s = st.firmy.find(x => x.nazwa === f.nazwa); // awaria strony: poprzednie oferty zostają najwyżej 7 dni
       if (w.ok) w.ostatnio = DZIS; else if (s && s.ostatnio && wiek(s.ostatnio) < 7) { w.oferty = s.oferty; w.ostatnio = s.ostatnio; }
-      for (const o of w.oferty) if (!o.data) { const p = s?.oferty.find(x => x.url === o.url); o.data = p?.data || DZIS; }
+      for (const o of w.oferty) if (!o.data) { const p = s?.oferty.find(x => x.url === o.url); o.data = p?.data || ''; }
       delete w.kariera; wyn.push(w); console.log(`${w.ok ? 'OK ' : 'NIE'} ${f.nazwa} | stron ${w.odwiedzone || 0}, kandydatów ${w.kandydatow || 0}, ofert ${w.oferty.length} ${w.stan}`); }
   }));
   await b.close(); const kol = F.map(f => wyn.find(w => w.nazwa === f.nazwa)).filter(Boolean);
+  // ta sama oferta u kilku firm z grupy: zostaje u właściciela (firmy z polem swiat mają pierwszeństwo)
+  const bylo = new Set(), sw = new Set(F.filter(f => f.swiat).map(f => f.nazwa));
+  for (const w of [...kol].sort((a, b) => sw.has(b.nazwa) - sw.has(a.nazwa))) w.oferty = w.oferty.filter(o => !bylo.has(o.url) && bylo.add(o.url));
   fs.writeFileSync(WYJ, JSON.stringify({ zaktualizowano: new Date().toISOString(), ofert: kol.reduce((a, w) => a + w.oferty.length, 0), firmy: kol }, null, 1) + '\n');
   console.log('RAZEM ofert:', kol.reduce((a, w) => a + w.oferty.length, 0), 'firm z ofertami:', kol.filter(w => w.oferty.length).length, 'nie odpowiada:', kol.filter(w => !w.ok).length);
 })();
