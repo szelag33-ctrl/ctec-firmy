@@ -151,7 +151,7 @@
   {"nazwa": "IQVIA", "system": "link", "url": "https://jobs.iqvia.com/en/location/poland-jobs/24443/798544/2", "swiat": true},
   {"nazwa": "ICON", "system": "link", "url": "https://careers.iconplc.com/location/poland-jobs/3784/798544/2", "swiat": true},
   {"nazwa": "Velocity Clinical Research", "system": "link", "url": "https://careers-velocityclinical.icims.com/jobs/search", "swiat": true},
-  {"nazwa": "FutureMeds", "system": "link", "url": "https://futuremeds.com/"},
+  {"nazwa": "FutureMeds", "system": "link", "url": "https://www.futuremeds.com/jobs", "strony": ["https://www.futuremeds.com/about-us/life-at-futuremeds"]},
   {"nazwa": "Humaneva / Pratia", "system": "link", "url": "https://humaneva.com/careers", "swiat": true},
   {"nazwa": "Medicover Integrated Clinical Services", "system": "link", "url": "https://www.medicover.pl/praca/aktualne-oferty-pracy/"},
   {"nazwa": "Centrum Wsparcia Badań Klinicznych SUM (Katowice)", "system": "link", "url": "https://cwbk.sum.edu.pl/"},
