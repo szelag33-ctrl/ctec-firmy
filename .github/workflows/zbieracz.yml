@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['firmy.json', 'zbieracz/**', '.github/workflows/zbieracz.yml']
+    paths: ['firmy.json', 'zbieracz/**', '!zbieracz/loga*', '.github/workflows/zbieracz.yml']
 permissions:
   contents: write
 concurrency:
