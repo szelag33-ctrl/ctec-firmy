@@ -154,6 +154,11 @@ async function firma(ctx, f) {
       await ctx.close().catch(() => {});
       const s = st.firmy.find(x => x.nazwa === f.nazwa); // awaria strony: poprzednie oferty zostają najwyżej 7 dni
       if (w.ok) w.ostatnio = DZIS; else if (s && s.ostatnio && wiek(s.ostatnio) < 7) { w.oferty = s.oferty; w.ostatnio = s.ostatnio; }
+      if (w.ok) { // niepełna odpowiedź strony: oferta znika dopiero po 3 dniach bez śladu
+        for (const o of w.oferty) o.widziana = DZIS;
+        const mam = new Set(w.oferty.map(o => o.url));
+        for (const o of s?.oferty || []) { const kiedy = o.widziana || s.ostatnio; if (!mam.has(o.url) && kiedy && wiek(kiedy) < 3) w.oferty.push({ ...o, widziana: kiedy }); }
+      }
       for (const o of w.oferty) if (!o.data) { const p = s?.oferty.find(x => x.url === o.url); o.data = p?.data || ''; }
       delete w.kariera; wyn.push(w); console.log(`${w.ok ? 'OK ' : 'NIE'} ${f.nazwa} | stron ${w.odwiedzone || 0}, kandydatów ${w.kandydatow || 0}, ofert ${w.oferty.length} ${w.stan}`); }
   }));
