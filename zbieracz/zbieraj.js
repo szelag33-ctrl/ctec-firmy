@@ -171,7 +171,7 @@ async function firma(ctx, f, dawne = []) {
 
 (async () => {
   const F = JSON.parse(fs.readFileSync(path.join(ROOT, 'firmy.json'), 'utf8')).firmy.filter(x => x.system === 'link' && !x.bez_ofert && /^https:/.test(x.url) && (!TYLKO || TYLKO.test(x.nazwa)));
-  let st = { firmy: [] }; try { st = JSON.parse(fs.readFileSync(WYJ, 'utf8')); } catch {}
+  let st = { firmy: [] }; try { st = JSON.parse(fs.readFileSync(WYJ, 'utf8')); st.firmy = st.firmy.filter(f => f.zrodlo !== 'Jooble'); for (const f of st.firmy) f.oferty = f.oferty.filter(o => !/jooble\.org\//.test(o.url)); } catch {}
   const b = await chromium.launch(process.env.CHROME ? { executablePath: process.env.CHROME } : {}), wyn = []; let i = 0;
   await Promise.all(Array.from({ length: NARAZ }, async () => {
     while (i < F.length) { const f = F[i++], ctx = await b.newContext({ userAgent: UA, locale: 'pl-PL', viewport: { width: 1280, height: 900 } });
@@ -210,7 +210,8 @@ async function firma(ctx, f, dawne = []) {
   if (!TYLKO || TYLKO.test('JOOBLE')) try { // oferty z API Jooble (zbiera je jooble.js); ta sama oferta ze strony firmy ma pierwszeństwo
     const kl = n => n.toLowerCase().replace(/\s*\([^)]*\)$/, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim(), mam = new Set(kol.flatMap(f => f.ok ? f.oferty.map(o => kl(f.nazwa) + '|' + kl(o.tytul)) : [])), J = JSON.parse(fs.readFileSync(path.join(__dirname, 'oferty-jooble.json'), 'utf8')); let n = 0;
     if (wiek(J.zaktualizowano) < 7) for (const o of J.oferty) { const k = kl(o.firma) + '|' + kl(o.tytul); if (!/^https:\/\/([\w-]+\.)?jooble\.org\//.test(o.url) || mam.has(k) || !(wiek(o.data) <= 60)) continue; mam.add(k); n++;
-      const nazwa = `${o.firma} (Jooble)`; let f = kol.find(x => x.nazwa === nazwa); if (!f) kol.unshift(f = { nazwa, stan: '', zrodlo: 'Jooble', oferty: [], ok: true, ostatnio: DZIS });
+      const nazwa = `${o.firma} (Jooble)`; // firma z działającą stroną: oferta dochodzi do jej listy, bo serwer rozpoznaje firmy po nazwie
+      let f = kol.find(x => x.ok && x.zrodlo !== 'Jooble' && !/\((Pracuj\.pl|LinkedIn)\)$/.test(x.nazwa) && kl(x.nazwa) === kl(o.firma)) || kol.find(x => x.nazwa === nazwa); if (!f) kol.push(f = { nazwa, stan: '', zrodlo: 'Jooble', oferty: [], ok: true, ostatnio: DZIS });
       f.oferty.push({ tytul: o.tytul, url: o.url, miasta: miasta(o.miejsce), data: o.data, inne: !!o.inne, zdalna: !!o.zdalna, widziana: DZIS }); }
     console.log('OK  Jooble | ofert', n);
   } catch (x) { console.log('NIE Jooble', x.message); }
