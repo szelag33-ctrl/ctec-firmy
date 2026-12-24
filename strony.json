@@ -1,6 +1,6 @@
 {
  "zaktualizowano": "2026-12-24T12:38:30.377Z",
- "ofert": 133,
+ "ofert": 132,
  "firmy": [
   {
    "nazwa": "Polpharma",
@@ -1107,7 +1107,7 @@
      "widziana": "2026-12-24"
     },
     {
-     "tytul": "Clinical Suply Planning Coordinator (secondment / 24 months fixed term)",
+     "tytul": "Clinical Supply Planning Coordinator (secondment / 24 months fixed term)",
      "miasta": [
       "Warszawa"
      ],
@@ -1206,7 +1206,7 @@
      "widziana": "2026-12-24"
     },
     {
-     "tytul": "Clinical Suply Planning Coordinator (secondment / 24 months fixed term)",
+     "tytul": "Clinical Supply Planning Coordinator (secondment / 24 months fixed term)",
      "miasta": [
       "Warszawa"
      ],
@@ -1696,20 +1696,7 @@
    "nazwa": "Roche",
    "stan": "",
    "odwiedzone": 9,
-   "oferty": [
-    {
-     "tytul": "IT Software Engineer - DIA R&D",
-     "miasta": [
-      "Warszawa",
-      "Poznań"
-     ],
-     "data": "2026-12-18",
-     "inne": false,
-     "zdalna": false,
-     "url": "https://careers.roche.com/global/en/job/202610-125282/IT-Software-Engineer-DIA-R-D",
-     "widziana": "2026-12-24"
-    }
-   ],
+   "oferty": [],
    "mapa": 0,
    "tytul": "Search results | Find available job openings at Roche",
    "kandydatow": 59,
