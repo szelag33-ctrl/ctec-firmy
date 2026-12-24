@@ -3,9 +3,6 @@ on:
   schedule:
     - cron: '47 2 * * *'
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ['zbieracz/jooble.js', '.github/workflows/jooble.yml']
 permissions:
   contents: write
 concurrency:
