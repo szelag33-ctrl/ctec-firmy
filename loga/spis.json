@@ -8,7 +8,8 @@
  "2kmm": {
   "adres": "https://www.2kmm.pl/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "brak dużej ikony",
+  "wer": 2
  },
  "4 wojskowy szpital kliniczny": {
   "adres": "https://4wsk.pl/",
@@ -25,12 +26,16 @@
  "abbvie": {
   "adres": "https://www.abbvie.com/",
   "dnia": "2026-12-24",
-  "stan": "HTTP 403"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "b9eb363f460d.png"
  },
  "accellacare": {
   "adres": "https://careers.iconplc.com/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "b3f4d6858782.png"
  },
  "adamed": {
   "adres": "https://www.adamed.com/",
@@ -89,7 +94,9 @@
  "almirall": {
   "adres": "https://careers.almirall.com/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "e9b5242afa34.png"
  },
  "alphanumeric systems": {
   "adres": "https://www.alphanumeric.com/",
@@ -112,7 +119,9 @@
  "amgen": {
   "adres": "https://www.amgen.com/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "f86f12767b07.png"
  },
  "amicare centrum medyczne": {
   "adres": "https://amicare.pl/",
@@ -125,6 +134,13 @@
   "dnia": "2026-12-24",
   "stan": "ok",
   "plik": "974c6fd40246.png"
+ },
+ "angelius": {
+  "adres": "https://badaniakliniczne.angelius.pl/",
+  "dnia": "2026-12-24",
+  "stan": "ok",
+  "wer": 2,
+  "plik": "bc6a5d07e8a7.png"
  },
  "aop health": {
   "adres": "https://www.aop-health.com/",
@@ -147,12 +163,16 @@
  "astellas": {
   "adres": "https://www.astellas.com/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "a27b4fbadef4.png"
  },
  "astrazeneca": {
   "adres": "https://www.astrazeneca.com/",
   "dnia": "2026-12-24",
-  "stan": "HTTP 403"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "f4a9ed99433f.png"
  },
  "aurovitas": {
   "adres": "https://aurovitas.pl/",
@@ -169,7 +189,9 @@
  "balton": {
   "adres": "https://www.balton.pl/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "0bb7db3b3565.png"
  },
  "baxter polska": {
   "adres": "https://www.baxter.com.pl/",
@@ -180,17 +202,21 @@
  "bayer": {
   "adres": "https://www.bayer.com/",
   "dnia": "2026-12-24",
-  "stan": "HTTP 403"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "f7c24821f67c.png"
  },
  "beigene": {
   "adres": "https://beonemedicines.com/",
   "dnia": "2026-12-24",
-  "stan": "HTTP 403"
+  "stan": "HTTP 403",
+  "wer": 2
  },
  "beone medicines": {
   "adres": "https://beonemedicines.com/",
   "dnia": "2026-12-24",
-  "stan": "HTTP 403"
+  "stan": "HTTP 403",
+  "wer": 2
  },
  "berlin chemie menarini": {
   "adres": "https://www.berlin-chemie.pl/",
@@ -213,7 +239,9 @@
  "bioceltix": {
   "adres": "https://bioceltix.com/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "516c8fa1383a.png"
  },
  "biofarm": {
   "adres": "https://www.biofarm.pl/",
@@ -254,7 +282,9 @@
  "bioresearch group": {
   "adres": "https://www.bioresearch.pl/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "c5a3e6305119.png"
  },
  "bioresearch pharma": {
   "adres": "https://bioresearchpharma.com/",
@@ -265,7 +295,9 @@
  "biostat": {
   "adres": "https://biostat.com.pl/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "600504eeb482.png"
  },
  "biotechna": {
   "adres": "https://www.biotechna.com/",
@@ -276,32 +308,40 @@
  "bioton": {
   "adres": "https://bioton.com/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "61bd53a22b6b.png"
  },
  "biotts": {
   "adres": "https://biotts.com/",
   "dnia": "2026-12-24",
-  "stan": "fetch failed"
+  "stan": "fetch failed",
+  "wer": 2
  },
  "biovico": {
   "adres": "https://biovico.com/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "027c7445eb90.png"
  },
  "blirt": {
   "adres": "https://blirt.eu/",
   "dnia": "2026-12-24",
-  "stan": "HTTP 403"
+  "stan": "HTTP 403",
+  "wer": 2
  },
  "bms smo": {
   "adres": "https://www.bms-smo.com/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "brak dużej ikony",
+  "wer": 2
  },
  "boehringer ingelheim": {
   "adres": "https://careers.boehringer-ingelheim.com/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "brak dużej ikony",
+  "wer": 2
  },
  "boston scientific": {
   "adres": "https://www.bostonscientific.com/",
@@ -324,7 +364,9 @@
  "bristol myers squibb": {
   "adres": "https://www.bms.com/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "978de7b9a824.png"
  },
  "caidya": {
   "adres": "https://caidya.com/",
@@ -335,13 +377,22 @@
  "captor therapeutics": {
   "adres": "https://www.captortherapeutics.pl/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "6cbb9d43fb10.png"
  },
  "cardiamed": {
   "adres": "https://cardiamed.pl/",
   "dnia": "2026-12-24",
   "stan": "ok",
   "plik": "5a6806dd85c7.png"
+ },
+ "cardiomatics": {
+  "adres": "https://cardiomatics.com/",
+  "dnia": "2026-12-24",
+  "stan": "ok",
+  "wer": 2,
+  "plik": "057d72797651.png"
  },
  "care access": {
   "adres": "https://www.careaccess.com/",
@@ -370,7 +421,8 @@
  "celon pharma": {
   "adres": "https://celonpharma.com/",
   "dnia": "2026-12-24",
-  "stan": "HTTP 403"
+  "stan": "HTTP 403",
+  "wer": 2
  },
  "centra medyczne medyceusz": {
   "adres": "https://centramedycznemedyceusz.pl/",
@@ -381,7 +433,8 @@
  "centralny szpital kliniczny um": {
   "adres": "https://www.csk.umed.pl/",
   "dnia": "2026-12-24",
-  "stan": "fetch failed"
+  "stan": "fetch failed",
+  "wer": 2
  },
  "centrum badawczo rozwojowe novasome": {
   "adres": "https://novasome.pl/",
@@ -398,22 +451,30 @@
  "centrum badań klinicznych jci": {
   "adres": "https://www.cbkjci.pl/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "ab469ec6906f.png"
  },
  "centrum kliniczno badawcze": {
   "adres": "https://www.ckb.elblag.pl/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "b57f2b450c34.png"
  },
  "centrum medyczne clinhouse": {
   "adres": "https://cmclinhouse.pl/",
   "dnia": "2026-12-24",
-  "stan": "fetch failed"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "f838e936c83c.png"
  },
  "centrum medyczne hcp": {
   "adres": "https://www.cmhcp.pl/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "6f50af766c0d.png"
  },
  "centrum medyczne kształcenia podyplomowego": {
   "adres": "https://www.cmkp.edu.pl/",
@@ -448,7 +509,9 @@
  "centrum onkologii ziemi lubelskiej": {
   "adres": "https://cozl.eu/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "4a071a34cee5.png"
  },
  "centrum zdrowia dziecka": {
   "adres": "https://www.czd.pl/",
@@ -483,17 +546,22 @@
  "chiesi": {
   "adres": "https://www.chiesi.pl/",
   "dnia": "2026-12-24",
-  "stan": "HTTP 404"
+  "stan": "HTTP 404",
+  "wer": 2
  },
  "chiesi group": {
   "adres": "https://www.chiesi.com/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "9c367b9842f4.png"
  },
  "chm": {
   "adres": "https://chm.eu/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "5eb57d5681a9.png"
  },
  "clario": {
   "adres": "https://clario.com/",
@@ -516,7 +584,8 @@
  "clinicmed daniluk": {
   "adres": "https://clinicmed.pl/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "brak dużej ikony",
+  "wer": 2
  },
  "clinscience": {
   "adres": "https://clinscience.com/",
@@ -539,7 +608,9 @@
  "collegium medicum umk": {
   "adres": "https://www.cm.umk.pl/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "5bbeacf9f895.png"
  },
  "comac medical": {
   "adres": "https://comac-medical.com/",
@@ -550,7 +621,8 @@
  "copernicus": {
   "adres": "https://copernicus.gda.pl/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "brak dużej ikony",
+  "wer": 2
  },
  "cormay": {
   "adres": "https://cormay.pl/",
@@ -573,7 +645,8 @@
  "csl behring": {
   "adres": "https://www.csl.com/",
   "dnia": "2026-12-24",
-  "stan": "HTTP 429"
+  "stan": "HTTP 429",
+  "wer": 2
  },
  "cti": {
   "adres": "https://www.ctifacts.com/",
@@ -596,12 +669,16 @@
  "cwbk 5 wojskowy szpital kliniczny": {
   "adres": "https://5wszk.com.pl/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "746b937d9f91.png"
  },
  "cwbk białystok uniwersytet medyczny": {
   "adres": "https://www.umb.edu.pl/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "0def3f057d0e.png"
  },
  "cwbk brzozów szpital specjalistyczny": {
   "adres": "https://cwbk.szpital-brzozow.pl/",
@@ -624,7 +701,8 @@
  "cwbk centrum zdrowia matki polki": {
   "adres": "https://www.iczmp.edu.pl/",
   "dnia": "2026-12-24",
-  "stan": "HTTP 403"
+  "stan": "HTTP 403",
+  "wer": 2
  },
  "cwbk collegium medicum umk": {
   "adres": "https://ucwbk.cm.umk.pl/",
@@ -635,17 +713,22 @@
  "cwbk dolnośląskie centrum onkologii": {
   "adres": "https://onkocwbk.dcopih.pl/",
   "dnia": "2026-12-24",
-  "stan": "fetch failed"
+  "stan": "fetch failed",
+  "wer": 2
  },
  "cwbk gdańsk gdański uniwersytet medyczny": {
   "adres": "https://badaniakliniczne.gumed.edu.pl/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "b15d332e5732.png"
  },
  "cwbk gdański uniwersytet medyczny": {
   "adres": "https://badaniakliniczne.gumed.edu.pl/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "a3975da8ab57.png"
  },
  "cwbk gdynia szpitale pomorskie": {
   "adres": "https://www.szpitalepomorskie.eu/",
@@ -662,7 +745,8 @@
  "cwbk instytut hematologii i transfuzjologii": {
   "adres": "https://ihit.waw.pl/",
   "dnia": "2026-12-24",
-  "stan": "fetch failed"
+  "stan": "fetch failed",
+  "wer": 2
  },
  "cwbk instytut reumatologii nigrir": {
   "adres": "https://cwbk.spartanska.pl/",
@@ -679,12 +763,15 @@
  "cwbk kielce świętokrzyskie centrum onkologii": {
   "adres": "https://cwbk.onkol.kielce.pl/",
   "dnia": "2026-12-24",
-  "stan": "fetch failed"
+  "stan": "fetch failed",
+  "wer": 2
  },
  "cwbk kraków 5 wojskowy szpital kliniczny": {
   "adres": "https://5wszk.com.pl/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "5e3a6b3495da.png"
  },
  "cwbk kraków uniwersytet jagielloński cm": {
   "adres": "https://jcwbk.cm-uj.krakow.pl/",
@@ -707,7 +794,8 @@
  "cwbk narodowy instytut kardiologii": {
   "adres": "https://www.ikard.pl/",
   "dnia": "2026-12-24",
-  "stan": "fetch failed"
+  "stan": "fetch failed",
+  "wer": 2
  },
  "cwbk narodowy instytut onkologii": {
   "adres": "https://nio.gov.pl/",
@@ -724,27 +812,32 @@
  "cwbk opole uniwersytecki szpital kliniczny": {
   "adres": "https://www.usk.opole.pl/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "brak dużej ikony",
+  "wer": 2
  },
  "cwbk politechnika wrocławska": {
   "adres": "https://cwbkimt.pwr.edu.pl/",
   "dnia": "2026-12-24",
-  "stan": "fetch failed"
+  "stan": "HTTP 503",
+  "wer": 2
  },
  "cwbk pomorski uniwersytet medyczny": {
   "adres": "https://cwbk.pum.edu.pl/",
   "dnia": "2026-12-24",
-  "stan": "fetch failed"
+  "stan": "fetch failed",
+  "wer": 2
  },
  "cwbk szczecin pomorski uniwersytet medyczny": {
   "adres": "https://cwbk.pum.edu.pl/",
   "dnia": "2026-12-24",
-  "stan": "fetch failed"
+  "stan": "fetch failed",
+  "wer": 2
  },
  "cwbk szpital im a sokołowskiego": {
   "adres": "https://ocwbk.zdrowie.walbrzych.pl/",
   "dnia": "2026-12-24",
-  "stan": "fetch failed"
+  "stan": "fetch failed",
+  "wer": 2
  },
  "cwbk szpital im m kopernika": {
   "adres": "https://www.kopernik.lodz.pl/",
@@ -779,7 +872,8 @@
  "cwbk uniwersytecki szpital kliniczny": {
   "adres": "https://www.usk.opole.pl/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "brak dużej ikony",
+  "wer": 2
  },
  "cwbk uniwersytet jagielloński cm": {
   "adres": "https://jcwbk.cm-uj.krakow.pl/",
@@ -802,7 +896,8 @@
  "cwbk warszawa instytut hematologii i transfuzjologii": {
   "adres": "https://ihit.waw.pl/",
   "dnia": "2026-12-24",
-  "stan": "fetch failed"
+  "stan": "fetch failed",
+  "wer": 2
  },
  "cwbk warszawa instytut reumatologii nigrir": {
   "adres": "https://cwbk.spartanska.pl/",
@@ -813,7 +908,8 @@
  "cwbk warszawa narodowy instytut kardiologii": {
   "adres": "https://www.ikard.pl/",
   "dnia": "2026-12-24",
-  "stan": "fetch failed"
+  "stan": "fetch failed",
+  "wer": 2
  },
  "cwbk warszawa narodowy instytut onkologii": {
   "adres": "https://nio.gov.pl/",
@@ -830,7 +926,8 @@
  "cwbk wałbrzych szpital im a sokołowskiego": {
   "adres": "https://ocwbk.zdrowie.walbrzych.pl/",
   "dnia": "2026-12-24",
-  "stan": "fetch failed"
+  "stan": "fetch failed",
+  "wer": 2
  },
  "cwbk wojskowy instytut medyczny": {
   "adres": "https://wim.mil.pl/",
@@ -847,12 +944,14 @@
  "cwbk wrocław dolnośląskie centrum onkologii": {
   "adres": "https://onkocwbk.dcopih.pl/",
   "dnia": "2026-12-24",
-  "stan": "fetch failed"
+  "stan": "fetch failed",
+  "wer": 2
  },
  "cwbk wrocław politechnika wrocławska": {
   "adres": "https://cwbkimt.pwr.edu.pl/",
   "dnia": "2026-12-24",
-  "stan": "HTTP 503"
+  "stan": "robots",
+  "wer": 2
  },
  "cwbk wrocław uniwersytet medyczny": {
   "adres": "https://ucwbk.umw.edu.pl/",
@@ -869,7 +968,8 @@
  "cwbk łódź centrum zdrowia matki polki": {
   "adres": "https://www.iczmp.edu.pl/",
   "dnia": "2026-12-24",
-  "stan": "HTTP 403"
+  "stan": "HTTP 403",
+  "wer": 2
  },
  "cwbk łódź szpital im m kopernika": {
   "adres": "https://www.kopernik.lodz.pl/",
@@ -892,7 +992,8 @@
  "cwbk świętokrzyskie centrum onkologii": {
   "adres": "https://cwbk.onkol.kielce.pl/",
   "dnia": "2026-12-24",
-  "stan": "fetch failed"
+  "stan": "fetch failed",
+  "wer": 2
  },
  "cytel": {
   "adres": "https://cytel.com/",
@@ -921,17 +1022,30 @@
  "dermedic klinika zdybski": {
   "adres": "https://dermatologiazdybski.pl/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "051c3298cc22.png"
  },
  "dermodent centrum medyczne czajkowscy": {
   "adres": "https://dermodent.pl/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "e522963d0311.png"
+ },
+ "diagnostyka": {
+  "adres": "https://grupadiagnostyka.pl/",
+  "dnia": "2026-12-24",
+  "stan": "ok",
+  "wer": 2,
+  "plik": "54b558e8eede.png"
  },
  "diamond clinic": {
   "adres": "https://diamondclinic.eu/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "38604daa6ea4.png"
  },
  "dicella": {
   "adres": "https://dicella.com/",
@@ -972,7 +1086,8 @@
  "eli lilly": {
   "adres": "https://careers.lilly.com/",
   "dnia": "2026-12-24",
-  "stan": "HTTP 403"
+  "stan": "HTTP 403",
+  "wer": 2
  },
  "emc szpital geriatryczny im jana pawła ii": {
   "adres": "https://www.emc-sa.pl/",
@@ -1001,7 +1116,8 @@
  "ergomed": {
   "adres": "https://ergomedcro.com/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "brak dużej ikony",
+  "wer": 2
  },
  "etg network": {
   "adres": "https://etg-network.com/",
@@ -1018,7 +1134,9 @@
  "euromedis": {
   "adres": "https://euromedis.pl/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "d48dc3035cd6.png"
  },
  "europejskie centrum zdrowia": {
   "adres": "https://www.ecz-otwock.pl/",
@@ -1047,12 +1165,15 @@
  "factor consulting": {
   "adres": "https://factorconsulting.pl/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "e0d2e82c1a83.png"
  },
  "famicordtx": {
   "adres": "https://www.famicordtx.com/",
   "dnia": "2026-12-24",
-  "stan": "fetch failed"
+  "stan": "fetch failed",
+  "wer": 2
  },
  "farmapol": {
   "adres": "https://www.farmapol.pl/",
@@ -1063,7 +1184,8 @@
  "ferring": {
   "adres": "https://www.ferring.com/",
   "dnia": "2026-12-24",
-  "stan": "HTTP 403"
+  "stan": "HTTP 403",
+  "wer": 2
  },
  "fortrea": {
   "adres": "https://www.fortrea.com/",
@@ -1086,7 +1208,9 @@
  "gdański uniwersytet medyczny": {
   "adres": "https://gumed.edu.pl/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "4bad2311e339.png"
  },
  "gedeon richter polska": {
   "adres": "https://gedeonrichter.pl/",
@@ -1103,7 +1227,8 @@
  "genomed": {
   "adres": "https://www.genomed.pl/",
   "dnia": "2026-12-24",
-  "stan": "HTTP 403"
+  "stan": "HTTP 403",
+  "wer": 2
  },
  "genomtec": {
   "adres": "https://genomtec.com/",
@@ -1168,7 +1293,8 @@
  "herbapol wrocław": {
   "adres": "https://www.herbapol.pl/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "brak dużej ikony",
+  "wer": 2
  },
  "hope clinic": {
   "adres": "https://hopeclinic.pl/",
@@ -1203,7 +1329,9 @@
  "icon": {
   "adres": "https://www.iconplc.com/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "f8995ba5891b.png"
  },
  "iimcb": {
   "adres": "https://www.iimcb.gov.pl/",
@@ -1220,7 +1348,8 @@
  "indero": {
   "adres": "https://www.inderoresearch.com/",
   "dnia": "2026-12-24",
-  "stan": "fetch failed"
+  "stan": "fetch failed",
+  "wer": 2
  },
  "infermedica": {
   "adres": "https://infermedica.com/",
@@ -1237,7 +1366,8 @@
  "instytut centrum zdrowia matki polki": {
   "adres": "https://iczmp.edu.pl/",
   "dnia": "2026-12-24",
-  "stan": "HTTP 403"
+  "stan": "HTTP 403",
+  "wer": 2
  },
  "instytut gruźlicy i chorób płuc": {
   "adres": "https://www.igichp.edu.pl/",
@@ -1248,7 +1378,8 @@
  "instytut hematologii i transfuzjologii": {
   "adres": "https://www.ihit.waw.pl/",
   "dnia": "2026-12-24",
-  "stan": "fetch failed"
+  "stan": "fetch failed",
+  "wer": 2
  },
  "instytut immunologii pan": {
   "adres": "https://hirszfeld.pl/",
@@ -1259,7 +1390,8 @@
  "instytut matki i dziecka": {
   "adres": "https://imid.med.pl/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "brak dużej ikony",
+  "wer": 2
  },
  "instytut medycyny pracy": {
   "adres": "https://www.imp.lodz.pl/",
@@ -1330,12 +1462,22 @@
  "johnson johnson": {
   "adres": "https://www.jnj.com/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "brak dużej ikony",
+  "wer": 2
  },
  "jss medical research": {
   "adres": "https://jssresearch.com/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "c7daf9772a36.png"
+ },
+ "kardio med silesia": {
+  "adres": "https://kmptm.pl/",
+  "dnia": "2026-12-24",
+  "stan": "ok",
+  "wer": 2,
+  "plik": "37e99adcb836.png"
  },
  "kcri": {
   "adres": "https://kcri.org/",
@@ -1346,7 +1488,9 @@
  "kermed": {
   "adres": "https://www.kermed.pl/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "fe2b5f166741.png"
  },
  "klinika ambroziak": {
   "adres": "https://klinikaambroziak.pl/",
@@ -1357,17 +1501,22 @@
  "klinika badawcza": {
   "adres": "https://klinikabadawcza.pl/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "416d3e63f6b5.png"
  },
  "klinika magnuccy": {
   "adres": "https://klinikamagnuccy.pl/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "d528c582e5b1.png"
  },
  "klinika nefrologii nadciśnienia tętniczego i medycyny rodzinnej": {
   "adres": "https://search.cit.umed.pl/",
   "dnia": "2026-12-24",
-  "stan": "HTTP 404"
+  "stan": "HTTP 404",
+  "wer": 2
  },
  "ko med centra kliniczne": {
   "adres": "https://komed-ck.pl/",
@@ -1408,7 +1557,8 @@
  "leo pharma": {
   "adres": "https://www.leo-pharma.com/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "brak dużej ikony",
+  "wer": 2
  },
  "lifelancer": {
   "adres": "https://lifelancer.com/",
@@ -1419,7 +1569,9 @@
  "linden": {
   "adres": "https://cmlinden.pl/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "98d356ae7443.png"
  },
  "linical": {
   "adres": "https://www.linical.com/",
@@ -1430,7 +1582,8 @@
  "lundbeck": {
   "adres": "https://www.lundbeck.com/",
   "dnia": "2026-12-24",
-  "stan": "HTTP 403"
+  "stan": "HTTP 403",
+  "wer": 2
  },
  "lux med": {
   "adres": "https://www.luxmed.pl/",
@@ -1483,7 +1636,8 @@
  "medicalgorithmics": {
   "adres": "https://www.medicalgorithmics.com/",
   "dnia": "2026-12-24",
-  "stan": "HTTP 403"
+  "stan": "HTTP 403",
+  "wer": 2
  },
  "medicover": {
   "adres": "https://www.medicover.pl/",
@@ -1545,10 +1699,19 @@
   "stan": "ok",
   "plik": "8d3cb4053aa7.png"
  },
+ "mentalmedic": {
+  "adres": "https://mentalmedic.pl/",
+  "dnia": "2026-12-24",
+  "stan": "ok",
+  "wer": 2,
+  "plik": "2be775c6a811.png"
+ },
  "merck": {
   "adres": "https://www.merckgroup.com/",
   "dnia": "2026-12-24",
-  "stan": "HTTP 403"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "6e103f7fd88c.png"
  },
  "mercor": {
   "adres": "https://www.mercor.com/",
@@ -1619,7 +1782,8 @@
  "narodowy instytut kardiologii": {
   "adres": "https://www.ikard.pl/",
   "dnia": "2026-12-24",
-  "stan": "fetch failed"
+  "stan": "fetch failed",
+  "wer": 2
  },
  "narodowy instytut onkologii": {
   "adres": "https://www.gliwice.nio.gov.pl/",
@@ -1642,13 +1806,22 @@
  "neuro care centrum medyczne": {
   "adres": "https://www.neuro-care.pl/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "ab058b911b9b.png"
  },
  "neuro medic": {
   "adres": "https://neuro-medic.pl/",
   "dnia": "2026-12-24",
   "stan": "ok",
   "plik": "5b087b5e1b22.png"
+ },
+ "neurologiczny nzoz centrum leczenia sm": {
+  "adres": "https://www.hertmanowska.pl/",
+  "dnia": "2026-12-24",
+  "stan": "ok",
+  "wer": 2,
+  "plik": "19035a19e419.png"
  },
  "neuroprotect": {
   "adres": "https://neuroprotect.pl/",
@@ -1659,17 +1832,22 @@
  "nihon kohden": {
   "adres": "https://eu.nihonkohden.com/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "469614d5f12d.png"
  },
  "nizp pzh": {
   "adres": "https://www.pzh.gov.pl/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "78ce09ba2572.png"
  },
  "novartis": {
   "adres": "https://www.novartis.com/",
   "dnia": "2026-12-24",
-  "stan": "HTTP 403"
+  "stan": "HTTP 403",
+  "wer": 2
  },
  "novo nordisk": {
   "adres": "https://www.novonordisk.com/",
@@ -1716,7 +1894,9 @@
  "optitrial": {
   "adres": "https://optitrial.eu/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "f98e4f285c6e.png"
  },
  "ora": {
   "adres": "https://www.oraclinical.com/",
@@ -1727,22 +1907,29 @@
  "orion pharma": {
   "adres": "https://www.orionpharma.com/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "cc246462d55c.png"
  },
  "osteo medic": {
   "adres": "https://www.osteomedic.pl/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "5b51fa0b432c.png"
  },
  "parexel": {
   "adres": "https://www.parexel.com/",
   "dnia": "2026-12-24",
-  "stan": "HTTP 403"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "f6d6b34266a9.png"
  },
  "państwowy instytut medyczny mswia": {
   "adres": "https://www.pimmswia.gov.pl/",
   "dnia": "2026-12-24",
-  "stan": "fetch failed"
+  "stan": "fetch failed",
+  "wer": 2
  },
  "penta hospitals": {
   "adres": "https://pentahospitals.pl/",
@@ -1759,12 +1946,14 @@
  "pfizer": {
   "adres": "https://www.pfizer.com/",
   "dnia": "2026-12-24",
-  "stan": "HTTP 403"
+  "stan": "HTTP 403",
+  "wer": 2
  },
  "pharmbiotest poland": {
   "adres": "https://pharmbiotest.com/",
   "dnia": "2026-12-24",
-  "stan": "HTTP 403"
+  "stan": "HTTP 403",
+  "wer": 2
  },
  "phastar": {
   "adres": "https://phastar.com/",
@@ -1799,12 +1988,15 @@
  "polbionica": {
   "adres": "https://polbionica.com/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "fa8bc7eeb506.png"
  },
  "polfa tarchomin": {
   "adres": "https://www.polfa-tarchomin.com.pl/",
   "dnia": "2026-12-24",
-  "stan": "fetch failed"
+  "stan": "fetch failed",
+  "wer": 2
  },
  "polfarmex": {
   "adres": "https://www.polfarmex.pl/",
@@ -1839,17 +2031,21 @@
  "pomorski uniwersytet medyczny": {
   "adres": "https://www.pum.edu.pl/",
   "dnia": "2026-12-24",
-  "stan": "fetch failed"
+  "stan": "fetch failed",
+  "wer": 2
  },
  "pratia": {
   "adres": "https://www.pratia.pl/",
   "dnia": "2026-12-24",
-  "stan": "HTTP 403"
+  "stan": "HTTP 403",
+  "wer": 2
  },
  "precision for medicine": {
   "adres": "https://www.precisionformedicine.com/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "b9dfb90d7e01.png"
  },
  "premier research": {
   "adres": "https://premier-research.com/",
@@ -1866,7 +2062,9 @@
  "propharma": {
   "adres": "https://www.propharmagroup.com/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "f2b4621fda6c.png"
  },
  "proteon pharmaceuticals": {
   "adres": "https://proteonpharma.com/",
@@ -1877,7 +2075,8 @@
  "psi cro": {
   "adres": "https://www.psi-cro.com/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "fetch failed",
+  "wer": 2
  },
  "pure biologics": {
   "adres": "https://purebiologics.com/",
@@ -1894,7 +2093,9 @@
  "quanticate": {
   "adres": "https://www.quanticate.com/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "e766a9e4a31c.png"
  },
  "randstad polska": {
   "adres": "https://www.randstad.pl/",
@@ -1917,12 +2118,14 @@
  "recordati": {
   "adres": "https://www.recordati.com/",
   "dnia": "2026-12-24",
-  "stan": "HTTP 403"
+  "stan": "HTTP 403",
+  "wer": 2
  },
  "regeneron": {
   "adres": "https://careers.regeneron.com/",
   "dnia": "2026-12-24",
-  "stan": "HTTP 403"
+  "stan": "HTTP 403",
+  "wer": 2
  },
  "renew clinic": {
   "adres": "https://renewclinic.pl/",
@@ -1945,7 +2148,8 @@
  "rezon bio": {
   "adres": "https://careers.rezonbio.com/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "brak dużej ikony",
+  "wer": 2
  },
  "rheuma medicus": {
   "adres": "https://rheuma-medicus.pl/",
@@ -1962,7 +2166,8 @@
  "ryvu therapeutics": {
   "adres": "https://ryvu.com/",
   "dnia": "2026-12-24",
-  "stan": "HTTP 403"
+  "stan": "HTTP 403",
+  "wer": 2
  },
  "salve medica": {
   "adres": "https://salvemedica.pl/",
@@ -1991,7 +2196,8 @@
  "scanmed": {
   "adres": "https://scanmed.pl/",
   "dnia": "2026-12-24",
-  "stan": "HTTP 403"
+  "stan": "HTTP 403",
+  "wer": 2
  },
  "scientia cro": {
   "adres": "https://scientiacro.com/",
@@ -2008,7 +2214,9 @@
  "sds optic": {
   "adres": "https://www.sdsoptic.pl/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "384320c80c00.png"
  },
  "selvita": {
   "adres": "https://selvita.com/",
@@ -2037,7 +2245,9 @@
  "silmedic": {
   "adres": "https://www.silmedic.com.pl/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "03e8a2176135.png"
  },
  "sobi": {
   "adres": "https://www.sobi.com/",
@@ -2072,17 +2282,23 @@
  "syneos health": {
   "adres": "https://www.syneoshealth.com/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "75a47fe67c06.png"
  },
  "synthaverse": {
   "adres": "https://synthaverse.com/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "ab87822604a9.png"
  },
  "syvento": {
   "adres": "https://syvento.com/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "adb961e8c49a.png"
  },
  "szpital specjalistyczny im józefa dietla": {
   "adres": "https://szpitaldietla.pl/",
@@ -2117,7 +2333,8 @@
  "teva": {
   "adres": "https://careers.teva/",
   "dnia": "2026-12-24",
-  "stan": "robots"
+  "stan": "robots",
+  "wer": 2
  },
  "tfs healthscience": {
   "adres": "https://tfscro.com/",
@@ -2128,12 +2345,16 @@
  "thermo fisher scientific": {
   "adres": "https://www.thermofisher.com/",
   "dnia": "2026-12-24",
-  "stan": "The operation was aborted due to timeout"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "903dfcda5a4f.png"
  },
  "transperfect": {
   "adres": "https://www.transperfect.com/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "427ab775ab66.png"
  },
  "twoja przychodnia": {
   "adres": "https://www.twojaprzychodnia.com/",
@@ -2150,7 +2371,8 @@
  "uniwersytecki szpital kliniczny": {
   "adres": "https://www.usk.opole.pl/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "brak dużej ikony",
+  "wer": 2
  },
  "uniwersyteckie centrum kliniczne": {
   "adres": "https://uck.pl/",
@@ -2161,12 +2383,15 @@
  "uniwersyteckie centrum kliniczne wum": {
   "adres": "https://uckwum.pl/",
   "dnia": "2026-12-24",
-  "stan": "fetch failed"
+  "stan": "fetch failed",
+  "wer": 2
  },
  "uniwersytet medyczny w białymstoku": {
   "adres": "https://www.umb.edu.pl/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "fd48330cb93b.png"
  },
  "uniwersytet medyczny w lublinie": {
   "adres": "https://www.umlub.pl/",
@@ -2177,22 +2402,29 @@
  "uniwersytet medyczny w poznaniu": {
   "adres": "https://www.ump.edu.pl/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "093fe70f5f9a.png"
  },
  "uniwersytet medyczny w łodzi": {
   "adres": "https://umed.pl/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "32e589e0a245.png"
  },
  "uniwersytet medyczny we wrocławiu": {
   "adres": "https://bip.umw.edu.pl/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "brak dużej ikony",
+  "wer": 2
  },
  "uniwersytet mikołaja kopernika w toruniu": {
   "adres": "https://www.umk.pl/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "93f1f68cf8bf.png"
  },
  "urteste": {
   "adres": "https://urteste.eu/",
@@ -2203,7 +2435,8 @@
  "urząd rejestracji produktów leczniczych": {
   "adres": "https://www.urpl.gov.pl/",
   "dnia": "2026-12-24",
-  "stan": "robots"
+  "stan": "robots",
+  "wer": 2
  },
  "usp zdrowie": {
   "adres": "https://uspzdrowie.pl/",
@@ -2238,7 +2471,8 @@
  "vertex": {
   "adres": "https://www.vrtx.com/",
   "dnia": "2026-12-24",
-  "stan": "HTTP 403"
+  "stan": "HTTP 403",
+  "wer": 2
  },
  "viatris": {
   "adres": "https://www.viatris.com/",
@@ -2267,12 +2501,22 @@
  "warsaw genomics": {
   "adres": "https://warsawgenomics.pl/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "ac5516753ccb.png"
+ },
+ "warszawski uniwersytet medyczny": {
+  "adres": "https://bip.wum.edu.pl/",
+  "dnia": "2026-12-24",
+  "stan": "brak dużej ikony",
+  "wer": 2
  },
  "wielkopolskie centrum onkologii": {
   "adres": "https://www.wco.pl/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "ok",
+  "wer": 2,
+  "plik": "ee43ae6daa3b.png"
  },
  "wilmed": {
   "adres": "https://wilmed.pl/",
@@ -2307,13 +2551,21 @@
  "zanamed": {
   "adres": "https://www.zanamed.pl/",
   "dnia": "2026-12-24",
-  "stan": "brak dużej ikony"
+  "stan": "brak dużej ikony",
+  "wer": 2
  },
  "zentiva": {
   "adres": "https://www.zentiva.com/",
   "dnia": "2026-12-24",
   "stan": "ok",
   "plik": "eb73544d8e53.png"
+ },
+ "ziołolek": {
+  "adres": "https://www.ziololek.pl/",
+  "dnia": "2026-12-24",
+  "stan": "ok",
+  "wer": 2,
+  "plik": "2a2407350ba0.png"
  },
  "śląski uniwersytet medyczny": {
   "adres": "https://sum.edu.pl/",
