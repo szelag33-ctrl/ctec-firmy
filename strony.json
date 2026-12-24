@@ -1,10 +1,10 @@
 {
- "zaktualizowano": "2026-12-24T12:07:14.866Z",
- "ofert": 122,
+ "zaktualizowano": "2026-12-24T12:38:30.377Z",
+ "ofert": 133,
  "firmy": [
   {
    "nazwa": "Polpharma",
-   "stan": "HTTP 429",
+   "stan": "mapa ofert niedostępna",
    "odwiedzone": 0,
    "oferty": [
     {
@@ -20,7 +20,7 @@
     }
    ],
    "mapa": 0,
-   "kandydatow": 1,
+   "kandydatow": 0,
    "ok": false,
    "ostatnio": "2026-12-24"
   },
@@ -49,7 +49,7 @@
   {
    "nazwa": "MSD",
    "stan": "HTTP 429",
-   "odwiedzone": 1,
+   "odwiedzone": 3,
    "oferty": [
     {
      "tytul": "Director, EU Regulatory Policy",
@@ -65,7 +65,7 @@
    ],
    "mapa": 0,
    "tytul": "Discover Career Opportunities at MSD | MSD Careers",
-   "kandydatow": 1,
+   "kandydatow": 20,
    "ok": true,
    "ostatnio": "2026-12-24"
   },
@@ -295,7 +295,7 @@
     }
    ],
    "tytul": "Search Poland Jobs at Parexel",
-   "kandydatow": 78,
+   "kandydatow": 81,
    "ok": true,
    "ostatnio": "2026-12-24"
   },
@@ -1060,8 +1060,74 @@
   {
    "nazwa": "AstraZeneca",
    "stan": "",
-   "odwiedzone": 1,
+   "odwiedzone": 9,
    "oferty": [
+    {
+     "tytul": "Regulatory Affairs Specialist",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-16",
+     "inne": false,
+     "zdalna": false,
+     "url": "https://careers.astrazeneca.com/job/warsaw/regulatory-affairs-specialist/7684/104681206640",
+     "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "Senior Statistical Programmer I / II",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-11",
+     "inne": false,
+     "zdalna": false,
+     "url": "https://careers.astrazeneca.com/job/warsaw/senior-statistical-programmer-i-ii/7684/101858017808",
+     "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "Clinical Supply Associate (12 months fixed term/secondment)",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-22",
+     "inne": false,
+     "zdalna": false,
+     "url": "https://careers.astrazeneca.com/job/warsaw/clinical-supply-associate-12-months-fixed-term-secondment/7684/104920804048",
+     "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "Associate Director, Senior Patient Safety Scientist",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-23",
+     "inne": false,
+     "zdalna": false,
+     "url": "https://careers.astrazeneca.com/job/warsaw/associate-director-senior-patient-safety-scientist/7684/104967304224",
+     "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "Clinical Suply Planning Coordinator (secondment / 24 months fixed term)",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-21",
+     "inne": false,
+     "zdalna": false,
+     "url": "https://careers.astrazeneca.com/job/warsaw/clinical-suply-planning-coordinator-secondment-24-months-fixed-term/7684/104879808352",
+     "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "Director Clinical Supply Programme Lead",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-16",
+     "inne": false,
+     "zdalna": false,
+     "url": "https://careers.astrazeneca.com/job/warsaw/director-clinical-supply-programme-lead/7684/104681206736",
+     "widziana": "2026-12-24"
+    },
     {
      "tytul": "Associate Director, Senior Patient Safety Scientist",
      "miasta": [
@@ -1207,14 +1273,14 @@
     }
    ],
    "mapa": 0,
-   "tytul": "Working at AstraZeneca",
-   "kandydatow": 10,
+   "tytul": "Search our Job Opportunities at AstraZeneca",
+   "kandydatow": 26,
    "ok": true,
    "ostatnio": "2026-12-24"
   },
   {
    "nazwa": "GSK",
-   "stan": "HTTP 429",
+   "stan": "mapa ofert niedostępna",
    "odwiedzone": 0,
    "oferty": [
     {
@@ -1241,7 +1307,7 @@
     }
    ],
    "mapa": 0,
-   "kandydatow": 2,
+   "kandydatow": 0,
    "ok": false,
    "ostatnio": "2026-12-24"
   },
@@ -1598,7 +1664,7 @@
   },
   {
    "nazwa": "Bristol Myers Squibb",
-   "stan": "HTTP 429",
+   "stan": "mapa ofert niedostępna",
    "odwiedzone": 0,
    "oferty": [],
    "mapa": 0,
@@ -1608,7 +1674,7 @@
   },
   {
    "nazwa": "Pfizer",
-   "stan": "HTTP 429",
+   "stan": "mapa ofert niedostępna",
    "odwiedzone": 0,
    "oferty": [],
    "mapa": 0,
@@ -1618,7 +1684,7 @@
   },
   {
    "nazwa": "Novartis",
-   "stan": "HTTP 429",
+   "stan": "mapa ofert niedostępna",
    "odwiedzone": 0,
    "oferty": [],
    "mapa": 0,
@@ -1628,28 +1694,43 @@
   },
   {
    "nazwa": "Roche",
-   "stan": "HTTP 429",
-   "odwiedzone": 0,
-   "oferty": [],
+   "stan": "",
+   "odwiedzone": 9,
+   "oferty": [
+    {
+     "tytul": "IT Software Engineer - DIA R&D",
+     "miasta": [
+      "Warszawa",
+      "Poznań"
+     ],
+     "data": "2026-12-18",
+     "inne": false,
+     "zdalna": false,
+     "url": "https://careers.roche.com/global/en/job/202610-125282/IT-Software-Engineer-DIA-R-D",
+     "widziana": "2026-12-24"
+    }
+   ],
    "mapa": 0,
-   "kandydatow": 0,
-   "ok": false,
+   "tytul": "Search results | Find available job openings at Roche",
+   "kandydatow": 59,
+   "ok": true,
    "ostatnio": "2026-12-24"
   },
   {
    "nazwa": "Sanofi",
-   "stan": "HTTP 429",
-   "odwiedzone": 0,
+   "stan": "",
+   "odwiedzone": 9,
    "oferty": [],
    "mapa": 0,
-   "kandydatow": 0,
-   "ok": false,
+   "tytul": "Search our Job Opportunities at Sanofi",
+   "kandydatow": 20,
+   "ok": true,
    "ostatnio": "2026-12-24"
   },
   {
    "nazwa": "Johnson & Johnson",
    "stan": "",
-   "odwiedzone": 0,
+   "odwiedzone": 9,
    "oferty": [
     {
      "tytul": "Senior Specialist, Quality Assurance Clinical Auditor",
@@ -1686,18 +1767,20 @@
     }
    ],
    "mapa": 0,
-   "kandydatow": 0,
+   "tytul": "Explore current job openings | Johnson & Johnson Careers",
+   "kandydatow": 15,
    "ok": true,
    "ostatnio": "2026-12-24"
   },
   {
    "nazwa": "Amgen",
-   "stan": "HTTP 429",
-   "odwiedzone": 0,
+   "stan": "",
+   "odwiedzone": 1,
    "oferty": [],
    "mapa": 0,
+   "tytul": "Search Jobs and Careers in Biotechnology with Amgen",
    "kandydatow": 0,
-   "ok": false,
+   "ok": true,
    "ostatnio": "2026-12-24"
   },
   {
@@ -1802,12 +1885,13 @@
   },
   {
    "nazwa": "Biogen",
-   "stan": "HTTP 429",
-   "odwiedzone": 0,
+   "stan": "",
+   "odwiedzone": 1,
    "oferty": [],
    "mapa": 0,
+   "tytul": "Search Jobs | Biogen",
    "kandydatow": 0,
-   "ok": false,
+   "ok": true,
    "ostatnio": "2026-12-24"
   },
   {
@@ -1842,7 +1926,7 @@
   },
   {
    "nazwa": "Gilead",
-   "stan": "HTTP 429",
+   "stan": "",
    "odwiedzone": 1,
    "oferty": [],
    "mapa": 0,
@@ -1957,7 +2041,7 @@
    "odwiedzone": 5,
    "oferty": [],
    "tytul": "Kariera w Grupie LUX MED | LUX MED",
-   "kandydatow": 7,
+   "kandydatow": 9,
    "ok": true,
    "ostatnio": "2026-12-24"
   },
@@ -1967,7 +2051,7 @@
    "odwiedzone": 5,
    "oferty": [],
    "tytul": "Kariera | enel-med",
-   "kandydatow": 21,
+   "kandydatow": 16,
    "ok": true,
    "ostatnio": "2026-12-24"
   },
@@ -2547,12 +2631,11 @@
   },
   {
    "nazwa": "Centrum Medyczne ClinHouse (Zabrze)",
-   "stan": "nie znaleziono strony kariery",
-   "odwiedzone": 1,
+   "stan": "page.goto: Timeout 25000ms exceeded.",
+   "odwiedzone": 0,
    "oferty": [],
-   "tytul": "ClinHouse » Strona główna",
    "kandydatow": 0,
-   "ok": true,
+   "ok": false,
    "ostatnio": "2026-12-24"
   },
   {
@@ -2721,7 +2804,7 @@
    "odwiedzone": 5,
    "oferty": [],
    "tytul": "Kliniki leczenia niepłodności i laboratoria medyczne | Grupa INVICTA",
-   "kandydatow": 9,
+   "kandydatow": 10,
    "ok": true,
    "ostatnio": "2026-12-24"
   },
@@ -3037,7 +3120,7 @@
   },
   {
    "nazwa": "IQVIA",
-   "stan": "",
+   "stan": "mapa ofert niedostępna",
    "odwiedzone": 0,
    "oferty": [
     {
@@ -3054,7 +3137,7 @@
    ],
    "mapa": 0,
    "kandydatow": 0,
-   "ok": true,
+   "ok": false,
    "ostatnio": "2026-12-24"
   },
   {
@@ -3191,7 +3274,7 @@
    "odwiedzone": 5,
    "oferty": [],
    "tytul": "CZD Warszawa",
-   "kandydatow": 6,
+   "kandydatow": 7,
    "ok": true,
    "ostatnio": "2026-12-24"
   },
@@ -3325,11 +3408,11 @@
   },
   {
    "nazwa": "Phlexglobal",
-   "stan": "",
-   "odwiedzone": 9,
+   "stan": "HTTP 429",
+   "odwiedzone": 7,
    "oferty": [],
    "tytul": "Phlexglobal | Industry-Leading Trial Master File Solutions",
-   "kandydatow": 0,
+   "kandydatow": 1,
    "ok": true,
    "ostatnio": "2026-12-24"
   },
@@ -3575,8 +3658,52 @@
   {
    "nazwa": "Fortrea",
    "stan": "",
-   "odwiedzone": 0,
+   "odwiedzone": 5,
    "oferty": [
+    {
+     "tytul": "Principal Biostatistician",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-09-07",
+     "inne": true,
+     "zdalna": false,
+     "url": "https://careers.fortrea.com/us/en/job/264734/Principal-Biostatistician",
+     "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "Senior Clinical Data Manager - sponsor dedicated - oncology",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-09-21",
+     "inne": true,
+     "zdalna": false,
+     "url": "https://careers.fortrea.com/us/en/job/263545/Senior-Clinical-Data-Manager-sponsor-dedicated-oncology",
+     "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "Senior Clinical Data Manager - FSO",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-10-13",
+     "inne": true,
+     "zdalna": true,
+     "url": "https://careers.fortrea.com/us/en/job/265503/Senior-Clinical-Data-Manager-FSO",
+     "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "Senior Clinical Data Manager - sponsor dedicated",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-11-04",
+     "inne": true,
+     "zdalna": false,
+     "url": "https://careers.fortrea.com/us/en/job/265954/Senior-Clinical-Data-Manager-sponsor-dedicated",
+     "widziana": "2026-12-24"
+    },
     {
      "tytul": "Clinical Data Manager – Sponsor dedicated",
      "miasta": [
@@ -3612,13 +3739,14 @@
     }
    ],
    "mapa": 0,
-   "kandydatow": 0,
+   "tytul": "Careers at Fortrea | Fortrea Jobs",
+   "kandydatow": 21,
    "ok": true,
    "ostatnio": "2026-12-24"
   },
   {
    "nazwa": "Syneos Health",
-   "stan": "HTTP 429",
+   "stan": "mapa ofert niedostępna",
    "odwiedzone": 0,
    "oferty": [],
    "mapa": 0,
@@ -3887,7 +4015,7 @@
   {
    "nazwa": "MIM Fertility",
    "stan": "",
-   "odwiedzone": 5,
+   "odwiedzone": 4,
    "oferty": [],
    "tytul": "MIM Fertility - Expert-level AI for exceptional IVF care",
    "kandydatow": 1,
@@ -4007,7 +4135,7 @@
    "odwiedzone": 2,
    "oferty": [],
    "tytul": "Europejskie Centrum Zdrowia Otwock, Warszawa, ECZ Otwock",
-   "kandydatow": 0,
+   "kandydatow": 1,
    "ok": true,
    "ostatnio": "2026-12-24"
   },
@@ -4533,7 +4661,7 @@
   },
   {
    "nazwa": "CSL Behring",
-   "stan": "HTTP 429",
+   "stan": "mapa ofert niedostępna",
    "odwiedzone": 0,
    "oferty": [],
    "mapa": 0,
@@ -4552,7 +4680,7 @@
   },
   {
    "nazwa": "BeOne Medicines",
-   "stan": "",
+   "stan": "mapa ofert niedostępna",
    "odwiedzone": 0,
    "oferty": [
     {
@@ -4567,7 +4695,7 @@
    ],
    "mapa": 0,
    "kandydatow": 0,
-   "ok": true,
+   "ok": false,
    "ostatnio": "2026-12-24"
   },
   {
@@ -4599,12 +4727,13 @@
   },
   {
    "nazwa": "Moderna",
-   "stan": "HTTP 429",
-   "odwiedzone": 0,
+   "stan": "",
+   "odwiedzone": 1,
    "oferty": [],
    "mapa": 0,
+   "tytul": "Company Culture - Moderna",
    "kandydatow": 0,
-   "ok": false,
+   "ok": true,
    "ostatnio": "2026-12-24"
   },
   {
@@ -4732,7 +4861,7 @@
    "odwiedzone": 9,
    "oferty": [],
    "tytul": "Careers - Join Allucent and Build a Successful Future",
-   "kandydatow": 85,
+   "kandydatow": 82,
    "ok": true,
    "ostatnio": "2026-12-24"
   },
@@ -4786,12 +4915,13 @@
   },
   {
    "nazwa": "Clario",
-   "stan": "HTTP 429",
-   "odwiedzone": 0,
+   "stan": "",
+   "odwiedzone": 9,
    "oferty": [],
    "mapa": 0,
-   "kandydatow": 0,
-   "ok": false,
+   "tytul": "Clinical Trial Manager Jobs: Research Pharmacovigilance | Clario",
+   "kandydatow": 2,
+   "ok": true,
    "ostatnio": "2026-12-24"
   },
   {
@@ -4806,12 +4936,13 @@
   },
   {
    "nazwa": "ProPharma",
-   "stan": "HTTP 429",
-   "odwiedzone": 0,
+   "stan": "",
+   "odwiedzone": 1,
    "oferty": [],
    "mapa": 0,
+   "tytul": "Careers - ProPharma",
    "kandydatow": 0,
-   "ok": false,
+   "ok": true,
    "ostatnio": "2026-12-24"
   },
   {
@@ -4830,7 +4961,7 @@
    "odwiedzone": 9,
    "oferty": [],
    "tytul": "Join Excelya: the global CRO that puts you first",
-   "kandydatow": 32,
+   "kandydatow": 39,
    "ok": true,
    "ostatnio": "2026-12-24"
   },
@@ -4860,7 +4991,7 @@
    "odwiedzone": 9,
    "oferty": [],
    "tytul": "Careers at Almac Group - Almac",
-   "kandydatow": 0,
+   "kandydatow": 1,
    "ok": true,
    "ostatnio": "2026-12-24"
   },
@@ -4876,7 +5007,7 @@
   },
   {
    "nazwa": "Takeda",
-   "stan": "HTTP 429",
+   "stan": "mapa ofert niedostępna",
    "odwiedzone": 0,
    "oferty": [],
    "mapa": 0,
