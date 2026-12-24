@@ -1,51 +1,21 @@
 {
- "zaktualizowano": "2026-12-24T08:15:14.376Z",
- "ofert": 93,
+ "zaktualizowano": "2026-12-24T09:48:08.351Z",
+ "ofert": 103,
  "firmy": [
   {
    "nazwa": "Bristol Myers Squibb",
    "stan": "",
-   "odwiedzone": 6,
+   "odwiedzone": 4,
    "oferty": [],
    "tytul": "Search for Jobs",
-   "kandydatow": 24,
+   "kandydatow": 22,
    "ok": true,
    "ostatnio": "2026-12-24"
   },
   {
    "nazwa": "Pfizer",
    "stan": "",
-   "odwiedzone": 6,
-   "oferty": [],
-   "tytul": "Search for Jobs",
-   "kandydatow": 18,
-   "ok": true,
-   "ostatnio": "2026-12-24"
-  },
-  {
-   "nazwa": "Novartis",
-   "stan": "",
-   "odwiedzone": 6,
-   "oferty": [],
-   "tytul": "Search for Jobs",
-   "kandydatow": 23,
-   "ok": true,
-   "ostatnio": "2026-12-24"
-  },
-  {
-   "nazwa": "Roche",
-   "stan": "",
-   "odwiedzone": 6,
-   "oferty": [],
-   "tytul": "Search for Jobs",
-   "kandydatow": 19,
-   "ok": true,
-   "ostatnio": "2026-12-24"
-  },
-  {
-   "nazwa": "Sanofi",
-   "stan": "",
-   "odwiedzone": 6,
+   "odwiedzone": 4,
    "oferty": [],
    "tytul": "Search for Jobs",
    "kandydatow": 16,
@@ -53,32 +23,62 @@
    "ostatnio": "2026-12-24"
   },
   {
-   "nazwa": "Johnson & Johnson",
+   "nazwa": "Novartis",
    "stan": "",
-   "odwiedzone": 6,
+   "odwiedzone": 4,
+   "oferty": [],
+   "tytul": "Search for Jobs",
+   "kandydatow": 21,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Roche",
+   "stan": "",
+   "odwiedzone": 4,
    "oferty": [],
    "tytul": "Search for Jobs",
    "kandydatow": 18,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Sanofi",
+   "stan": "",
+   "odwiedzone": 4,
+   "oferty": [],
+   "tytul": "Search for Jobs",
+   "kandydatow": 14,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Johnson & Johnson",
+   "stan": "",
+   "odwiedzone": 4,
+   "oferty": [],
+   "tytul": "Search for Jobs",
+   "kandydatow": 17,
    "ok": true,
    "ostatnio": "2026-12-24"
   },
   {
    "nazwa": "Amgen",
    "stan": "",
-   "odwiedzone": 6,
+   "odwiedzone": 4,
    "oferty": [],
    "tytul": "Search for Jobs",
-   "kandydatow": 18,
+   "kandydatow": 17,
    "ok": true,
    "ostatnio": "2026-12-24"
   },
   {
    "nazwa": "Polpharma",
    "stan": "",
-   "odwiedzone": 5,
+   "odwiedzone": 3,
    "oferty": [],
    "tytul": "Szukaj ofert pracy",
-   "kandydatow": 4,
+   "kandydatow": 2,
    "ok": true,
    "ostatnio": "2026-12-24"
   },
@@ -163,10 +163,10 @@
   {
    "nazwa": "Bayer",
    "stan": "",
-   "odwiedzone": 5,
+   "odwiedzone": 3,
    "oferty": [],
    "tytul": "Bayer Careers",
-   "kandydatow": 20,
+   "kandydatow": 18,
    "ok": true,
    "ostatnio": "2026-12-24"
   },
@@ -183,10 +183,10 @@
   {
    "nazwa": "Biogen",
    "stan": "",
-   "odwiedzone": 6,
+   "odwiedzone": 4,
    "oferty": [],
    "tytul": "Search Jobs | Biogen",
-   "kandydatow": 22,
+   "kandydatow": 20,
    "ok": true,
    "ostatnio": "2026-12-24"
   },
@@ -216,27 +216,27 @@
    "odwiedzone": 9,
    "oferty": [],
    "tytul": "Find Your Career with Eli Lilly | Lilly Careers",
-   "kandydatow": 1,
+   "kandydatow": 2,
    "ok": true,
    "ostatnio": "2026-12-24"
   },
   {
    "nazwa": "Gilead",
    "stan": "",
-   "odwiedzone": 9,
+   "odwiedzone": 4,
    "oferty": [],
    "tytul": "Gilead Sciences: Career Opportunities",
-   "kandydatow": 22,
+   "kandydatow": 20,
    "ok": true,
    "ostatnio": "2026-12-24"
   },
   {
    "nazwa": "Ipsen",
    "stan": "",
-   "odwiedzone": 5,
+   "odwiedzone": 4,
    "oferty": [],
    "tytul": "Ipsen - Zintegrowani. Razem. Dla pacjentów i społeczności.",
-   "kandydatow": 19,
+   "kandydatow": 18,
    "ok": true,
    "ostatnio": "2026-12-24"
   },
@@ -265,7 +265,7 @@
   {
    "nazwa": "MSD",
    "stan": "",
-   "odwiedzone": 9,
+   "odwiedzone": 7,
    "oferty": [
     {
      "tytul": "Director, EU Regulatory Policy",
@@ -280,7 +280,7 @@
     }
    ],
    "tytul": "Discover Career Opportunities at MSD | MSD Careers",
-   "kandydatow": 25,
+   "kandydatow": 23,
    "ok": true,
    "ostatnio": "2026-12-24"
   },
@@ -537,14 +537,14 @@
   {
    "nazwa": "Premier Research",
    "stan": "",
-   "odwiedzone": 2,
+   "odwiedzone": 4,
    "oferty": [
     {
      "tytul": "Clinical Lead II",
      "miasta": [],
      "data": "2026-12-23",
      "inne": false,
-     "zdalna": true,
+     "zdalna": false,
      "url": "https://premierresearch.wd12.myworkdayjobs.com/en-US/PremierResearch/job/Poland/Clinical-Lead-II_R7377",
      "widziana": "2026-12-24"
     },
@@ -559,7 +559,7 @@
     }
    ],
    "tytul": "Careers at Premier Research",
-   "kandydatow": 19,
+   "kandydatow": 21,
    "ok": true,
    "ostatnio": "2026-12-24"
   },
@@ -569,7 +569,7 @@
    "odwiedzone": 9,
    "oferty": [],
    "tytul": "Working at Worldwide Clinical Trials | Jobs and Careers",
-   "kandydatow": 53,
+   "kandydatow": 51,
    "ok": true,
    "ostatnio": "2026-12-24"
   },
@@ -743,20 +743,22 @@
   },
   {
    "nazwa": "Captor Therapeutics",
-   "stan": "page.goto: net::ERR_ADDRESS_UNREACHABLE at https://www.captortherapeutics.pl/",
-   "odwiedzone": 0,
+   "stan": "",
+   "odwiedzone": 5,
    "oferty": [],
-   "kandydatow": 0,
-   "ok": false,
+   "tytul": "Captor Therapeutics",
+   "kandydatow": 2,
+   "ok": true,
    "ostatnio": "2026-12-24"
   },
   {
    "nazwa": "ExploRNA Therapeutics",
-   "stan": "page.goto: Timeout 25000ms exceeded.",
-   "odwiedzone": 0,
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
    "oferty": [],
+   "tytul": "Homepage - ExploRNA",
    "kandydatow": 0,
-   "ok": false,
+   "ok": true,
    "ostatnio": "2026-12-24"
   },
   {
@@ -829,11 +831,12 @@
   },
   {
    "nazwa": "NanoGroup",
-   "stan": "page.goto: net::ERR_ADDRESS_UNREACHABLE at https://nanogroup.eu/",
-   "odwiedzone": 0,
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
    "oferty": [],
+   "tytul": "Strona główna - Nanotechnologia w medycynie - NanoGroup SA",
    "kandydatow": 0,
-   "ok": false,
+   "ok": true,
    "ostatnio": "2026-12-24"
   },
   {
@@ -868,11 +871,12 @@
   },
   {
    "nazwa": "Pure Biologics",
-   "stan": "page.goto: net::ERR_ADDRESS_UNREACHABLE at https://purebiologics.com/",
-   "odwiedzone": 0,
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
    "oferty": [],
+   "tytul": "Home page - multiQure",
    "kandydatow": 0,
-   "ok": false,
+   "ok": true,
    "ostatnio": "2026-12-24"
   },
   {
@@ -887,11 +891,12 @@
   },
   {
    "nazwa": "Syvento",
-   "stan": "page.goto: Timeout 25000ms exceeded.",
-   "odwiedzone": 0,
+   "stan": "",
+   "odwiedzone": 5,
    "oferty": [],
-   "kandydatow": 0,
-   "ok": false,
+   "tytul": "SyVento BioTech: Extensive Expertise in mRNA Formulations & LNP Technology",
+   "kandydatow": 1,
+   "ok": true,
    "ostatnio": "2026-12-24"
   },
   {
@@ -1056,11 +1061,12 @@
   },
   {
    "nazwa": "Centrum Nowoczesnych Terapii „Dobry Lekarz” (Kraków)",
-   "stan": "page.goto: Timeout 25000ms exceeded.",
-   "odwiedzone": 0,
+   "stan": "",
+   "odwiedzone": 3,
    "oferty": [],
+   "tytul": "Dobrylekarz.com.pl | Centrum Nowoczesnych Terapii",
    "kandydatow": 0,
-   "ok": false,
+   "ok": true,
    "ostatnio": "2026-12-24"
   },
   {
@@ -1075,11 +1081,12 @@
   },
   {
    "nazwa": "Ginemedica (Wrocław)",
-   "stan": "page.goto: Timeout 25000ms exceeded.",
-   "odwiedzone": 0,
+   "stan": "",
+   "odwiedzone": 5,
    "oferty": [],
+   "tytul": "Prowadzone badania kliniczne we Wrocławiu",
    "kandydatow": 0,
-   "ok": false,
+   "ok": true,
    "ostatnio": "2026-12-24"
   },
   {
@@ -1094,11 +1101,12 @@
   },
   {
    "nazwa": "Medycyna Kliniczna (Warszawa)",
-   "stan": "page.goto: net::ERR_ADDRESS_UNREACHABLE at https://medycynakliniczna.pl/",
-   "odwiedzone": 0,
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
    "oferty": [],
+   "tytul": "Site Management Organisation SMO | Medicover MICS",
    "kandydatow": 0,
-   "ok": false,
+   "ok": true,
    "ostatnio": "2026-12-24"
   },
   {
@@ -1193,11 +1201,12 @@
   },
   {
    "nazwa": "BioResearch Group (Warszawa)",
-   "stan": "page.goto: Timeout 25000ms exceeded.",
-   "odwiedzone": 0,
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
    "oferty": [],
+   "tytul": "Early Phase Trials | Clinical Site in Poland - BRG",
    "kandydatow": 0,
-   "ok": false,
+   "ok": true,
    "ostatnio": "2026-12-24"
   },
   {
@@ -1240,11 +1249,12 @@
   },
   {
    "nazwa": "Centrum Medyczne ClinHouse (Zabrze)",
-   "stan": "page.goto: Timeout 25000ms exceeded.",
-   "odwiedzone": 0,
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
    "oferty": [],
+   "tytul": "ClinHouse » Strona główna",
    "kandydatow": 0,
-   "ok": false,
+   "ok": true,
    "ostatnio": "2026-12-24"
   },
   {
@@ -1328,20 +1338,22 @@
   },
   {
    "nazwa": "Dermaceum (Wrocław)",
-   "stan": "page.goto: Timeout 25000ms exceeded.",
-   "odwiedzone": 0,
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
    "oferty": [],
+   "tytul": "DERMACEUM | Dermaceum - Centrum Medyczne",
    "kandydatow": 0,
-   "ok": false,
+   "ok": true,
    "ostatnio": "2026-12-24"
   },
   {
    "nazwa": "Dermedic Klinika Zdybski (Lublin)",
-   "stan": "page.goto: Timeout 25000ms exceeded.",
-   "odwiedzone": 0,
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
    "oferty": [],
+   "tytul": "Badania Kliniczne – Dermedic | Klinika Zdybski",
    "kandydatow": 0,
-   "ok": false,
+   "ok": true,
    "ostatnio": "2026-12-24"
   },
   {
@@ -1432,7 +1444,7 @@
    "odwiedzone": 5,
    "oferty": [],
    "tytul": "Kliniki leczenia niepłodności i laboratoria medyczne | Grupa INVICTA",
-   "kandydatow": 12,
+   "kandydatow": 16,
    "ok": true,
    "ostatnio": "2026-12-24"
   },
@@ -1458,11 +1470,12 @@
   },
   {
    "nazwa": "Linden (Kraków)",
-   "stan": "page.goto: Timeout 25000ms exceeded.",
-   "odwiedzone": 0,
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
    "oferty": [],
+   "tytul": "Badania Kliniczne",
    "kandydatow": 0,
-   "ok": false,
+   "ok": true,
    "ostatnio": "2026-12-24"
   },
   {
@@ -1507,20 +1520,22 @@
   },
   {
    "nazwa": "Medicaderm (Kielce)",
-   "stan": "page.goto: Timeout 25000ms exceeded.",
-   "odwiedzone": 0,
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
    "oferty": [],
+   "tytul": "Badania kliniczne – Medicaderm – lekarze specjaliści",
    "kandydatow": 0,
-   "ok": false,
+   "ok": true,
    "ostatnio": "2026-12-24"
   },
   {
    "nazwa": "MentalMEDIC (Gliwice)",
-   "stan": "page.goto: net::ERR_ADDRESS_UNREACHABLE at https://mentalmedic.pl/badania-kliniczne/",
-   "odwiedzone": 0,
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
    "oferty": [],
+   "tytul": "Centrum Badań Kliniczych : MentalMEDIC Gliwickie Centrum Psychiatrii i Psychoterapii",
    "kandydatow": 0,
-   "ok": false,
+   "ok": true,
    "ostatnio": "2026-12-24"
   },
   {
@@ -1585,11 +1600,12 @@
   },
   {
    "nazwa": "Medistica (Kraków)",
-   "stan": "page.goto: Timeout 25000ms exceeded.",
-   "odwiedzone": 0,
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
    "oferty": [],
+   "tytul": "Badania kliniczne - Medistica Medycyna i Piękno",
    "kandydatow": 0,
-   "ok": false,
+   "ok": true,
    "ostatnio": "2026-12-24"
   },
   {
@@ -1614,11 +1630,12 @@
   },
   {
    "nazwa": "Resmedica (Kielce)",
-   "stan": "page.goto: Timeout 25000ms exceeded.",
-   "odwiedzone": 0,
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
    "oferty": [],
+   "tytul": "Resmedica – Doświadczenie i precyzja w służbie zdrowia",
    "kandydatow": 0,
-   "ok": false,
+   "ok": true,
    "ostatnio": "2026-12-24"
   },
   {
@@ -1743,7 +1760,7 @@
   },
   {
    "nazwa": "IQVIA",
-   "stan": "HTTP 403",
+   "stan": "HTTP 404",
    "odwiedzone": 0,
    "oferty": [],
    "kandydatow": 0,
@@ -1885,130 +1902,6 @@
      "inne": true,
      "zdalna": false,
      "url": "https://careers.iconplc.com/job/paris/principal-medical-writer/3784/47450112448",
-     "widziana": "2026-12-24"
-    },
-    {
-     "tytul": "AI Engineer",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-12-10",
-     "inne": true,
-     "zdalna": false,
-     "url": "https://careers.iconplc.com/job/dublin/ai-engineer/3784/46562888704",
-     "widziana": "2026-12-24"
-    },
-    {
-     "tytul": "Project Manager - Independent DMC and Endpoint Adjudication",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-09-24",
-     "inne": true,
-     "zdalna": false,
-     "url": "https://careers.iconplc.com/job/reading/project-manager-independent-dmc-and-endpoint-adjudication/3784/46562885440",
-     "widziana": "2026-12-24"
-    },
-    {
-     "tytul": "COA Project Manager, Author Collaboration Unit",
-     "miasta": [
-      "Warszawa",
-      "Gdańsk"
-     ],
-     "data": "2026-12-21",
-     "inne": true,
-     "zdalna": false,
-     "url": "https://careers.iconplc.com/job/budapest/coa-project-manager-author-collaboration-unit/3784/47967750976",
-     "widziana": "2026-12-24"
-    },
-    {
-     "tytul": "Senior Project Manager",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-12-21",
-     "inne": true,
-     "zdalna": false,
-     "url": "https://careers.iconplc.com/job/paris/senior-project-manager/3784/47962265792",
-     "widziana": "2026-12-24"
-    },
-    {
-     "tytul": "Project Manager – Risk Surveillance Team",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-12-15",
-     "inne": true,
-     "zdalna": false,
-     "url": "https://careers.iconplc.com/job/madrid/project-manager-risk-surveillance-team/3784/47680828288",
-     "widziana": "2026-12-24"
-    },
-    {
-     "tytul": "Global submission manager",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-12-11",
-     "inne": false,
-     "zdalna": false,
-     "url": "https://careers.iconplc.com/job/warsaw/global-submission-manager/3784/47462054208",
-     "widziana": "2026-12-24"
-    },
-    {
-     "tytul": "Senior Medical Coding Specialist",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-12-02",
-     "inne": true,
-     "zdalna": false,
-     "url": "https://careers.iconplc.com/job/warsaw/senior-medical-coding-specialist/3784/47421712256",
-     "widziana": "2026-12-24"
-    },
-    {
-     "tytul": "Project Manager, Innovation & Change Management",
-     "miasta": [
-      "Warszawa",
-      "Gdańsk",
-      "Poznań"
-     ],
-     "data": "2026-12-23",
-     "inne": false,
-     "zdalna": false,
-     "url": "https://careers.iconplc.com/job/warsaw/project-manager-innovation-and-change-management/3784/48021135168",
-     "widziana": "2026-12-24"
-    },
-    {
-     "tytul": "Process Lead",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-12-23",
-     "inne": false,
-     "zdalna": false,
-     "url": "https://careers.iconplc.com/job/warsaw/process-lead/3784/48019786880",
-     "widziana": "2026-12-24"
-    },
-    {
-     "tytul": "CSM/ Project Manager",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-12-21",
-     "inne": false,
-     "zdalna": false,
-     "url": "https://careers.iconplc.com/job/warsaw/csm-project-manager/3784/47953906368",
-     "widziana": "2026-12-24"
-    },
-    {
-     "tytul": "Group Lead, FSA",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-12-15",
-     "inne": true,
-     "zdalna": false,
-     "url": "https://careers.iconplc.com/job/bucharest/group-lead-fsa/3784/47792108864",
      "widziana": "2026-12-24"
     },
     {
@@ -2232,6 +2125,141 @@
      "widziana": "2026-12-24"
     },
     {
+     "tytul": "Learning and Development Specialist",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-24",
+     "inne": true,
+     "zdalna": false,
+     "url": "https://careers.iconplc.com/job/johannesburg/learning-and-development-specialist/3784/48042662464",
+     "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "AI Engineer",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-10",
+     "inne": true,
+     "zdalna": false,
+     "url": "https://careers.iconplc.com/job/dublin/ai-engineer/3784/46562888704",
+     "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "Project Manager - Independent DMC and Endpoint Adjudication",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-09-24",
+     "inne": true,
+     "zdalna": false,
+     "url": "https://careers.iconplc.com/job/reading/project-manager-independent-dmc-and-endpoint-adjudication/3784/46562885440",
+     "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "COA Project Manager, Author Collaboration Unit",
+     "miasta": [
+      "Warszawa",
+      "Gdańsk"
+     ],
+     "data": "2026-12-21",
+     "inne": true,
+     "zdalna": false,
+     "url": "https://careers.iconplc.com/job/budapest/coa-project-manager-author-collaboration-unit/3784/47967750976",
+     "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "Senior Project Manager",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-21",
+     "inne": true,
+     "zdalna": false,
+     "url": "https://careers.iconplc.com/job/paris/senior-project-manager/3784/47962265792",
+     "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "Project Manager – Risk Surveillance Team",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-15",
+     "inne": true,
+     "zdalna": false,
+     "url": "https://careers.iconplc.com/job/madrid/project-manager-risk-surveillance-team/3784/47680828288",
+     "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "Global submission manager",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-11",
+     "inne": false,
+     "zdalna": false,
+     "url": "https://careers.iconplc.com/job/warsaw/global-submission-manager/3784/47462054208",
+     "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "Senior Medical Coding Specialist",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-02",
+     "inne": true,
+     "zdalna": false,
+     "url": "https://careers.iconplc.com/job/warsaw/senior-medical-coding-specialist/3784/47421712256",
+     "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "Project Manager, Innovation & Change Management",
+     "miasta": [
+      "Warszawa",
+      "Gdańsk",
+      "Poznań"
+     ],
+     "data": "2026-12-23",
+     "inne": false,
+     "zdalna": false,
+     "url": "https://careers.iconplc.com/job/warsaw/project-manager-innovation-and-change-management/3784/48021135168",
+     "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "Process Lead",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-23",
+     "inne": false,
+     "zdalna": false,
+     "url": "https://careers.iconplc.com/job/warsaw/process-lead/3784/48019786880",
+     "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "CSM/ Project Manager",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-21",
+     "inne": false,
+     "zdalna": false,
+     "url": "https://careers.iconplc.com/job/warsaw/csm-project-manager/3784/47953906368",
+     "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "Group Lead, FSA",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-15",
+     "inne": true,
+     "zdalna": false,
+     "url": "https://careers.iconplc.com/job/bucharest/group-lead-fsa/3784/47792108864",
+     "widziana": "2026-12-24"
+    },
+    {
      "tytul": "Project Analyst I",
      "miasta": [
       "Warszawa"
@@ -2255,7 +2283,7 @@
     }
    ],
    "tytul": "Search Poland Jobs at ICON",
-   "kandydatow": 47,
+   "kandydatow": 84,
    "ok": true,
    "ostatnio": "2026-12-24"
   },
@@ -2293,12 +2321,12 @@
    "odwiedzone": 5,
    "oferty": [],
    "tytul": "Aktualne oferty pracy | Centrum Medyczne Medicover",
-   "kandydatow": 41,
+   "kandydatow": 42,
    "ok": true,
    "ostatnio": "2026-12-24"
   },
   {
-   "nazwa": "Centrum Wsparcia Badań Klinicznych SUM (Katowice)",
+   "nazwa": "CWBK Katowice, Śląski Uniwersytet Medyczny",
    "stan": "nie znaleziono strony kariery",
    "odwiedzone": 2,
    "oferty": [],
@@ -2369,11 +2397,12 @@
   },
   {
    "nazwa": "Narodowy Instytut Kardiologii",
-   "stan": "page.goto: Timeout 25000ms exceeded.",
-   "odwiedzone": 0,
+   "stan": "",
+   "odwiedzone": 5,
    "oferty": [],
-   "kandydatow": 0,
-   "ok": false,
+   "tytul": "Narodowy Instytut Kardiologii - Państwowy Instytut Badawczy - Strona główna",
+   "kandydatow": 20,
+   "ok": true,
    "ostatnio": "2026-12-24"
   },
   {
@@ -2424,12 +2453,13 @@
   },
   {
    "nazwa": "Uniwersytecki Szpital Kliniczny (Wrocław)",
-   "stan": "page.goto: Timeout 25000ms exceeded.",
-   "odwiedzone": 0,
+   "stan": "",
+   "odwiedzone": 5,
    "oferty": [],
+   "tytul": "Uniwersytecki Szpital Kliniczny we Wrocławiu",
    "kandydatow": 0,
-   "ok": false,
-   "ostatnio": "2026-12-23"
+   "ok": true,
+   "ostatnio": "2026-12-24"
   },
   {
    "nazwa": "Szpital Uniwersytecki (Kraków)",
@@ -2619,26 +2649,38 @@
    "odwiedzone": 9,
    "oferty": [],
    "tytul": "Phlexglobal | Industry-Leading Trial Master File Solutions",
-   "kandydatow": 3,
+   "kandydatow": 2,
    "ok": true,
    "ostatnio": "2026-12-24"
   },
   {
    "nazwa": "Optimapharm",
-   "stan": "page.goto: Timeout 25000ms exceeded.",
-   "odwiedzone": 0,
-   "oferty": [],
-   "kandydatow": 0,
-   "ok": false,
+   "stan": "",
+   "odwiedzone": 9,
+   "oferty": [
+    {
+     "tytul": "Senior Project Manager",
+     "miasta": [],
+     "data": "2026-12-07",
+     "inne": true,
+     "zdalna": false,
+     "url": "https://optimapharm-doo.talentlyft.com/optimapharm-doo-epx-eut/jobs/senior-project-manager-cmwZ",
+     "widziana": "2026-12-24"
+    }
+   ],
+   "tytul": "Optimapharm | Global CRO Services | 40+ Countries",
+   "kandydatow": 23,
+   "ok": true,
    "ostatnio": "2026-12-24"
   },
   {
    "nazwa": "CROS",
-   "stan": "page.goto: Timeout 25000ms exceeded.",
-   "odwiedzone": 0,
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
    "oferty": [],
+   "tytul": "Home - Cros Cro",
    "kandydatow": 0,
-   "ok": false,
+   "ok": true,
    "ostatnio": "2026-12-24"
   },
   {
@@ -2821,11 +2863,12 @@
   },
   {
    "nazwa": "Biovico",
-   "stan": "page.goto: Timeout 25000ms exceeded.",
-   "odwiedzone": 0,
+   "stan": "",
+   "odwiedzone": 5,
    "oferty": [],
-   "kandydatow": 0,
-   "ok": false,
+   "tytul": "Biovico",
+   "kandydatow": 1,
+   "ok": true,
    "ostatnio": "2026-12-24"
   },
   {
@@ -2870,7 +2913,7 @@
   },
   {
    "nazwa": "AstraZeneca",
-   "stan": "",
+   "stan": "HTTP 403",
    "odwiedzone": 9,
    "oferty": [
     {
@@ -2963,13 +3006,13 @@
     }
    ],
    "tytul": "Working at AstraZeneca",
-   "kandydatow": 28,
+   "kandydatow": 6,
    "ok": true,
    "ostatnio": "2026-12-24"
   },
   {
    "nazwa": "GSK",
-   "stan": "HTTP 429",
+   "stan": "",
    "odwiedzone": 9,
    "oferty": [
     {
@@ -2985,17 +3028,17 @@
     }
    ],
    "tytul": "Szukaj ofert pracy",
-   "kandydatow": 40,
+   "kandydatow": 0,
    "ok": true,
    "ostatnio": "2026-12-24"
   },
   {
    "nazwa": "Fortrea",
-   "stan": "",
-   "odwiedzone": 9,
+   "stan": "HTTP 429",
+   "odwiedzone": 1,
    "oferty": [],
    "tytul": "Search for Jobs",
-   "kandydatow": 25,
+   "kandydatow": 16,
    "ok": true,
    "ostatnio": "2026-12-24"
   },
@@ -3015,6 +3058,1734 @@
    "oferty": [],
    "kandydatow": 0,
    "ok": false
+  },
+  {
+   "nazwa": "Zentiva",
+   "stan": "",
+   "odwiedzone": 9,
+   "oferty": [],
+   "tytul": "Careers | Zentiva",
+   "kandydatow": 20,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Teva",
+   "stan": "",
+   "odwiedzone": 9,
+   "oferty": [],
+   "tytul": "Careers at Teva Pharmaceutical",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Sandoz",
+   "stan": "",
+   "odwiedzone": 9,
+   "oferty": [],
+   "tytul": "Careers | Sandoz",
+   "kandydatow": 8,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Krka",
+   "stan": "",
+   "odwiedzone": 5,
+   "oferty": [],
+   "tytul": "ŻYĆ ZDROWYM ŻYCIEM | Krka",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Gedeon Richter Polska",
+   "stan": "",
+   "odwiedzone": 5,
+   "oferty": [],
+   "tytul": "GEDEON RICHTER - Gedeon Richter",
+   "kandydatow": 3,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Egis",
+   "stan": "",
+   "odwiedzone": 4,
+   "oferty": [],
+   "tytul": "Egis | Strona główna",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Servier",
+   "stan": "",
+   "odwiedzone": 5,
+   "oferty": [],
+   "tytul": "Strona Główna - Servier Polska",
+   "kandydatow": 2,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Viatris",
+   "stan": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://careers.viatris.com/",
+   "odwiedzone": 0,
+   "oferty": [],
+   "kandydatow": 0,
+   "ok": false
+  },
+  {
+   "nazwa": "Stada",
+   "stan": "",
+   "odwiedzone": 9,
+   "oferty": [],
+   "tytul": "ONE STADA CAREER PORTAL",
+   "kandydatow": 9,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Polfa Tarchomin",
+   "stan": "",
+   "odwiedzone": 5,
+   "oferty": [],
+   "tytul": "Strona Główna - TZF Polfa",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Polfarmex",
+   "stan": "",
+   "odwiedzone": 5,
+   "oferty": [],
+   "tytul": "Polfarmex S.A.",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Biofarm",
+   "stan": "",
+   "odwiedzone": 3,
+   "oferty": [],
+   "tytul": "Biofarm - producent leków, firma farmaceutyczna z Poznania",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Aflofarm",
+   "stan": "",
+   "odwiedzone": 5,
+   "oferty": [],
+   "tytul": "Aflofarm",
+   "kandydatow": 19,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Hasco-Lek",
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
+   "oferty": [],
+   "tytul": "Proszę czekać…",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "USP Zdrowie",
+   "stan": "",
+   "odwiedzone": 5,
+   "oferty": [],
+   "tytul": "Strona Główna - USP Zdrowie",
+   "kandydatow": 5,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Lek-Am",
+   "stan": "",
+   "odwiedzone": 5,
+   "oferty": [],
+   "tytul": "Dbamy o Twoje zdrowie każdego dnia - LEKAM",
+   "kandydatow": 2,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Biomed Kraków",
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
+   "oferty": [],
+   "tytul": "Proszę czekać…",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Colfarm",
+   "stan": "",
+   "odwiedzone": 3,
+   "oferty": [],
+   "tytul": "Zakłady Farmaceutyczne Colfarm S.A. - Innowacyjne rozwiązania w farmacji",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Farmapol",
+   "stan": "page.goto: Timeout 25000ms exceeded.",
+   "odwiedzone": 0,
+   "oferty": [],
+   "kandydatow": 0,
+   "ok": false
+  },
+  {
+   "nazwa": "Herbapol Wrocław",
+   "stan": "",
+   "odwiedzone": 4,
+   "oferty": [],
+   "tytul": "Herbapol Wrocław",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Phytopharm Klęka",
+   "stan": "",
+   "odwiedzone": 5,
+   "oferty": [],
+   "tytul": "Start - PhytoPharm",
+   "kandydatow": 1,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Chema-Elektromet",
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
+   "oferty": [],
+   "tytul": "Chema-Elektromet – producent wyrobów stomatologicznych",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Bausch Health",
+   "stan": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.bauschhealth.pl/",
+   "odwiedzone": 0,
+   "oferty": [],
+   "kandydatow": 0,
+   "ok": false
+  },
+  {
+   "nazwa": "Delpharm",
+   "stan": "",
+   "odwiedzone": 9,
+   "oferty": [],
+   "tytul": "Delpharm - Drug manufacturer - CDMO",
+   "kandydatow": 12,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Nobilus Ent",
+   "stan": "page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.nobilus.pl/",
+   "odwiedzone": 0,
+   "oferty": [],
+   "kandydatow": 0,
+   "ok": false
+  },
+  {
+   "nazwa": "Ziołolek",
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
+   "oferty": [],
+   "tytul": "Ziołolek - Dermokosmetyki, leki i suplementy diety | Ziołolek",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Fresenius Kabi Polska",
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 2,
+   "oferty": [],
+   "tytul": "Fresenius Kabi Polska",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Baxter Polska",
+   "stan": "",
+   "odwiedzone": 5,
+   "oferty": [],
+   "tytul": "Łączymy się, żeby ratować i podtrzymywać życie | Baxter",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "B. Braun",
+   "stan": "",
+   "odwiedzone": 5,
+   "oferty": [],
+   "tytul": "B. Braun: Wiodąca firma z branży technologii medycznych",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Angelini Pharma",
+   "stan": "HTTP 403",
+   "odwiedzone": 5,
+   "oferty": [],
+   "tytul": "Angelini Pharma Polska",
+   "kandydatow": 3,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Swixx BioPharma",
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
+   "oferty": [],
+   "tytul": "Proszę czekać…",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Sobi",
+   "stan": "",
+   "odwiedzone": 2,
+   "oferty": [],
+   "tytul": "Careers | Sobi",
+   "kandydatow": 4,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Vertex",
+   "stan": "HTTP 403",
+   "odwiedzone": 0,
+   "oferty": [],
+   "kandydatow": 0,
+   "ok": false
+  },
+  {
+   "nazwa": "CSL Behring",
+   "stan": "HTTP 429",
+   "odwiedzone": 0,
+   "oferty": [],
+   "kandydatow": 0,
+   "ok": false
+  },
+  {
+   "nazwa": "Octapharma",
+   "stan": "",
+   "odwiedzone": 5,
+   "oferty": [],
+   "tytul": "Octapharma Poland",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Grifols",
+   "stan": "",
+   "odwiedzone": 2,
+   "oferty": [],
+   "tytul": "Careers with Purpose | Join Grifols for a Meaningful Future",
+   "kandydatow": 1,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "BeOne Medicines",
+   "stan": "HTTP 403",
+   "odwiedzone": 0,
+   "oferty": [],
+   "kandydatow": 0,
+   "ok": false
+  },
+  {
+   "nazwa": "Daiichi Sankyo",
+   "stan": "HTTP 404",
+   "odwiedzone": 0,
+   "oferty": [],
+   "kandydatow": 0,
+   "ok": false
+  },
+  {
+   "nazwa": "Lundbeck",
+   "stan": "",
+   "odwiedzone": 9,
+   "oferty": [],
+   "tytul": "Careers",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Ferring",
+   "stan": "HTTP 403",
+   "odwiedzone": 0,
+   "oferty": [],
+   "kandydatow": 0,
+   "ok": false
+  },
+  {
+   "nazwa": "Moderna",
+   "stan": "",
+   "odwiedzone": 6,
+   "oferty": [],
+   "tytul": "Company Culture - Moderna",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Regeneron",
+   "stan": "HTTP 429",
+   "odwiedzone": 9,
+   "oferty": [],
+   "tytul": "Together We Turn Science Into Medicine",
+   "kandydatow": 11,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "argenx",
+   "stan": "",
+   "odwiedzone": 9,
+   "oferty": [],
+   "tytul": "Join Us | argenx",
+   "kandydatow": 18,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Exeltis Polska",
+   "stan": "",
+   "odwiedzone": 2,
+   "oferty": [],
+   "tytul": "Exeltis Poland",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Orion Pharma",
+   "stan": "",
+   "odwiedzone": 9,
+   "oferty": [],
+   "tytul": "Careers",
+   "kandydatow": 4,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "LEO Pharma",
+   "stan": "HTTP 404",
+   "odwiedzone": 0,
+   "oferty": [],
+   "kandydatow": 0,
+   "ok": false
+  },
+  {
+   "nazwa": "Recordati",
+   "stan": "HTTP 403",
+   "odwiedzone": 8,
+   "oferty": [],
+   "tytul": "Home Page - Recordati",
+   "kandydatow": 1,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Medtronic",
+   "stan": "",
+   "odwiedzone": 5,
+   "oferty": [],
+   "tytul": "Strona główna | Medtronic",
+   "kandydatow": 1,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Abbott",
+   "stan": "",
+   "odwiedzone": 9,
+   "oferty": [],
+   "tytul": "Abbott Jobs | Apply Now | Abbott Careers",
+   "kandydatow": 57,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Philips",
+   "stan": "",
+   "odwiedzone": 9,
+   "oferty": [],
+   "tytul": "Philips Careers | North America",
+   "kandydatow": 56,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Siemens Healthineers",
+   "stan": "",
+   "odwiedzone": 9,
+   "oferty": [],
+   "tytul": "Search Jobs | Siemens Healthineers",
+   "kandydatow": 52,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Boston Scientific",
+   "stan": "HTTP 403",
+   "odwiedzone": 9,
+   "oferty": [],
+   "tytul": "Jobs at Boston Scientific",
+   "kandydatow": 25,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Balton",
+   "stan": "page.goto: Timeout 25000ms exceeded.",
+   "odwiedzone": 0,
+   "oferty": [],
+   "kandydatow": 0,
+   "ok": false
+  },
+  {
+   "nazwa": "HTL-Strefa",
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
+   "oferty": [],
+   "tytul": "Robot Challenge Screen",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "ChM",
+   "stan": "",
+   "odwiedzone": 5,
+   "oferty": [],
+   "tytul": "Strona główna - ChM sp. z o.o.",
+   "kandydatow": 1,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Cardiomatics",
+   "stan": "",
+   "odwiedzone": 3,
+   "oferty": [],
+   "tytul": "Cardiomatics - Analiza badań Holter EKG z AI",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "StethoMe",
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
+   "oferty": [],
+   "tytul": "Jak sprawdzić lub osłuchać płuca w domu • elektroniczny stetoskop dla rodziców StethoMe®",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Nestmedic",
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
+   "oferty": [],
+   "tytul": "Nestmedic S.A. — telemedyczne monitorowanie ciąży — Nestmedic",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "BrainScan",
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
+   "oferty": [],
+   "tytul": "Home - BrainScan.ai",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "MIM Fertility",
+   "stan": "",
+   "odwiedzone": 5,
+   "oferty": [],
+   "tytul": "MIM Fertility - Expert-level AI for exceptional IVF care",
+   "kandydatow": 1,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Saventic Health",
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
+   "oferty": [],
+   "tytul": "Saventic Health: Find patients with rare diseases 6x faster",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "MedApp",
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
+   "oferty": [],
+   "tytul": "Home Page",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Cormay",
+   "stan": "",
+   "odwiedzone": 5,
+   "oferty": [],
+   "tytul": "Strona Główna | Cormay Diagnostics",
+   "kandydatow": 1,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "BioMaxima",
+   "stan": "",
+   "odwiedzone": 4,
+   "oferty": [],
+   "tytul": "Biomaxima",
+   "kandydatow": 1,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Novotech",
+   "stan": "",
+   "odwiedzone": 9,
+   "oferty": [],
+   "tytul": "Working at Novotech | Novotech CRO",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Comac Medical",
+   "stan": "",
+   "odwiedzone": 2,
+   "oferty": [],
+   "tytul": "Clarenta | The European Contract Research Organization (CRO)",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Caidya",
+   "stan": "",
+   "odwiedzone": 4,
+   "oferty": [],
+   "tytul": "Advance Your Clinical Research Career | Caidya",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Allucent",
+   "stan": "",
+   "odwiedzone": 9,
+   "oferty": [],
+   "tytul": "Careers - Join Allucent and Build a Successful Future",
+   "kandydatow": 75,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "TFS HealthScience",
+   "stan": "",
+   "odwiedzone": 9,
+   "oferty": [
+    {
+     "tytul": "Study Start Up Lead",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-11",
+     "inne": false,
+     "zdalna": false,
+     "url": "https://careers.tfscro.com/jobs/8873691-study-start-up-lead",
+     "widziana": "2026-12-24"
+    }
+   ],
+   "tytul": "TFS HealthScience Careers | Clinical Research & CRO Jobs - TFS HealthScience",
+   "kandydatow": 6,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Quanticate",
+   "stan": "",
+   "odwiedzone": 3,
+   "oferty": [],
+   "tytul": "CRO Careers | CRO Jobs | Contract Research Organisation | Quanticate",
+   "kandydatow": 10,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Cytel",
+   "stan": "",
+   "odwiedzone": 9,
+   "oferty": [],
+   "tytul": "Careers at Cytel | Clinical Research Software Jobs",
+   "kandydatow": 12,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Certara",
+   "stan": "page.goto: Timeout 25000ms exceeded.",
+   "odwiedzone": 0,
+   "oferty": [],
+   "kandydatow": 0,
+   "ok": false
+  },
+  {
+   "nazwa": "ClinChoice",
+   "stan": "",
+   "odwiedzone": 4,
+   "oferty": [],
+   "tytul": "Careers | ClinChoice",
+   "kandydatow": 47,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Signant Health",
+   "stan": "",
+   "odwiedzone": 1,
+   "oferty": [],
+   "tytul": "Signant Health Careers - The Most Impactful Work Of Your Life",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Clario",
+   "stan": "",
+   "odwiedzone": 9,
+   "oferty": [],
+   "tytul": "Clinical Trial Manager Jobs: Research Pharmacovigilance | Clario",
+   "kandydatow": 2,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Medidata",
+   "stan": "",
+   "odwiedzone": 9,
+   "oferty": [],
+   "tytul": "Careers at Medidata | Join Our Team",
+   "kandydatow": 41,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "ProPharma",
+   "stan": "",
+   "odwiedzone": 2,
+   "oferty": [],
+   "tytul": "Careers - ProPharma",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "PrimeVigilance",
+   "stan": "HTTP 403",
+   "odwiedzone": 9,
+   "oferty": [],
+   "tytul": "Careers Archives | PrimeVigilance",
+   "kandydatow": 46,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Excelya",
+   "stan": "",
+   "odwiedzone": 9,
+   "oferty": [],
+   "tytul": "Join Excelya: the global CRO that puts you first",
+   "kandydatow": 33,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Lambda Therapeutic Research",
+   "stan": "HTTP 404",
+   "odwiedzone": 0,
+   "oferty": [],
+   "kandydatow": 0,
+   "ok": false
+  },
+  {
+   "nazwa": "Labcorp",
+   "stan": "",
+   "odwiedzone": 9,
+   "oferty": [],
+   "tytul": "Labcorp Careers",
+   "kandydatow": 19,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Almac",
+   "stan": "",
+   "odwiedzone": 9,
+   "oferty": [],
+   "tytul": "Careers at Almac Group - Almac",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Catalent",
+   "stan": "",
+   "odwiedzone": 9,
+   "oferty": [],
+   "tytul": "Careers at Catalent | Catalent jobs",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Factor Consulting",
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
+   "oferty": [],
+   "tytul": "Factor Consulting",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "NanoVelos",
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
+   "oferty": [],
+   "tytul": "nanoVelos - Nanotechnologia w medycynie - NanoGroup SA",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Cellis",
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
+   "oferty": [],
+   "tytul": "Home - Cellis",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "MNM Diagnostics",
+   "stan": "",
+   "odwiedzone": 2,
+   "oferty": [],
+   "tytul": "MNM Diagnostics - Przyszłość diagnostyki genetycznej",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Polski Bank Komórek Macierzystych",
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
+   "oferty": [],
+   "tytul": "Polski Bank Komórek Macierzystych #1 w Polsce | PBKM",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Warsaw Genomics",
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
+   "oferty": [],
+   "tytul": "Warsaw Genomics – Nowoczesne metody diagnostyki genetycznej",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Genomed",
+   "stan": "HTTP 403",
+   "odwiedzone": 1,
+   "oferty": [],
+   "tytul": "Badania genetyczne (DNA), diagnostyka molekularna. Usługi dla nauki - Genomed",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Blirt",
+   "stan": "HTTP 403",
+   "odwiedzone": 0,
+   "oferty": [],
+   "kandydatow": 0,
+   "ok": false
+  },
+  {
+   "nazwa": "Bioceltix",
+   "stan": "",
+   "odwiedzone": 5,
+   "oferty": [],
+   "tytul": "Bioceltix SA - More than just animals. More than just technology.",
+   "kandydatow": 4,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Urteste",
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
+   "oferty": [],
+   "tytul": "Strona główna - Urteste",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Read-Gene",
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
+   "oferty": [],
+   "tytul": "Strona główna - Read-Gene S.A.",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Genegoggle",
+   "stan": "",
+   "odwiedzone": 2,
+   "oferty": [],
+   "tytul": "Home | Genegoggle",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "NU-MED",
+   "stan": "",
+   "odwiedzone": 2,
+   "oferty": [],
+   "tytul": "NU-MED Grupa",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Grupa Nowy Szpital",
+   "stan": "",
+   "odwiedzone": 5,
+   "oferty": [],
+   "tytul": "GNSH Holding",
+   "kandydatow": 63,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Penta Hospitals",
+   "stan": "",
+   "odwiedzone": 5,
+   "oferty": [],
+   "tytul": "Strona główna - Penta Hospitals Polska",
+   "kandydatow": 19,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Europejskie Centrum Zdrowia (Otwock)",
+   "stan": "",
+   "odwiedzone": 2,
+   "oferty": [],
+   "tytul": "Europejskie Centrum Zdrowia Otwock, Warszawa, ECZ Otwock",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "JustMed (Warszawa)",
+   "stan": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://justmed.pl/",
+   "odwiedzone": 0,
+   "oferty": [],
+   "kandydatow": 0,
+   "ok": false
+  },
+  {
+   "nazwa": "ClinicMed Daniluk (Białystok)",
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
+   "oferty": [],
+   "tytul": "Strona Główna - ClinicMed Białystok",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Osteo-Medic (Białystok)",
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
+   "oferty": [],
+   "tytul": "Strona główna",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Reumed (Lublin)",
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
+   "oferty": [],
+   "tytul": "Strona główna",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Santa Familia (Łódź)",
+   "stan": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://santafamilia.pl/",
+   "odwiedzone": 0,
+   "oferty": [],
+   "kandydatow": 0,
+   "ok": false
+  },
+  {
+   "nazwa": "MCBK (Grodzisk Mazowiecki)",
+   "stan": "page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://mcbk.pl/",
+   "odwiedzone": 0,
+   "oferty": [],
+   "kandydatow": 0,
+   "ok": false
+  },
+  {
+   "nazwa": "Klinika Ambroziak (Warszawa)",
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
+   "oferty": [],
+   "tytul": "Klinika medycyny estetycznej w Warszawie | Klinika Ambroziak",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Provita (Katowice)",
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
+   "oferty": [],
+   "tytul": "provita.pl",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Neuro-Medic (Katowice)",
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 2,
+   "oferty": [],
+   "tytul": "Neurologia Katowice - poradnia neurologiczna Śląsk | Klinika Neuro Medic",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Uniwersyteckie Centrum Kliniczne (Katowice)",
+   "stan": "",
+   "odwiedzone": 3,
+   "oferty": [],
+   "tytul": "Strona Główna | UCK",
+   "kandydatow": 2,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Śląskie Centrum Chorób Serca (Zabrze)",
+   "stan": "",
+   "odwiedzone": 5,
+   "oferty": [],
+   "tytul": "Śląskie Centrum Chorób Serca w Zabrzu",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Centralny Szpital Kliniczny UM (Łódź)",
+   "stan": "page.goto: net::ERR_ABORTED at https://www.csk.umed.pl/",
+   "odwiedzone": 0,
+   "oferty": [],
+   "kandydatow": 0,
+   "ok": false
+  },
+  {
+   "nazwa": "Uniwersytecki Szpital Kliniczny (Białystok)",
+   "stan": "",
+   "odwiedzone": 2,
+   "oferty": [],
+   "tytul": "Uniwersytecki Szpital Kliniczny w Białymstoku",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Uniwersytecki Szpital Kliniczny (Poznań)",
+   "stan": "",
+   "odwiedzone": 2,
+   "oferty": [],
+   "tytul": "Strona główna - Uniwersytecki Szpital Kliniczny w Poznaniu",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Uniwersytecki Szpital Kliniczny (Olsztyn)",
+   "stan": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.uskolsztyn.pl/",
+   "odwiedzone": 0,
+   "oferty": [],
+   "kandydatow": 0,
+   "ok": false
+  },
+  {
+   "nazwa": "Uniwersytecki Szpital Kliniczny (Opole)",
+   "stan": "",
+   "odwiedzone": 5,
+   "oferty": [
+    {
+     "tytul": "Młodszy asystent/ młodsza asystentka- mgr farmacji w Aptece Szpitalnej- BADANIA KLINICZNE",
+     "miasta": [
+      "Opole"
+     ],
+     "data": "",
+     "inne": false,
+     "zdalna": false,
+     "url": "https://bip.usk.opole.pl/2429/mlodszy-asystent-mlodsza-asystentka-mgr-farmacji-w-aptece-szpitalnej-badania-kliniczne.html",
+     "widziana": "2026-12-24"
+    }
+   ],
+   "tytul": "Strona główna - Uniwersytecki Szpital Kliniczny w Opolu",
+   "kandydatow": 5,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Uniwersytecki Szpital Dziecięcy (Kraków)",
+   "stan": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.usdk.pl/",
+   "odwiedzone": 0,
+   "oferty": [],
+   "kandydatow": 0,
+   "ok": false
+  },
+  {
+   "nazwa": "Instytut Psychiatrii i Neurologii",
+   "stan": "",
+   "odwiedzone": 5,
+   "oferty": [],
+   "tytul": "Instytut Psychiatrii i Neurologii w Warszawie",
+   "kandydatow": 34,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Instytut Reumatologii (NIGRiR)",
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
+   "oferty": [],
+   "tytul": "Narodowy Instytut Geriatrii, Reumatologii i Rehabilitacji",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Instytut Gruźlicy i Chorób Płuc",
+   "stan": "",
+   "odwiedzone": 2,
+   "oferty": [],
+   "tytul": "Instytut Gruźlicy i Chorób Płuc – IGiChP",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Państwowy Instytut Medyczny MSWiA",
+   "stan": "page.goto: Timeout 25000ms exceeded.",
+   "odwiedzone": 0,
+   "oferty": [],
+   "kandydatow": 0,
+   "ok": false
+  },
+  {
+   "nazwa": "Centrum Onkologii Ziemi Lubelskiej",
+   "stan": "",
+   "odwiedzone": 2,
+   "oferty": [],
+   "tytul": "Centrum Onkologii Ziemi Lubelskiej | COZL",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Białostockie Centrum Onkologii",
+   "stan": "",
+   "odwiedzone": 5,
+   "oferty": [],
+   "tytul": "Białostockie Centrum Onkologii",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Centrum Onkologii (Bydgoszcz)",
+   "stan": "",
+   "odwiedzone": 5,
+   "oferty": [],
+   "tytul": "Centrum Onkologii",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Narodowy Instytut Onkologii (Gliwice)",
+   "stan": "",
+   "odwiedzone": 5,
+   "oferty": [
+    {
+     "tytul": "Specjalisty biostatystyk/bioinformatyk inżynieryjno-techniczny",
+     "miasta": [
+      "Gliwice"
+     ],
+     "data": "",
+     "inne": false,
+     "zdalna": false,
+     "url": "https://gliwice.nio.gov.pl/o-instytucie/struktura-i-wspolpraca/ogloszenia/oferty-pracy/",
+     "widziana": "2026-12-24"
+    }
+   ],
+   "tytul": "Narodowy Instytut Onkologii im. Marii Skłodowskiej-Curie – Państwowy Instytut Badawczy – O",
+   "kandydatow": 7,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Copernicus (Gdańsk)",
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
+   "oferty": [],
+   "tytul": "Start - Copernicus PL Sp. z o.o.",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Pomorski Uniwersytet Medyczny",
+   "stan": "",
+   "odwiedzone": 5,
+   "oferty": [],
+   "tytul": "PUM - www.pum.edu.pl ::",
+   "kandydatow": 5,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Śląski Uniwersytet Medyczny",
+   "stan": "",
+   "odwiedzone": 2,
+   "oferty": [],
+   "tytul": "SUM - Śląski Uniwersytet Medyczny w Katowicach - Welcome",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Collegium Medicum UMK (Bydgoszcz)",
+   "stan": "",
+   "odwiedzone": 5,
+   "oferty": [],
+   "tytul": "Collegium Medicum UMK",
+   "kandydatow": 2,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Centrum Medyczne Kształcenia Podyplomowego",
+   "stan": "",
+   "odwiedzone": 3,
+   "oferty": [],
+   "tytul": "Centrum Medycznego Kształcenia Podyplomowego",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "NIZP PZH",
+   "stan": "",
+   "odwiedzone": 5,
+   "oferty": [],
+   "tytul": "Narodowy Instytut Zdrowia Publicznego - Państwowy Zakład Higieny",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Instytut Medycyny Pracy (Łódź)",
+   "stan": "",
+   "odwiedzone": 5,
+   "oferty": [],
+   "tytul": "Instytut Medycyny Pracy im. prof. dr med. Jerzego Nofera",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Instytut Centrum Zdrowia Matki Polki (Łódź)",
+   "stan": "HTTP 403",
+   "odwiedzone": 0,
+   "oferty": [],
+   "kandydatow": 0,
+   "ok": false
+  },
+  {
+   "nazwa": "Agencja Badań Medycznych",
+   "stan": "",
+   "odwiedzone": 5,
+   "oferty": [
+    {
+     "tytul": "Główny specjalista/główna specjalistka ds. badań klinicznych i projektów strategicznych",
+     "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTQ5NTcwMzEgMTI?lang=pl",
+     "miasta": [
+      "woj. mazowieckie"
+     ],
+     "data": "2026-12-15",
+     "inne": false,
+     "widziana": "2026-12-24"
+    }
+   ],
+   "tytul": "Agencja Badań Medycznych",
+   "kandydatow": 8,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Urząd Rejestracji Produktów Leczniczych",
+   "stan": "robots",
+   "odwiedzone": 0,
+   "oferty": [],
+   "kandydatow": 0,
+   "ok": false
+  },
+  {
+   "nazwa": "Instytut Immunologii PAN (Wrocław)",
+   "stan": "",
+   "odwiedzone": 5,
+   "oferty": [],
+   "tytul": "Instytut Immunologii i Terapii Doświadczalnej - im. Ludwika Hirszfelda Polskiej Akademii N",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "IIMCB (Warszawa)",
+   "stan": "",
+   "odwiedzone": 5,
+   "oferty": [],
+   "tytul": "Home",
+   "kandydatow": 2,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Instytut Farmakologii PAN (Kraków)",
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
+   "oferty": [],
+   "tytul": "Konto nieaktywne.",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "CWBK Lublin, Uniwersytet Medyczny",
+   "stan": "page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://cwbk.umlub.pl/",
+   "odwiedzone": 0,
+   "oferty": [],
+   "kandydatow": 0,
+   "ok": false
+  },
+  {
+   "nazwa": "CWBK Wrocław, 4 Wojskowy Szpital Kliniczny",
+   "stan": "",
+   "odwiedzone": 5,
+   "oferty": [],
+   "tytul": "CWBK – 4WSK",
+   "kandydatow": 15,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "CWBK Szczecin, Pomorski Uniwersytet Medyczny",
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
+   "oferty": [],
+   "tytul": "Centrum Wsparcia Badań Klinicznych PUM",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "CWBK Opole, Uniwersytecki Szpital Kliniczny",
+   "stan": "",
+   "odwiedzone": 5,
+   "oferty": [],
+   "tytul": "O centrum - Uniwersytecki Szpital Kliniczny w Opolu",
+   "kandydatow": 5,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "CWBK Warszawa, Instytut Hematologii i Transfuzjologii",
+   "stan": "page.goto: Timeout 25000ms exceeded.",
+   "odwiedzone": 0,
+   "oferty": [],
+   "kandydatow": 0,
+   "ok": false
+  },
+  {
+   "nazwa": "CWBK Łódź, Centrum Zdrowia Matki Polki",
+   "stan": "HTTP 403",
+   "odwiedzone": 0,
+   "oferty": [],
+   "kandydatow": 0,
+   "ok": false
+  },
+  {
+   "nazwa": "CWBK Gdynia, Szpitale Pomorskie",
+   "stan": "",
+   "odwiedzone": 3,
+   "oferty": [],
+   "tytul": "Badania kliniczne – Szpitale Pomorskie Sp. z o.o.",
+   "kandydatow": 8,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "CWBK Łódź, Szpital im. M. Kopernika",
+   "stan": "",
+   "odwiedzone": 5,
+   "oferty": [],
+   "tytul": "",
+   "kandydatow": 7,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "CWBK Wałbrzych, Szpital im. A. Sokołowskiego",
+   "stan": "",
+   "odwiedzone": 5,
+   "oferty": [],
+   "tytul": "Specjalistyczny Szpital im. dra Alfreda Sokołowskiego w Wałbrzychu - Specjalistyczny Szpit",
+   "kandydatow": 9,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "CWBK Wrocław, Dolnośląskie Centrum Onkologii",
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
+   "oferty": [],
+   "tytul": "O NAS - OnkoCWBK",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "CWBK Kielce, Świętokrzyskie Centrum Onkologii",
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
+   "oferty": [],
+   "tytul": "Onkologiczne Centrum Wsparcia Badań Klinicznych",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "CWBK Wrocław, Politechnika Wrocławska",
+   "stan": "robots",
+   "odwiedzone": 0,
+   "oferty": [],
+   "kandydatow": 0,
+   "ok": false
+  },
+  {
+   "nazwa": "CWBK Olsztyn, Szpital Kliniczny MSWiA",
+   "stan": "",
+   "odwiedzone": 2,
+   "oferty": [],
+   "tytul": "CENTRUM WSPARCIA BADAŃ KLINICZNYCH – POLIKLINIKA MSWiA OLSZTYN",
+   "kandydatow": 3,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "CWBK Brzozów, Szpital Specjalistyczny",
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
+   "oferty": [],
+   "tytul": "CWBK Brzozów — Centrum Wsparcia Badań Klinicznych w Brzozowie",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "CWBK Bydgoszcz, Collegium Medicum UMK",
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 2,
+   "oferty": [],
+   "tytul": "Centrum Wsparcia Badań Klinicznych UMK CM",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "CWBK Kraków, Uniwersytet Jagielloński CM",
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
+   "oferty": [],
+   "tytul": "Jagiellońskie Centrum Wsparcia Badań Klinicznych",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "CWBK Zielona Góra, Szpital Uniwersytecki",
+   "stan": "",
+   "odwiedzone": 3,
+   "oferty": [],
+   "tytul": "lubuskie centrum wsparcia badań klinicznych",
+   "kandydatow": 1,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "CWBK Kraków, 5 Wojskowy Szpital Kliniczny",
+   "stan": "",
+   "odwiedzone": 5,
+   "oferty": [],
+   "tytul": "Multidyscyplinarne Centrum Wsparcia Badań Klinicznych | 5 Wojskowy Szpital Kliniczny z Pol",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "CWBK Lublin, 1 Wojskowy Szpital Kliniczny",
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
+   "oferty": [],
+   "tytul": "Strona główna - Centrum Wsparcia Badań Klinicznych przy 1. WSzKzP SPZOZ w Lublinie",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "CWBK Warszawa, Narodowy Instytut Onkologii",
+   "stan": "",
+   "odwiedzone": 3,
+   "oferty": [],
+   "tytul": "Badania kliniczne | NIO",
+   "kandydatow": 1,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "CWBK Gdańsk, Gdański Uniwersytet Medyczny",
+   "stan": "",
+   "odwiedzone": 5,
+   "oferty": [
+    {
+     "tytul": "Zostań głównym badaczem w badaniu klinicznym przed 40 rokiem życia!",
+     "miasta": [
+      "Gdańsk"
+     ],
+     "data": "",
+     "inne": false,
+     "zdalna": false,
+     "url": "https://badaniakliniczne.gumed.edu.pl/87243.html",
+     "widziana": "2026-12-24"
+    }
+   ],
+   "tytul": "Niekomercyjne Badania Kliniczne: Centrum Wsparcia Badań Klinicznych GUMed",
+   "kandydatow": 1,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "CWBK Warszawa, Centrum Zdrowia Dziecka",
+   "stan": "",
+   "odwiedzone": 5,
+   "oferty": [],
+   "tytul": "Centrum Wsparcia Pediatrycznych Badań Klinicznych (CWpediBK) - www.nauka.czd.pl",
+   "kandydatow": 2,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "CWBK Warszawa, Instytut Reumatologii NIGRiR",
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
+   "oferty": [],
+   "tytul": "CWBK",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "CWBK Warszawa, Narodowy Instytut Kardiologii",
+   "stan": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://cwbk.ikard.pl/",
+   "odwiedzone": 0,
+   "oferty": [],
+   "kandydatow": 0,
+   "ok": false
+  },
+  {
+   "nazwa": "CWBK Gliwice, Narodowy Instytut Onkologii",
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
+   "oferty": [],
+   "tytul": "Centrum Wsparcia Badań Klinicznych – Badania Kliniczne",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "CWBK Białystok, Uniwersytet Medyczny",
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
+   "oferty": [],
+   "tytul": "Uniwersytet Medyczny w Białymstoku. Ośrodek Wsparcia Badań Klinicznych.",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "CWBK Poznań, Uniwersytet Medyczny",
+   "stan": "page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://badaniakliniczne.ump.edu.pl/",
+   "odwiedzone": 0,
+   "oferty": [],
+   "kandydatow": 0,
+   "ok": false
+  },
+  {
+   "nazwa": "CWBK Łódź, Uniwersytet Medyczny",
+   "stan": "",
+   "odwiedzone": 3,
+   "oferty": [],
+   "tytul": "Strona główna CWBK - CWBK",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "CWBK Wrocław, Uniwersytet Medyczny",
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
+   "oferty": [],
+   "tytul": "Strona główna - ucwbk",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "CWBK Warszawa, Wojskowy Instytut Medyczny",
+   "stan": "",
+   "odwiedzone": 5,
+   "oferty": [],
+   "tytul": "Сentrum Wsparcia Badań Klinicznych - Wojskowy Instytut Medyczny",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Uniwersytet Mikołaja Kopernika w Toruniu",
+   "stan": "",
+   "zrodlo": "EURES",
+   "oferty": [
+    {
+     "tytul": "Specjalista - Asystent Koordynatora Badań Klinicznych w Uniwersyteckim Centrum Wsparcia Badań Klinicznych",
+     "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTQ5NTk3NTIgMTI?lang=pl",
+     "miasta": [
+      "Toruń"
+     ],
+     "data": "2026-12-22",
+     "inne": false,
+     "widziana": "2026-12-24"
+    }
+   ],
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "FutureMeds (Pracuj.pl)",
+   "stan": "",
+   "zrodlo": "powiadomienia",
+   "oferty": [
+    {
+     "tytul": "Starszy Specjalista / Starsza Specjalistka ds. kontaktów klinicznych",
+     "url": "https://www.pracuj.pl/praca/starszy-specjalista-starsza-specjalistka-ds-kontaktow-klinicznych-warszawa-sw-wincentego-93,oferta,1005289636",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-24",
+     "inne": false,
+     "widziana": "2026-12-24"
+    }
+   ],
+   "ok": true,
+   "ostatnio": "2026-12-24"
+  },
+  {
+   "nazwa": "Randstad Polska (Pracuj.pl)",
+   "stan": "",
+   "zrodlo": "powiadomienia",
+   "oferty": [
+    {
+     "tytul": "Stażysta / Stażystka ds. wsparcia badań klinicznych (GMASE Poland – Clinical Trial Team Support)",
+     "url": "https://www.pracuj.pl/praca/stazysta-stazystka-ds-wsparcia-badan-klinicznych-gmase-poland-clinical-trial-tea-warszawa,oferta,1005288923",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-24",
+     "inne": false,
+     "widziana": "2026-12-24"
+    }
+   ],
+   "ok": true,
+   "ostatnio": "2026-12-24"
   }
  ]
 }
