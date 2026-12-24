@@ -107,7 +107,7 @@
   },
   {
    "tytul": "Medical Science Liaison & Medical Training Specialist",
-   "firma": "Antal Pharma & Medical Devices",
+   "firma": "Antal",
    "miejsce": "Warszawa",
    "data": "2026-12-22",
    "zdalna": false,
@@ -163,14 +163,6 @@
    "url": "https://pl.jooble.org/desc/-8133634593296515953?ckey=badania+kliniczne&rgn=0&pos=21&groupId=47693&elckey=-7961698894341220075&p=1&aq=-1255190843922777870&cid=611&jobAge=62&brelb=100&bscr=124.87525&scr=124.87525"
   },
   {
-   "tytul": "Programme Manager (CRA)",
-   "firma": "DCG",
-   "miejsce": "Warszawa",
-   "data": "2026-12-21",
-   "zdalna": false,
-   "url": "https://pl.jooble.org/desc/6730956624125855711?ckey=badania+kliniczne&rgn=0&pos=187&groupId=47693&elckey=-7961698894341220075&p=4&aq=-5026620492351824256&cid=611&jobAge=86&brelb=100&bscr=76.10396&scr=76.10396"
-  },
-  {
    "tytul": "Risk Manager (Clinical Research)-Poland",
    "firma": "Indero",
    "miejsce": "Warszawa",
@@ -204,7 +196,7 @@
   },
   {
    "tytul": "Clinical Research Associate",
-   "firma": "LILT (Production)",
+   "firma": "LILT",
    "miejsce": "Zdalna",
    "data": "2026-12-19",
    "zdalna": true,
@@ -430,7 +422,7 @@
   },
   {
    "tytul": "Senior Clinical Supply Chain Planner (12 months secondment/fixed term)",
-   "firma": "careers.astrazeneca.com",
+   "firma": "AstraZeneca",
    "miejsce": "Warszawa",
    "data": "2026-12-17",
    "zdalna": false,
@@ -462,19 +454,11 @@
   },
   {
    "tytul": "Director Clinical Supply Programme Lead",
-   "firma": "PL10 AstraZeneca Pharma Poland Company",
-   "miejsce": "Warszawa",
-   "data": "2026-12-16",
-   "zdalna": false,
-   "url": "https://pl.jooble.org/desc/7639746546234108165?ckey=clinical+trial&rgn=0&pos=214&groupId=47693&elckey=7297865775611811883&p=5&aq=6807539678334481258&cid=611&jobAge=206&brelb=100&bscr=58.35691&scr=58.35691"
-  },
-  {
-   "tytul": "Director Clinical Supply Programme Lead",
    "firma": "AstraZeneca",
    "miejsce": "Warszawa",
    "data": "2026-12-16",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-2316350626234758503?ckey=clinical+operations&rgn=0&pos=42&groupId=62520&elckey=-2917250420297881555&p=1&aq=5335564462028088302&cid=611&jobAge=206&brelb=100&bscr=60.446144&scr=60.446144"
+   "url": "https://pl.jooble.org/desc/7639746546234108165?ckey=clinical+trial&rgn=0&pos=214&groupId=47693&elckey=7297865775611811883&p=5&aq=6807539678334481258&cid=611&jobAge=206&brelb=100&bscr=58.35691&scr=58.35691"
   },
   {
    "tytul": "Global Clinical Trial Manager II or Senior, Home based Poland",
@@ -491,14 +475,6 @@
    "data": "2026-12-16",
    "zdalna": false,
    "url": "https://pl.jooble.org/desc/3024671132016452316?ckey=pharmacovigilance&rgn=0&pos=82&groupId=47754&elckey=-5218645050359123905&p=2&aq=6839669180267569810&cid=611&jobAge=206&brelb=100&bscr=36.737934&scr=36.737934"
-  },
-  {
-   "tytul": "Senior CRA Advisor",
-   "firma": "JIT",
-   "miejsce": "Gdańsk",
-   "data": "2026-12-16",
-   "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-326188600810121520?ckey=badania+kliniczne&rgn=0&pos=176&groupId=47693&elckey=-7961698894341220075&p=4&aq=-5026620492351824256&cid=611&jobAge=206&brelb=100&bscr=78.08212&scr=78.08212"
   },
   {
    "tytul": "Senior Manager, Pharmacovigilance Clinical Operations",
@@ -775,14 +751,6 @@
    "url": "https://pl.jooble.org/desc/4818296581367232448?ckey=clinical+trial&rgn=0&pos=175&groupId=47693&elckey=7297865775611811883&p=4&aq=-6753609693242039798&cid=611&jobAge=374&brelb=100&bscr=61.429436&scr=61.429436"
   },
   {
-   "tytul": "Experienced Clinical Research Associate (CRA), Site Management Poland",
-   "firma": "IQVIA",
-   "miejsce": "Warszawa",
-   "data": "2026-12-09",
-   "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-8529848225150303476?ckey=badania+kliniczne&rgn=0&pos=138&groupId=47693&elckey=-7961698894341220075&p=3&aq=1586070773378531244&cid=611&jobAge=374&brelb=100&bscr=83.18674&scr=83.18674"
-  },
-  {
    "tytul": "FSP Clinical Research Associate I/Clinical Research Associate II - Central Poland",
    "firma": "Thermo Fisher Scientific",
    "miejsce": "Zdalna",
@@ -821,6 +789,14 @@
    "data": "2026-12-09",
    "zdalna": false,
    "url": "https://pl.jooble.org/desc/5297139261046111549?ckey=clinical+research&rgn=0&pos=250&groupId=47693&elckey=-2639353307932591040&p=5&aq=6698067285925552357&cid=611&jobAge=374&brelb=100&bscr=57.32625&scr=57.32625"
+  },
+  {
+   "tytul": "Experienced Clinical Research Associate (CRA), Site Management Poland",
+   "firma": "IQVIA",
+   "miejsce": "Warszawa",
+   "data": "2026-12-09",
+   "zdalna": false,
+   "url": "https://pl.jooble.org/desc/-8529848225150303476?ckey=badania+kliniczne&rgn=0&pos=138&groupId=47693&elckey=-7961698894341220075&p=3&aq=1586070773378531244&cid=611&jobAge=374&brelb=100&bscr=83.18674&scr=83.18674"
   },
   {
    "tytul": "Clinical Data Coordinator II",
@@ -943,14 +919,6 @@
    "data": "2026-12-05",
    "zdalna": false,
    "url": "https://pl.jooble.org/desc/6757858999617311057?ckey=badania+kliniczne&rgn=0&pos=81&groupId=47693&elckey=-7961698894341220075&p=2&aq=-5911889396614604700&cid=611&jobAge=470&brelb=100&bscr=93.520134&scr=93.520134"
-  },
-  {
-   "tytul": "Medical Co-founder / Clinical Lead: Build a Healthcare Startup with Us",
-   "firma": "Red Sky",
-   "miejsce": "Zdalna",
-   "data": "2026-12-04",
-   "zdalna": true,
-   "url": "https://pl.jooble.org/desc/2844446191189340233?ckey=clinical+research&rgn=0&pos=191&groupId=47693&elckey=-2639353307932591040&p=4&aq=-4124430576648835967&cid=611&jobAge=494&brelb=100&bscr=62.026844&scr=62.026844"
   },
   {
    "tytul": "Pharmacovigilance Project Coordinator",
@@ -1099,7 +1067,7 @@
   },
   {
    "tytul": "Country Patient Safety Manager",
-   "firma": "Sandoz Polska",
+   "firma": "Sandoz",
    "miejsce": "Warszawa",
    "data": "2026-12-01",
    "zdalna": false,
@@ -1418,14 +1386,6 @@
    "url": "https://pl.jooble.org/desc/7268194893201063824?ckey=clinical+research&rgn=0&pos=239&groupId=47693&elckey=-2639353307932591040&p=5&aq=6698067285925552357&cid=611&jobAge=1182&brelb=100&bscr=58.165333&scr=58.165333"
   },
   {
-   "tytul": "Senior Clinical Project Manager (Renal, Obesity, MASH) - Global Study Leadership - Poland",
-   "firma": "ZAF IQVIA RDS Clindepharm",
-   "miejsce": "Warszawa",
-   "data": "2026-11-02",
-   "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-2299515229337160224?ckey=clinical+trial&rgn=0&pos=210&groupId=47693&elckey=7297865775611811883&p=5&aq=6807539678334481258&cid=611&jobAge=1262&brelb=100&bscr=58.63136&scr=58.63136"
-  },
-  {
    "tytul": "Senior Product Manager - Data & AI in Clinical Trials",
    "firma": "EPAM Systems",
    "miejsce": "Polska",
@@ -1440,14 +1400,6 @@
    "data": "2026-10-28",
    "zdalna": false,
    "url": "https://pl.jooble.org/desc/-4909899160575499074?ckey=clinical+research&rgn=0&pos=139&groupId=47693&elckey=-2639353307932591040&p=3&aq=1560262060414890837&cid=611&jobAge=1382&brelb=100&bscr=66.1513&scr=66.1513"
-  },
-  {
-   "tytul": "Medical Science Liaison & Medical Training Specialist",
-   "firma": "Antal",
-   "miejsce": "Warszawa",
-   "data": "2026-10-27",
-   "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-5895714496115353297?ckey=medical+science+liaison&rgn=0&pos=7&groupId=50774&elckey=1595276774675222407&p=1&aq=-2954815362013255830&cid=611&jobAge=1406&brelb=100&bscr=876.26764&scr=876.26764"
   },
   {
    "tytul": "Senior Clinical Study Associate",

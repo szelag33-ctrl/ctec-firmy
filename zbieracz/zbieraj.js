@@ -207,6 +207,13 @@ async function firma(ctx, f, dawne = []) {
     }
     console.log('OK  powiadomienia | ofert', n);
   } catch (x) { console.log('NIE powiadomienia', x.message); }
+  if (!TYLKO || TYLKO.test('JOOBLE')) try { // oferty z API Jooble (zbiera je jooble.js); ta sama oferta ze strony firmy ma pierwszeństwo
+    const kl = n => n.toLowerCase().replace(/\s*\([^)]*\)$/, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim(), mam = new Set(kol.flatMap(f => f.ok ? f.oferty.map(o => kl(f.nazwa) + '|' + kl(o.tytul)) : [])), J = JSON.parse(fs.readFileSync(path.join(__dirname, 'oferty-jooble.json'), 'utf8')); let n = 0;
+    if (wiek(J.zaktualizowano) < 7) for (const o of J.oferty) { const k = kl(o.firma) + '|' + kl(o.tytul); if (!/^https:\/\/([\w-]+\.)?jooble\.org\//.test(o.url) || mam.has(k) || !(wiek(o.data) <= 60)) continue; mam.add(k); n++;
+      const nazwa = `${o.firma} (Jooble)`; let f = kol.find(x => x.nazwa === nazwa); if (!f) kol.unshift(f = { nazwa, stan: '', zrodlo: 'Jooble', oferty: [], ok: true, ostatnio: DZIS });
+      f.oferty.push({ tytul: o.tytul, url: o.url, miasta: miasta(o.miejsce), data: o.data, inne: !!o.inne, zdalna: !!o.zdalna, widziana: DZIS }); }
+    console.log('OK  Jooble | ofert', n);
+  } catch (x) { console.log('NIE Jooble', x.message); }
   // ta sama oferta u kilku firm z grupy: zostaje u właściciela (firmy z polem swiat mają pierwszeństwo)
   const bylo = new Set(), sw = new Set(F.filter(f => f.swiat).map(f => f.nazwa));
   for (const w of [...kol].sort((a, b) => sw.has(b.nazwa) - sw.has(a.nazwa))) w.oferty = w.oferty.filter(o => !bylo.has(o.url) && bylo.add(o.url));
