@@ -1,6 +1,6 @@
 {
  "zaktualizowano": "2026-12-24T12:07:14.866Z",
- "ofert": 109,
+ "ofert": 122,
  "firmy": [
   {
    "nazwa": "Polpharma",
@@ -1059,7 +1059,7 @@
   },
   {
    "nazwa": "AstraZeneca",
-   "stan": "HTTP 429",
+   "stan": "",
    "odwiedzone": 1,
    "oferty": [
     {
@@ -1170,6 +1170,39 @@
      "inne": false,
      "zdalna": false,
      "url": "https://astrazeneca.wd3.myworkdayjobs.com/pl-PL/Careers/job/Poland---Warsaw/Regulatory-Affairs-Specialist_R-266719?q=Poland",
+     "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "Clinical Supply Chain Planner",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "",
+     "inne": false,
+     "zdalna": false,
+     "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Poland---Warsaw/Clinical-Supply-Chain-Planner_R-267145",
+     "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "Senior Clinical Supply Chain Planner, 12 months secondment fixed term",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "",
+     "inne": false,
+     "zdalna": false,
+     "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Poland---Warsaw/Senior-Clinical-Supply-Chain-Planner--12-months-secondment-fixed-term-_R-266721",
+     "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "Senior Specialist, Centralised Statistical Monitoring",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "",
+     "inne": false,
+     "zdalna": false,
+     "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Poland---Warsaw/Senior-Specialist--Centralised-Statistical-Monitoring_R-265461",
      "widziana": "2026-12-24"
     }
    ],
@@ -1615,12 +1648,46 @@
   },
   {
    "nazwa": "Johnson & Johnson",
-   "stan": "HTTP 429",
+   "stan": "",
    "odwiedzone": 0,
-   "oferty": [],
+   "oferty": [
+    {
+     "tytul": "Senior Specialist, Quality Assurance Clinical Auditor",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "",
+     "inne": false,
+     "zdalna": false,
+     "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Warsaw-Masovian-Poland/Senior-Specialist--Quality-Assurance-Clinical-Auditor_R-117223",
+     "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "Senior Administrative Assistant, Global Clinical Operations",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "",
+     "inne": false,
+     "zdalna": false,
+     "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Warsaw-Masovian-Poland/Senior-Administrative-Assistant--Global-Clinical-Operations_R-015615-1",
+     "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "Senior Site Manager",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "",
+     "inne": false,
+     "zdalna": false,
+     "url": "https://jj.wd5.myworkdayjobs.com/NonCompetetiveHiring/job/Warsaw-Masovian-Poland/SENIOR-SITE-MANAGER_R-007779",
+     "widziana": "2026-12-24"
+    }
+   ],
    "mapa": 0,
    "kandydatow": 0,
-   "ok": false,
+   "ok": true,
    "ostatnio": "2026-12-24"
   },
   {
@@ -1816,9 +1883,30 @@
   },
   {
    "nazwa": "Worldwide Clinical Trials",
-   "stan": "HTTP 429",
+   "stan": "",
    "odwiedzone": 1,
-   "oferty": [],
+   "oferty": [
+    {
+     "tytul": "TMF Operations Associate II, Fixed term, Europe",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "",
+     "inne": true,
+     "zdalna": false,
+     "url": "https://worldwide.wd1.myworkdayjobs.com/External/job/Warsaw-Mazowieckie-Poland/TMF-Operations-Associate-II--Fixed-term--Europe-_JR102496-1",
+     "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "Site Contracts Specialist – Europe – Remote",
+     "miasta": [],
+     "data": "",
+     "inne": true,
+     "zdalna": true,
+     "url": "https://worldwide.wd1.myworkdayjobs.com/External/job/Virtual-Poland/Site-Contracts-Specialist---Europe---Remote_JR102234",
+     "widziana": "2026-12-24"
+    }
+   ],
    "mapa": 0,
    "tytul": "Working at Worldwide Clinical Trials | Jobs and Careers",
    "kandydatow": 0,
@@ -2949,12 +3037,25 @@
   },
   {
    "nazwa": "IQVIA",
-   "stan": "HTTP 429",
+   "stan": "",
    "odwiedzone": 0,
-   "oferty": [],
+   "oferty": [
+    {
+     "tytul": "Associate Pharmacovigilance Analyst",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "",
+     "inne": false,
+     "zdalna": false,
+     "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Warsaw-Poland/Associate-Pharmacovigilance-Analyst_R1582101",
+     "widziana": "2026-12-24"
+    }
+   ],
    "mapa": 0,
    "kandydatow": 0,
-   "ok": false
+   "ok": true,
+   "ostatnio": "2026-12-24"
   },
   {
    "nazwa": "Velocity Clinical Research",
@@ -3473,12 +3574,46 @@
   },
   {
    "nazwa": "Fortrea",
-   "stan": "HTTP 429",
+   "stan": "",
    "odwiedzone": 0,
-   "oferty": [],
+   "oferty": [
+    {
+     "tytul": "Clinical Data Manager – Sponsor dedicated",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "",
+     "inne": false,
+     "zdalna": false,
+     "url": "https://fortrea.wd1.myworkdayjobs.com/Fortrea/job/Warsaw/Clinical-Data-Manager---Sponsor-dedicated_267542",
+     "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "Senior Global Feasibility Lead – sponsor dedicated",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "",
+     "inne": false,
+     "zdalna": false,
+     "url": "https://fortrea.wd1.myworkdayjobs.com/Fortrea/job/Warsaw/Senior-Global-Feasibility-Lead---sponsor-dedicated_267478",
+     "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "Statistical Programming Opportunities – SP II – Senior – Principal",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "",
+     "inne": false,
+     "zdalna": false,
+     "url": "https://fortrea.wd1.myworkdayjobs.com/Fortrea/job/Warsaw/Statistical-Programming-Opportunities---SP-II---Senior---Principal_267136",
+     "widziana": "2026-12-24"
+    }
+   ],
    "mapa": 0,
    "kandydatow": 0,
-   "ok": false,
+   "ok": true,
    "ostatnio": "2026-12-24"
   },
   {
@@ -4417,12 +4552,23 @@
   },
   {
    "nazwa": "BeOne Medicines",
-   "stan": "HTTP 429",
+   "stan": "",
    "odwiedzone": 0,
-   "oferty": [],
+   "oferty": [
+    {
+     "tytul": "Medical Advisor",
+     "miasta": [],
+     "data": "",
+     "inne": false,
+     "zdalna": true,
+     "url": "https://beigene.wd5.myworkdayjobs.com/BeiGene/job/Poland-Remote/Medical-Advisor_R38652",
+     "widziana": "2026-12-24"
+    }
+   ],
    "mapa": 0,
    "kandydatow": 0,
-   "ok": false
+   "ok": true,
+   "ostatnio": "2026-12-24"
   },
   {
    "nazwa": "Daiichi Sankyo",

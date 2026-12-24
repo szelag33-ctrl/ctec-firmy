@@ -17,7 +17,7 @@ async function ikony(u) {
 }
 (async () => {
   fs.mkdirSync(KAT, { recursive: true }); let S = {}; try { S = JSON.parse(fs.readFileSync(SPIS, 'utf8')); } catch {}
-  const Z = new Map(), dod = (n, u) => { const k = norma(n.replace(/\s*\([^)]*\)$/, '')); if (k && /^https:/.test(u) && !OBCE.test(new URL(u).hostname) && !Z.has(k)) Z.set(k, new URL(u).origin + '/'); };
+  const Z = new Map(), dod = (n, u) => { const k = norma(n.replace(/\s*\([^)]*\)$/, '')); if (k && /^https:/.test(u) && !OBCE.test(new URL(u).hostname) && (!/(^|\.)abm\.gov\.pl$/.test(new URL(u).hostname) || /^agencja/.test(k)) && !Z.has(k)) Z.set(k, new URL(u).origin + '/'); };
   try { for (const [n, u] of Object.entries(JSON.parse(fs.readFileSync(path.join(__dirname, 'loga-adresy.json'), 'utf8')))) dod(n, u); } catch (e) { console.log('loga-adresy.json', e.message); }
   for (const f of JSON.parse(fs.readFileSync(path.join(ROOT, 'firmy.json'), 'utf8')).firmy) if (f.url) dod(f.nazwa.replace(/^CWBK [^,]*, /, 'CWBK '), f.url), dod(f.nazwa, f.url);
   const L = [...Z].filter(([k, u]) => !S[k] || S[k].adres !== u || (S[k].plik ? wiek(S[k].dnia) > 60 : wiek(S[k].dnia) > 7)); console.log('firm', Z.size, 'do sprawdzenia', L.length);
@@ -26,7 +26,7 @@ async function ikony(u) {
     const p = await b.newPage({ viewport: { width: 128, height: 128 } });
     while (i < L.length && Date.now() < KONIEC) { const [k, u] = L[i++]; let stan = 'brak dużej ikony', plik = S[k]?.plik || '';
       try { if (!await wolno(u)) throw Error('robots');
-        for (const x of await ikony(u)) { if (!/^https:/.test(x)) continue; let r; try { r = await get(x); } catch { continue; } if (!r.ok) continue; const d = Buffer.from(await r.arrayBuffer()); if (d.length < 80 || d.length > 1.5e6) continue;
+        for (const x of await ikony(u)) { if (!/^https:/.test(x)) continue; let r; try { r = await get(x); } catch { continue; } if (!r.ok || /w-logo-blue|wp-includes|\bbip\b/i.test(r.url + x)) continue; const d = Buffer.from(await r.arrayBuffer()); if (d.length < 80 || d.length > 1.5e6) continue;
           const svg = /svg/.test(r.headers.get('content-type') || '') || /^\s*(<\?xml[^>]*>\s*)?(<!--.*?-->\s*)?(<!DOCTYPE svg[^>]*>\s*)?<svg/s.test(d.slice(0, 600).toString()), ty = svg ? 'image/svg+xml' : d[0] === 0x89 ? 'image/png' : d[0] === 0xff ? 'image/jpeg' : d.slice(8, 12).toString() === 'WEBP' ? 'image/webp' : d[0] === 0 && d[2] === 1 ? 'image/x-icon' : ''; if (!ty) continue;
           const png = await p.evaluate(async ({ src, svg }) => { const m = new Image(); m.src = src; try { await m.decode(); } catch { return null; } if (!svg && Math.max(m.naturalWidth, m.naturalHeight) < 48) return null;
             const c = document.createElement('canvas'); c.width = c.height = 128; const g = c.getContext('2d', { willReadFrequently: true }), W = m.naturalWidth || 128, H = m.naturalHeight || 128; if (W / H > 3 || H / W > 3) return null;

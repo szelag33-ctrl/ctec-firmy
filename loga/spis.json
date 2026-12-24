@@ -126,12 +126,6 @@
   "stan": "ok",
   "plik": "974c6fd40246.png"
  },
- "angelius": {
-  "adres": "https://badaniakliniczne.angelius.pl/",
-  "dnia": "2026-12-24",
-  "stan": "ok",
-  "plik": "bc6a5d07e8a7.png"
- },
  "aop health": {
   "adres": "https://www.aop-health.com/",
   "dnia": "2026-12-24",
@@ -348,12 +342,6 @@
   "dnia": "2026-12-24",
   "stan": "ok",
   "plik": "5a6806dd85c7.png"
- },
- "cardiomatics": {
-  "adres": "https://cardiomatics.com/",
-  "dnia": "2026-12-24",
-  "stan": "ok",
-  "plik": "057d72797651.png"
  },
  "care access": {
   "adres": "https://www.careaccess.com/",
@@ -738,12 +726,6 @@
   "dnia": "2026-12-24",
   "stan": "brak dużej ikony"
  },
- "cwbk pim mswia": {
-  "adres": "https://abm.gov.pl/",
-  "dnia": "2026-12-24",
-  "stan": "ok",
-  "plik": "5cadf530c09f.png"
- },
  "cwbk politechnika wrocławska": {
   "adres": "https://cwbkimt.pwr.edu.pl/",
   "dnia": "2026-12-24",
@@ -753,12 +735,6 @@
   "adres": "https://cwbk.pum.edu.pl/",
   "dnia": "2026-12-24",
   "stan": "fetch failed"
- },
- "cwbk poznań uniwersytet medyczny": {
-  "adres": "https://abm.gov.pl/",
-  "dnia": "2026-12-24",
-  "stan": "ok",
-  "plik": "511b8e3fccf4.png"
  },
  "cwbk szczecin pomorski uniwersytet medyczny": {
   "adres": "https://cwbk.pum.edu.pl/",
@@ -844,12 +820,6 @@
   "dnia": "2026-12-24",
   "stan": "ok",
   "plik": "b9dbfeef4976.png"
- },
- "cwbk warszawa pim mswia": {
-  "adres": "https://abm.gov.pl/",
-  "dnia": "2026-12-24",
-  "stan": "ok",
-  "plik": "5915660e573b.png"
  },
  "cwbk warszawa wojskowy instytut medyczny": {
   "adres": "https://wim.mil.pl/",
@@ -957,12 +927,6 @@
   "adres": "https://dermodent.pl/",
   "dnia": "2026-12-24",
   "stan": "brak dużej ikony"
- },
- "diagnostyka": {
-  "adres": "https://grupadiagnostyka.pl/",
-  "dnia": "2026-12-24",
-  "stan": "ok",
-  "plik": "54b558e8eede.png"
  },
  "diamond clinic": {
   "adres": "https://diamondclinic.eu/",
@@ -1373,12 +1337,6 @@
   "dnia": "2026-12-24",
   "stan": "brak dużej ikony"
  },
- "kardio med silesia": {
-  "adres": "https://kmptm.pl/",
-  "dnia": "2026-12-24",
-  "stan": "ok",
-  "plik": "37e99adcb836.png"
- },
  "kcri": {
   "adres": "https://kcri.org/",
   "dnia": "2026-12-24",
@@ -1587,12 +1545,6 @@
   "stan": "ok",
   "plik": "8d3cb4053aa7.png"
  },
- "mentalmedic": {
-  "adres": "https://mentalmedic.pl/",
-  "dnia": "2026-12-24",
-  "stan": "ok",
-  "plik": "2be775c6a811.png"
- },
  "merck": {
   "adres": "https://www.merckgroup.com/",
   "dnia": "2026-12-24",
@@ -1697,12 +1649,6 @@
   "dnia": "2026-12-24",
   "stan": "ok",
   "plik": "5b087b5e1b22.png"
- },
- "neurologiczny nzoz centrum leczenia sm": {
-  "adres": "https://www.hertmanowska.pl/",
-  "dnia": "2026-12-24",
-  "stan": "ok",
-  "plik": "19035a19e419.png"
  },
  "neuroprotect": {
   "adres": "https://neuroprotect.pl/",
@@ -2323,12 +2269,6 @@
   "dnia": "2026-12-24",
   "stan": "brak dużej ikony"
  },
- "warszawski uniwersytet medyczny": {
-  "adres": "https://bip.wum.edu.pl/",
-  "dnia": "2026-12-24",
-  "stan": "ok",
-  "plik": "cd40a3fa65c2.png"
- },
  "wielkopolskie centrum onkologii": {
   "adres": "https://www.wco.pl/",
   "dnia": "2026-12-24",
@@ -2374,12 +2314,6 @@
   "dnia": "2026-12-24",
   "stan": "ok",
   "plik": "eb73544d8e53.png"
- },
- "ziołolek": {
-  "adres": "https://www.ziololek.pl/",
-  "dnia": "2026-12-24",
-  "stan": "ok",
-  "plik": "2a2407350ba0.png"
  },
  "śląski uniwersytet medyczny": {
   "adres": "https://sum.edu.pl/",

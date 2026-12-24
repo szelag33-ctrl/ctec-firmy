@@ -47,20 +47,20 @@ async function mapa(adresy) { // [adres tablicy na myworkdayjobs.com] -> { url, 
   const w = [], byly = new Set(); let ile = 0;
   for (const a of adresy) { const m = a.match(/^(https:\/\/[\w-]+\.wd\d+\.myworkdayjobs\.com)\/(?:[a-z]{2}-[A-Z]{2}\/)?([\w-]+)/); if (!m || byly.has(m[1] + m[2])) continue; byly.add(m[1] + m[2]);
     const u = `${m[1]}/${m[2]}/siteMap.xml`; if (!await robots(u)) continue;
-    const zad = kolejka.then(async () => { if (odmowy > 1) return 'HTTP 429'; let za = false; try { const r = await fetch(u, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(40e3) }); za = r.status === 429; return r.ok ? await r.text() : 'HTTP ' + r.status; } catch (e) { return String(e.message); } finally { await przerwa(za); } }); kolejka = zad.catch(() => {});
+    const zad = kolejka.then(async () => { if (odmowy > 0) return 'HTTP 429'; let za = false; try { const r = await fetch(u, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(40e3) }); za = r.status === 429; return r.ok ? await r.text() : 'HTTP ' + r.status; } catch (e) { return String(e.message); } finally { await przerwa(za); } }); kolejka = zad.catch(() => {});
     const t = await zad, L = [...new Set([...t.matchAll(/<loc>([^<]+)<\/loc>/g)].map(x => x[1].replace(/&amp;/g, '&')))]; if (!L.length) { console.log('   mapa', u, t.slice(0, 40)); continue; } ile += L.length;
-    for (const l of L) { const p = decodeURIComponent(new URL(l).pathname).split('/job/')[1]; if (!p) continue; const c = p.split('/'), miejsce = c.length > 1 ? c[0].replace(/-+/g, ' ') : '', ty = c[c.length - 1].replace(/_[^_]*$/, '').replace(/-+/g, ' ').trim(), pl = WPL.test(c.length > 1 ? c[0] : '') || /poland|polska/i.test(ty), eu = !pl && EUZD.test(miejsce + ' ' + ty);
+    for (const l of L) { const p = decodeURIComponent(new URL(l).pathname).split('/job/')[1]; if (!p) continue; const c = p.split('/'), miejsce = c.length > 1 ? c[0].replace(/-+/g, ' ') : '', ty = c[c.length - 1].replace(/_[^_]*$/, '').replace(/-+$/, '').replace(/---+/g, ' – ').replace(/--/g, ', ').replace(/-/g, ' ').trim(), pl = WPL.test(c.length > 1 ? c[0] : '') || /poland|polska/i.test(ty), eu = !pl && EUZD.test(miejsce + ' ' + ty);
       if ((pl || eu) && KLIN.test(ty) && !NIE.test(ty)) w.push({ u: l, t: ty, b: miejsce, eu }); }
   }
   return { w, ile };
 }
 
 /* otwiera stronę i zbiera to, co widzi człowiek */
-let kolejka = Promise.resolve(), odmowy = 0; // wspólny serwer wielu firm: po jednym, z przerwą; „za dużo zapytań” = długa przerwa, drugi raz = koniec na dziś
-const przerwa = za => { if (za) odmowy++; return new Promise(r => setTimeout(r, za ? 90e3 : 4000)); };
+let kolejka = Promise.resolve(), odmowy = 0; // wspólny serwer wielu firm: po jednym, z przerwą; jedna mapa ofert na firmę na dobę; pierwsza odmowa = koniec na dziś
+const przerwa = za => { if (za) odmowy++; return new Promise(r => setTimeout(r, za ? 0 : 8000)); };
 async function otworz(ctx, u, czekaj) {
   if (!/myworkdayjobs\.com/.test(u)) return otworz1(ctx, u, czekaj);
-  const w = kolejka.then(async () => { if (odmowy > 1) return { blad: 'HTTP 429' }; const x = await otworz1(ctx, u, czekaj); await przerwa(x.blad === 'HTTP 429'); return x; }); kolejka = w.catch(() => {}); return w;
+  const w = kolejka.then(async () => { if (odmowy > 0) return { blad: 'HTTP 429' }; const x = await otworz1(ctx, u, czekaj); await przerwa(x.blad === 'HTTP 429'); return x; }); kolejka = w.catch(() => {}); return w;
 }
 async function otworz1(ctx, u, czekaj = 1500) {
   if (!await robots(u)) return { blad: 'robots' };
@@ -111,10 +111,14 @@ async function firma(ctx, f, dawne = []) {
   const klucz = u => u.replace(/#(?!\/).*$/, '').replace(/\/$/, '');
   const host = new URL(f.url).hostname.replace(/^www\./, '').split('.').slice(-2).join('.');
   const WD = [f.url, ...(f.strony || [])].filter(u => /myworkdayjobs\.com/.test(u));
-  if (WD.length) { const m = await mapa(WD); w.mapa = m.ile; for (const x of m.w) kand.set(klucz(x.u), x);
-    const nr = u => u.split('_').pop().replace(/[/?].*$/, ''), mam = new Set(m.w.map(x => nr(x.u))); // krótka mapa nie zawiera wszystkiego: znane oferty sprawdza się po adresie
-    for (const o of dawne) if (/myworkdayjobs\.com/.test(o.url) && !mam.has(nr(o.url))) kand.set(klucz(o.url), { u: o.url, t: o.tytul, b: (o.miasta || []).join(', ') + (o.eu ? ' Europe remote' : ', Poland'), eu: !!o.eu });
-    if (m.ile) { w.odwiedzone = 1; w.kariera = true; if (m.ile > 110 && f.url.includes('myworkdayjobs')) kol.length = 0; } }
+  const zMapy = [];
+  if (WD.length) { // stron ofert nie otwieramy: mapa podaje stanowisko, miejsce i adres
+    const m = await mapa(WD), nr = u => u.split('_').pop().replace(/[/?].*$/, ''); w.mapa = m.ile;
+    for (let n = kol.length; n--;) if (/myworkdayjobs\.com/.test(kol[n][0])) kol.splice(n, 1);
+    for (const x of m.w) { const o = dawne.find(o => /myworkdayjobs\.com/.test(o.url) && nr(o.url) === nr(x.u));
+      zMapy.push(o ? { ...o } : { tytul: x.t.slice(0, 160), miasta: x.eu ? [] : miasta(x.b + ' ' + x.t), data: '', inne: false, ...(x.eu && { eu: true }), zdalna: /remote|home.?(office|based)|virtual/i.test(x.b + ' ' + x.t), url: x.u }); }
+    if (m.ile) { w.odwiedzone = 1; w.kariera = true; } else w.stan = 'mapa ofert niedostępna';
+  }
   while (kol.length && w.odwiedzone < (global ? 9 : MAX_STRON) && Date.now() - T0 < NA_FIRME) {
     kol.sort((a, b) => b[1] - a[1]); const [u, pkt] = kol.shift(); if (byly.has(klucz(u))) continue; byly.add(klucz(u));
     const s = await otworz(ctx, u, 2500); if (s.blad) { w.stan = w.stan || s.blad; if (/429/.test(s.blad)) break; continue; }
@@ -158,6 +162,8 @@ async function firma(ctx, f, dawne = []) {
     const link = u.replace(/^http:/, 'https:'); if (!/^https:\/\/[^\s"'<>]+$/.test(link)) continue;
     w.oferty.push({ tytul: norm(t).replace(/\s*\|\s*praca\s*$/i, '').slice(0, 160), miasta: m, data: data || '', inne, ...(k.eu && { eu: true }), zdalna: !!k.eu || ld?.jobLocationType === 'TELECOMMUTE' || /zdaln|remote|home.?(office|based)|virtual/i.test([t, k.b, blisko].join(' ')) || (!m.length && /zdaln|remote|home.?(office|based)/i.test(pocz.slice(0, 500))), url: link });
   }
+  const mamT = new Set(w.oferty.map(o => o.tytul.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim()));
+  w.oferty.push(...zMapy.filter(o => !mamT.has(o.tytul.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim())));
   if (obce) console.log(`   ${f.nazwa}: ${obce} ofert z listy tylko za granicą`);
   if (!w.odwiedzone) w.ok = false; else { w.ok = true; w.stan = /429|403/.test(w.stan) ? w.stan : w.kariera ? '' : 'nie znaleziono strony kariery'; }
   return w;
@@ -179,7 +185,7 @@ async function firma(ctx, f, dawne = []) {
       if (w.ok) { // niepełna odpowiedź strony: oferta znika dopiero po 3 dniach bez śladu
         for (const o of w.oferty) o.widziana = DZIS;
         const mam = new Set(w.oferty.map(o => o.url));
-        for (const o of s?.oferty || []) { const kiedy = o.widziana || s.ostatnio; if (!mam.has(o.url) && !NIE.test(o.tytul) && kiedy && wiek(kiedy) < 3) w.oferty.push({ ...o, widziana: kiedy }); }
+        for (const o of s?.oferty || []) { const kiedy = o.widziana || s.ostatnio; if (!mam.has(o.url) && !NIE.test(o.tytul) && kiedy && wiek(kiedy) < (/myworkdayjobs\.com/.test(o.url) ? 7 : 3)) w.oferty.push({ ...o, widziana: kiedy }); }
       }
       for (const o of w.oferty) if (!o.data) { const p = s?.oferty.find(x => x.url === o.url); o.data = p?.data || ''; }
       delete w.kariera; wyn.push(w); console.log(`${w.ok ? 'OK ' : 'NIE'} ${f.nazwa} | stron ${w.odwiedzone || 0}, kandydatów ${w.kandydatow || 0}${w.mapa ? ', mapa ' + w.mapa : ''}, ofert ${w.oferty.length} ${w.stan}`); }
