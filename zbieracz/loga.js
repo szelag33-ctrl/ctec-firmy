@@ -4,6 +4,7 @@ const fs = require('fs'), path = require('path');
 let pw; try { pw = require('playwright-core'); } catch { pw = require('playwright'); }
 const ROOT = path.join(__dirname, '..'), KAT = path.join(ROOT, 'loga'), SPIS = path.join(KAT, 'spis.json'), UA = 'CTEC-jobs/1.0 (+https://www.ct-ec.eu/jobs/)', DZIS = new Date().toISOString().slice(0, 10), KONIEC = Date.now() + (+process.env.MIN || 12) * 60e3;
 const norma = s => s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim(); // tak samo jak w oferty.php
+const POMIN = /^(angelius|neurologiczny nzoz|precision for medicine|linden|biostat|cwbk poznań)/; // znaleziona ikona nie jest logotypem
 const wiek = d => (Date.parse(DZIS) - Date.parse(d)) / 864e5;
 const get = (u, ms = 15e3) => fetch(u, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(ms) });
 const OBCE = /myworkdayjobs\.com|smartrecruiters\.com|greenhouse\.io|lever\.co|ashbyhq\.com|teamtailor\.com|icims\.com|traffit|pracujunas|psbk\.abm|elevato|eightfold/; // to logo systemu, nie firmy
@@ -19,7 +20,7 @@ async function ikony(u) {
 }
 (async () => {
   fs.mkdirSync(KAT, { recursive: true }); let S = {}; try { S = JSON.parse(fs.readFileSync(SPIS, 'utf8')); } catch {}
-  const Z = new Map(), ZAP = {}, dod = (n, u) => { const k = norma(n.replace(/\s*\([^)]*\)$/, '')); if (k && /^https:/.test(u) && !OBCE.test(new URL(u).hostname) && (!/(^|\.)abm\.gov\.pl$/.test(new URL(u).hostname) || /^agencja/.test(k)) && !Z.has(k)) Z.set(k, new URL(u).origin + '/'); };
+  const Z = new Map(), ZAP = {}, dod = (n, u) => { const k = norma(n.replace(/\s*\([^)]*\)$/, '')); if (k && !POMIN.test(k) && /^https:/.test(u) && !OBCE.test(new URL(u).hostname) && (!/(^|\.)abm\.gov\.pl$/.test(new URL(u).hostname) || /^agencja/.test(k)) && !Z.has(k)) Z.set(k, new URL(u).origin + '/'); };
   try { for (const [n, u] of Object.entries(JSON.parse(fs.readFileSync(path.join(__dirname, 'loga-adresy.json'), 'utf8')))) { const [a, ...z] = [].concat(u); dod(n, a); ZAP[norma(n)] = z; } } catch (e) { console.log('loga-adresy.json', e.message); }
   for (const f of JSON.parse(fs.readFileSync(path.join(ROOT, 'firmy.json'), 'utf8')).firmy) if (f.url) dod(f.nazwa.replace(/^CWBK [^,]*, /, 'CWBK '), f.url), dod(f.nazwa, f.url);
   const L = [...Z].filter(([k, u]) => !S[k] || S[k].adres !== u || (!S[k].plik && S[k].wer !== 2) || (S[k].plik ? wiek(S[k].dnia) > 60 : wiek(S[k].dnia) > 7)); console.log('firm', Z.size, 'do sprawdzenia', L.length);
@@ -37,7 +38,7 @@ async function ikony(u) {
             const s = Math.min(128 / W, 128 / H); g.imageSmoothingQuality = 'high'; g.drawImage(m, (128 - W * s) / 2, (128 - H * s) / 2, W * s, H * s);
             const q = g.getImageData(0, 0, 128, 128).data; let n = 0, jas = 0; for (let i = 0; i < q.length; i += 4) if (q[i + 3] > 100) { n++; jas += (q[i] * .3 + q[i + 1] * .59 + q[i + 2] * .11); } if (n < 200) return null; const j = jas / n;
             if (n > 16000 && j > 250) return null; // pusty biały kwadrat
-            g.globalCompositeOperation = 'destination-over'; g.fillStyle = n < 15500 && j > 215 ? '#0B1F44' : '#fff'; g.fillRect(0, 0, 128, 128); return c.toDataURL('image/png').split(',')[1]; }, { src: `data:${ty};base64,` + d.toString('base64'), svg, min });
+            g.globalCompositeOperation = 'destination-over'; g.fillStyle = n < 0.93 * W * s * H * s && n < 15500 && j > 215 ? '#0B1F44' : '#fff'; g.fillRect(0, 0, 128, 128); return c.toDataURL('image/png').split(',')[1]; }, { src: `data:${ty};base64,` + d.toString('base64'), svg, min });
           if (!png) continue; plik = require('crypto').createHash('sha1').update(k).digest('hex').slice(0, 12) + '.png'; fs.writeFileSync(path.join(KAT, plik), Buffer.from(png, 'base64')); stan = 'ok'; break szukaj; }
       } catch (e) { stan = String(e.message).slice(0, 50); }
       S[k] = { adres: u, dnia: DZIS, stan, wer: 2, ...(plik && { plik }) }; }

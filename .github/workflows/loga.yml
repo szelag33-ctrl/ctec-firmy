@@ -1,5 +1,7 @@
 name: Logotypy firm
 on:
+  schedule:
+    - cron: '41 5 * * *'
   workflow_dispatch:
   push:
     branches: [main]

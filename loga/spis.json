@@ -135,13 +135,6 @@
   "stan": "ok",
   "plik": "974c6fd40246.png"
  },
- "angelius": {
-  "adres": "https://badaniakliniczne.angelius.pl/",
-  "dnia": "2026-12-24",
-  "stan": "ok",
-  "wer": 2,
-  "plik": "bc6a5d07e8a7.png"
- },
  "aop health": {
   "adres": "https://www.aop-health.com/",
   "dnia": "2026-12-24",
@@ -292,13 +285,6 @@
   "stan": "ok",
   "plik": "76605e7f1219.png"
  },
- "biostat": {
-  "adres": "https://biostat.com.pl/",
-  "dnia": "2026-12-24",
-  "stan": "ok",
-  "wer": 2,
-  "plik": "600504eeb482.png"
- },
  "biotechna": {
   "adres": "https://www.biotechna.com/",
   "dnia": "2026-12-24",
@@ -317,13 +303,6 @@
   "dnia": "2026-12-24",
   "stan": "fetch failed",
   "wer": 2
- },
- "biovico": {
-  "adres": "https://biovico.com/",
-  "dnia": "2026-12-24",
-  "stan": "ok",
-  "wer": 2,
-  "plik": "027c7445eb90.png"
  },
  "blirt": {
   "adres": "https://blirt.eu/",
@@ -666,20 +645,6 @@
   "stan": "ok",
   "plik": "800a9cb0c456.png"
  },
- "cwbk 5 wojskowy szpital kliniczny": {
-  "adres": "https://5wszk.com.pl/",
-  "dnia": "2026-12-24",
-  "stan": "ok",
-  "wer": 2,
-  "plik": "746b937d9f91.png"
- },
- "cwbk białystok uniwersytet medyczny": {
-  "adres": "https://www.umb.edu.pl/",
-  "dnia": "2026-12-24",
-  "stan": "ok",
-  "wer": 2,
-  "plik": "0def3f057d0e.png"
- },
  "cwbk brzozów szpital specjalistyczny": {
   "adres": "https://cwbk.szpital-brzozow.pl/",
   "dnia": "2026-12-24",
@@ -765,13 +730,6 @@
   "dnia": "2026-12-24",
   "stan": "fetch failed",
   "wer": 2
- },
- "cwbk kraków 5 wojskowy szpital kliniczny": {
-  "adres": "https://5wszk.com.pl/",
-  "dnia": "2026-12-24",
-  "stan": "ok",
-  "wer": 2,
-  "plik": "5e3a6b3495da.png"
  },
  "cwbk kraków uniwersytet jagielloński cm": {
   "adres": "https://jcwbk.cm-uj.krakow.pl/",
@@ -1566,13 +1524,6 @@
   "stan": "ok",
   "plik": "8f9312cce29f.png"
  },
- "linden": {
-  "adres": "https://cmlinden.pl/",
-  "dnia": "2026-12-24",
-  "stan": "ok",
-  "wer": 2,
-  "plik": "98d356ae7443.png"
- },
  "linical": {
   "adres": "https://www.linical.com/",
   "dnia": "2026-12-24",
@@ -1816,13 +1767,6 @@
   "stan": "ok",
   "plik": "5b087b5e1b22.png"
  },
- "neurologiczny nzoz centrum leczenia sm": {
-  "adres": "https://www.hertmanowska.pl/",
-  "dnia": "2026-12-24",
-  "stan": "ok",
-  "wer": 2,
-  "plik": "19035a19e419.png"
- },
  "neuroprotect": {
   "adres": "https://neuroprotect.pl/",
   "dnia": "2026-12-24",
@@ -2039,13 +1983,6 @@
   "dnia": "2026-12-24",
   "stan": "HTTP 403",
   "wer": 2
- },
- "precision for medicine": {
-  "adres": "https://www.precisionformedicine.com/",
-  "dnia": "2026-12-24",
-  "stan": "ok",
-  "wer": 2,
-  "plik": "b9dfb90d7e01.png"
  },
  "premier research": {
   "adres": "https://premier-research.com/",
@@ -2386,13 +2323,6 @@
   "stan": "fetch failed",
   "wer": 2
  },
- "uniwersytet medyczny w białymstoku": {
-  "adres": "https://www.umb.edu.pl/",
-  "dnia": "2026-12-24",
-  "stan": "ok",
-  "wer": 2,
-  "plik": "fd48330cb93b.png"
- },
  "uniwersytet medyczny w lublinie": {
   "adres": "https://www.umlub.pl/",
   "dnia": "2026-12-24",
@@ -2418,13 +2348,6 @@
   "dnia": "2026-12-24",
   "stan": "brak dużej ikony",
   "wer": 2
- },
- "uniwersytet mikołaja kopernika w toruniu": {
-  "adres": "https://www.umk.pl/",
-  "dnia": "2026-12-24",
-  "stan": "ok",
-  "wer": 2,
-  "plik": "93f1f68cf8bf.png"
  },
  "urteste": {
   "adres": "https://urteste.eu/",

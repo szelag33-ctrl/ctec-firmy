@@ -22,14 +22,11 @@ jobs:
           node-version: 22
       - run: npm install --no-save --no-package-lock playwright-core
       - run: CHROME=$(command -v google-chrome || command -v chromium) node zbieracz/zbieraj.js
-      - run: CHROME=$(command -v google-chrome || command -v chromium) node zbieracz/loga.js
-        continue-on-error: true
-        timeout-minutes: 14
       - name: Zapisz wynik
         run: |
           git config user.name "zbieracz-ofert"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add strony.json loga
+          git add strony.json
           git diff --cached --quiet && exit 0
           git commit -m "Oferty ze stron firm"
           for i in 1 2 3; do git pull --rebase origin main && git push && exit 0; sleep 5; done; exit 1
