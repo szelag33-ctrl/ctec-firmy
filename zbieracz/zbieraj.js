@@ -4,13 +4,13 @@ const fs = require('fs'), path = require('path');
 let pw; try { pw = require('playwright-core'); } catch { pw = require('playwright'); } const { chromium } = pw;
 const ROOT = path.join(__dirname, '..'), UA = 'CTEC-jobs/1.0 (+https://www.ct-ec.eu/jobs/)';
 const TYLKO = process.argv[2] ? new RegExp(process.argv[2], 'i') : null, WYJ = process.argv[3] || path.join(ROOT, 'strony.json');
-const NARAZ = 14, MAX_STRON = 5, MAX_OFERT = 40, NA_FIRME = 600e3, KONIEC = Date.now() + 65 * 60e3, DZIS = new Date().toISOString().slice(0, 10), STARE = 120;
+const NARAZ = 14, MAX_STRON = 5, MAX_OFERT = 40, NA_FIRME = 1500e3, KONIEC = Date.now() + 65 * 60e3, DZIS = new Date().toISOString().slice(0, 10), STARE = 120;
 const ZAKAZ = /(^|\.)(linkedin|pracuj|praca|indeed|jooble|facebook|instagram|youtube|twitter|x|google|olx|goldenline|glassdoor|aplikuj|gowork|rocketjobs|nofluffjobs|justjoin|mp)\.(com|pl|it)$/;
 
-const KLIN = /clinical|\bCRAs?\b|\bCTAs?\b|\bCRC\b|trial|study (start|coord|manag|deliver|assoc)|site (activation|contract|monitor|manag|coord)|start.?up (spec|assoc|manag|lead)|\bSSU\b|regulatory|pharmacovig|drug safety|patient safety|biostat|statistical program|\bSAS\b|\be?TMF\b|\bGCP\b|medical (monitor|writ|advis|affairs|scien)|feasib|epidemiologist|badani\p{L}*[\s-]+klinicz|badacz|farmakowigil|rejestracj\p{L}* lek/iu;
+const KLIN = /clinical|\bCRAs?\b|\bCTAs?\b|\bCRC\b|trial|study (start|coord|manag|deliver|assoc)|site (activation|contract|monitor|manag|coord)|start.?up (spec|assoc|manag|lead)|\bSSU\b|regulatory|pharmacovig|drug safety|patient safety|biostat|statistical (program|monitor)|centrali[sz]ed.{0,14}monitor|clinical supply|\bSAS\b|\be?TMF\b|\bGCP\b|medical (monitor|writ|advis|affairs|scien)|feasib|epidemiologist|badani\p{L}*[\s-]+klinicz|badacz|farmakowigil|rejestracj\p{L}* lek/iu;
 const TRESC = /badani\p{L}*\s+klinicz\p{L}*|clinical (trial|research|stud|operation|development)\p{L}*|\bGCP\b|protoko\p{L}* badania|pharmacovigilance/giu;
 const ROLA = /koordynator|specjalist|asystent|pielęgniar|położn|lekarz|badacz|kierowni|dyrektor|menedżer|menadżer|manager|associate|co-?ordinator|specialist|scientist|monitor\b|\bCRA\b|\bCTA\b|\bCRC\b|analyst|analityk|director|\blead\b|\bhead\b|physician|nurse|programmer|programist|developer|engineer|inżynier|writer|statisti|statysty|officer|expert|ekspert|staż|intern\b|internship|trainee|technik|technician|laborant|diagnost|administrator|assistant|advis|doradc|rejestrator|recepcjon|farmaceut|pharmacist|partner|consultant|konsultant|researcher|naukow|biotechnolog|biolog|chemi[ks]|postdoc|adiunkt/iu;
-const NIE = /^opcje|^zostań|field technical|clinical (consultant|sales|application|education|solution|adoption)|^staże i praktyki w|kurs\b|pakiet|szkole[nń]|zyskasz|zobacz więcej|sprawdź|statystyka w|cookie|polityk|regulamin|rodo|privacy|umów|umawia|rejestracja online|nasi (lekarze|specjaliści)|znajdź lekarza|cennik|poradni|przeczytaj|blog|webinar|konferenc|szkoleni|przetarg|zapytani\p{L}* ofert|employee spotlight|historia|dla (lekarz|pacjent)|case stud|whitepaper|spotkaj|poznaj|meet /iu;
+const NIE = /^opcje|^zostań|field technical|clinical (account |support |field )?(consultant|sales|application|education|solution|adoption|account|support specialist|specialist.{0,6}(electro|emea))|ultrasound|^staże i praktyki w|kurs\b|pakiet|szkole[nń]|zyskasz|zobacz więcej|sprawdź|statystyka w|cookie|polityk|regulamin|rodo|privacy|umów|umawia|rejestracja online|nasi (lekarze|specjaliści)|znajdź lekarza|cennik|poradni|przeczytaj|blog|webinar|konferenc|szkoleni|przetarg|zapytani\p{L}* ofert|employee spotlight|historia|dla (lekarz|pacjent)|case stud|whitepaper|spotkaj|poznaj|meet /iu;
 const INNE = /\bphp\b|front.?end|full.?stack|webmaster|serwer|marketing|\bseo\b|grafik|copywriter|social media|content|prawn|kadr|płac|księg|ekonomist|socjolog|zarządu|recepcj|kierowc|sprząt|magazyn|kucharz|epidemiologiczn|zakup|sprzedaż|sales|account|business|finan|\bhr\b|payroll|legal|spawacz|elektryk|konserwator/iu; // przy ogólnym tytule: na pewno nie badania kliniczne
 const KARIERA = /karier|career|oferty.{0,3}pracy|\/praca\b|^praca|rekrutac|recruit|\bjobs?\b|vacanc|open.positions|dołącz|join.(us|our)|pracuj.z|work.with.us|zatrudni|ogłoszenia.o.prac|wolne.(stanow|etat)|elevato|erecruiter|traffit|pracujunas|teamtailor|personio|recruitee|workable|bamboohr|talentlyft/iu;
 const NIEKAR = /rekrutac\p{L}* (do badani|pacjent|uczestnik)|udział w bada|patient recruit|przetarg|studi(a|ów)|klauzul|\.pdf|mailto:|tel:|privacy|rodo/iu;
@@ -41,11 +41,26 @@ async function robots(u) {
   return w[0];
 }
 
+/* mapa ofert, którą serwis rekrutacyjny sam wskazuje programom w robots.txt: adresy zawierają miejsce i stanowisko */
+const WPL = /poland|polska|warsaw|warszaw|(?<![a-z])(krak[oó]?w|wroc[lł]?aw|gda[nń]?sk|pozna[nń]?|l[oó]d[zź]|katowice|POL|PL)(?![a-z])/i, EUZD = /(emea|europe)\b.*(remote|home.?based|virtual)|(remote|home.?based|virtual)\b.*(emea|europe)/i;
+async function mapa(adresy) { // [adres tablicy na myworkdayjobs.com] -> { url, t, b, eu }
+  const w = [], byly = new Set(); let ile = 0;
+  for (const a of adresy) { const m = a.match(/^(https:\/\/[\w-]+\.wd\d+\.myworkdayjobs\.com)\/(?:[a-z]{2}-[A-Z]{2}\/)?([\w-]+)/); if (!m || byly.has(m[1] + m[2])) continue; byly.add(m[1] + m[2]);
+    const u = `${m[1]}/${m[2]}/siteMap.xml`; if (!await robots(u)) continue;
+    const zad = kolejka.then(async () => { if (odmowy > 1) return 'HTTP 429'; let za = false; try { const r = await fetch(u, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(40e3) }); za = r.status === 429; return r.ok ? await r.text() : 'HTTP ' + r.status; } catch (e) { return String(e.message); } finally { await przerwa(za); } }); kolejka = zad.catch(() => {});
+    const t = await zad, L = [...new Set([...t.matchAll(/<loc>([^<]+)<\/loc>/g)].map(x => x[1].replace(/&amp;/g, '&')))]; if (!L.length) { console.log('   mapa', u, t.slice(0, 40)); continue; } ile += L.length;
+    for (const l of L) { const p = decodeURIComponent(new URL(l).pathname).split('/job/')[1]; if (!p) continue; const c = p.split('/'), miejsce = c.length > 1 ? c[0].replace(/-+/g, ' ') : '', ty = c[c.length - 1].replace(/_[^_]*$/, '').replace(/-+/g, ' ').trim(), pl = WPL.test(c.length > 1 ? c[0] : '') || /poland|polska/i.test(ty), eu = !pl && EUZD.test(miejsce + ' ' + ty);
+      if ((pl || eu) && KLIN.test(ty) && !NIE.test(ty)) w.push({ u: l, t: ty, b: miejsce, eu }); }
+  }
+  return { w, ile };
+}
+
 /* otwiera stronę i zbiera to, co widzi człowiek */
-let kolejka = Promise.resolve();
+let kolejka = Promise.resolve(), odmowy = 0; // wspólny serwer wielu firm: po jednym, z przerwą; „za dużo zapytań” = długa przerwa, drugi raz = koniec na dziś
+const przerwa = za => { if (za) odmowy++; return new Promise(r => setTimeout(r, za ? 90e3 : 4000)); };
 async function otworz(ctx, u, czekaj) {
   if (!/myworkdayjobs\.com/.test(u)) return otworz1(ctx, u, czekaj);
-  const w = kolejka.then(async () => { const x = await otworz1(ctx, u, czekaj); await new Promise(r => setTimeout(r, 3000)); return x; }); kolejka = w.catch(() => {}); return w;
+  const w = kolejka.then(async () => { if (odmowy > 1) return { blad: 'HTTP 429' }; const x = await otworz1(ctx, u, czekaj); await przerwa(x.blad === 'HTTP 429'); return x; }); kolejka = w.catch(() => {}); return w;
 }
 async function otworz1(ctx, u, czekaj = 1500) {
   if (!await robots(u)) return { blad: 'robots' };
@@ -91,10 +106,15 @@ function poTerminie(t) { // termin składania zgłoszeń minął?
   let ost = ''; for (const m of t.matchAll(TERMIN)) { const c = t.slice(m.index, m.index + 160), n = c.match(new RegExp(NR)), i = c.match(/20\d\d-\d\d-\d\d/), d = n ? `${n[3]}-${n[2].padStart(2, '0')}-${n[1].padStart(2, '0')}` : i ? i[0] : dataPL(c); if (d > ost) ost = d; }
   return ost !== '' && ost < DZIS;
 }
-async function firma(ctx, f) {
+async function firma(ctx, f, dawne = []) {
   const T0 = Date.now(), w = { nazwa: f.nazwa, stan: '', odwiedzone: 0, oferty: [] }, byly = new Set(), kol = [f.url, ...(f.strony || [])].map((u, i) => [u, i || f.strony ? 6 : 0]), kand = new Map(), global = !!f.swiat;
   const klucz = u => u.replace(/#(?!\/).*$/, '').replace(/\/$/, '');
   const host = new URL(f.url).hostname.replace(/^www\./, '').split('.').slice(-2).join('.');
+  const WD = [f.url, ...(f.strony || [])].filter(u => /myworkdayjobs\.com/.test(u));
+  if (WD.length) { const m = await mapa(WD); w.mapa = m.ile; for (const x of m.w) kand.set(klucz(x.u), x);
+    const nr = u => u.split('_').pop().replace(/[/?].*$/, ''), mam = new Set(m.w.map(x => nr(x.u))); // krótka mapa nie zawiera wszystkiego: znane oferty sprawdza się po adresie
+    for (const o of dawne) if (/myworkdayjobs\.com/.test(o.url) && !mam.has(nr(o.url))) kand.set(klucz(o.url), { u: o.url, t: o.tytul, b: (o.miasta || []).join(', ') + (o.eu ? ' Europe remote' : ', Poland'), eu: !!o.eu });
+    if (m.ile) { w.odwiedzone = 1; w.kariera = true; if (m.ile > 110 && f.url.includes('myworkdayjobs')) kol.length = 0; } }
   while (kol.length && w.odwiedzone < (global ? 9 : MAX_STRON) && Date.now() - T0 < NA_FIRME) {
     kol.sort((a, b) => b[1] - a[1]); const [u, pkt] = kol.shift(); if (byly.has(klucz(u))) continue; byly.add(klucz(u));
     const s = await otworz(ctx, u, 2500); if (s.blad) { w.stan = w.stan || s.blad; if (/429/.test(s.blad)) break; continue; }
@@ -118,7 +138,7 @@ async function firma(ctx, f) {
   let odm = 0, obce = 0; const nie = (t, p) => { if (KLIN.test(t)) console.log(`   - ${f.nazwa}: ${t.slice(0, 80)} [${p}]`); };
   for (const k of L) {
     if (Date.now() - T0 > NA_FIRME) { w.stan = w.stan || 'limit czasu'; break; }
-    if (global && k.b && ZAGR.test(k.b) && !czyPL(k.b + ' ' + k.t) && !/\d+ (locations|lokaliz)/i.test(k.b)) { obce++; continue; }
+    if (global && !k.eu && k.b && ZAGR.test(k.b) && !czyPL(k.b + ' ' + k.t) && !/\d+ (locations|lokaliz)/i.test(k.b)) { obce++; continue; }
     let { t, u } = k, ld = k.ld, tekst = k.nag || '', data = '', s = null;
     if (!k.nag && (!ld || !ld.description)) { s = await otworz(ctx, u, 800); if (s.blad) { nie(t, s.blad); if (/429|403/.test(s.blad)) { w.stan = s.blad; if (++odm > 2) break; } continue; } tekst = s.tekst; data = dzien(s.data); ld = s.ld.length === 1 ? s.ld[0] : ld; }
     if (ld) { tekst = tekst || norm(String(ld.description || '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/<[^>]+>/g, ' ')); data = dzien(ld.datePosted) || data; if (ld.validThrough && dzien(ld.validThrough) && dzien(ld.validThrough) < DZIS) continue; t = norm(ld.title) || t; }
@@ -129,14 +149,14 @@ async function firma(ctx, f) {
     if (!ROLA.test(t) || NIE.test(t)) continue;
     if (!ld && !(k.nag && !global) && !(KLIN.test(t) && !global && /ofert|prac[aey]|karier|career|job|rekrut|nabor/i.test(new URL(u).pathname)) && !/aplikuj|wyślij|cv\b|apply|wymagania|oczekujemy|oferujemy|requirements|responsibilit|obowiązk|qualifications|zakres zada/i.test(tekst)) { nie(t, 'to nie ogłoszenie'); continue; } // to musi być ogłoszenie
     const gd = ld ? miejsceLD(ld) : '', blisko = gd || [t, k.b, u].join(' '), pocz = tekst.slice(0, 1500);
-    if (!global && !czyPL(gd + ' ' + blisko) && ZAGR.test(gd + ' ' + blisko + ' ' + tekst.slice(0, 6000)) && !czyPL(tekst)) { nie(t, 'zagranica'); continue; }
-    if (gd ? !czyPL(gd) && !czyPL(tekst.slice(0, 400)) : global ? !(czyPL(blisko) || czyPL(pocz)) : (ZAGR.test(blisko) && !czyPL(blisko))) { nie(t, 'miejsce ' + gd.slice(0, 40)); continue; }
+    if (!k.eu && !global && !czyPL(gd + ' ' + blisko) && ZAGR.test(gd + ' ' + blisko + ' ' + tekst.slice(0, 6000)) && !czyPL(tekst)) { nie(t, 'zagranica'); continue; }
+    if (k.eu ? !EUZD.test(k.b + ' ' + t) && !EUZD.test(gd + ' ' + (ld?.jobLocationType || '')) : gd ? !czyPL(gd) && !czyPL(tekst.slice(0, 400)) : global ? !(czyPL(blisko) || czyPL(pocz)) : (ZAGR.test(blisko) && !czyPL(blisko))) { nie(t, 'miejsce ' + gd.slice(0, 40)); continue; }
     if (global && !ld && !data) { nie(t, 'bez danych oferty'); continue; }
     const zU = (u.match(/\/job\/([a-z][a-z-]+)\//) || [])[1], inne = !!gd && gd.split('; ').some(x => x && !czyPL(x) && !/^remote$/i.test(x)) || (global && !!zU && !czyPL(zU.replace(/-/g, ' '))) || (ZAGR.test(t) && global); // oferta także w innych krajach
-    let m = miasta(blisko); if (!m.length) m = miasta(pocz).slice(0, 2); if (!m.length && !global) m = miasta(f.nazwa);
+    let m = k.eu ? [] : miasta(blisko); if (!m.length && !k.eu) m = miasta(pocz).slice(0, 2); if (!m.length && !global) m = miasta(f.nazwa);
     const n = norm(t).toLowerCase() + m; if (po.has(n)) continue; po.add(n);
     const link = u.replace(/^http:/, 'https:'); if (!/^https:\/\/[^\s"'<>]+$/.test(link)) continue;
-    w.oferty.push({ tytul: norm(t).replace(/\s*\|\s*praca\s*$/i, '').slice(0, 160), miasta: m, data: data || '', inne, zdalna: /zdaln|remote|home.?(office|based)/i.test(blisko + ' ' + pocz.slice(0, 500)) && !m.length, url: link });
+    w.oferty.push({ tytul: norm(t).replace(/\s*\|\s*praca\s*$/i, '').slice(0, 160), miasta: m, data: data || '', inne, ...(k.eu && { eu: true }), zdalna: !!k.eu || ld?.jobLocationType === 'TELECOMMUTE' || /zdaln|remote|home.?(office|based)|virtual/i.test([t, k.b, blisko].join(' ')) || (!m.length && /zdaln|remote|home.?(office|based)/i.test(pocz.slice(0, 500))), url: link });
   }
   if (obce) console.log(`   ${f.nazwa}: ${obce} ofert z listy tylko za granicą`);
   if (!w.odwiedzone) w.ok = false; else { w.ok = true; w.stan = /429|403/.test(w.stan) ? w.stan : w.kariera ? '' : 'nie znaleziono strony kariery'; }
@@ -150,10 +170,11 @@ async function firma(ctx, f) {
   await Promise.all(Array.from({ length: NARAZ }, async () => {
     while (i < F.length) { const f = F[i++], ctx = await b.newContext({ userAgent: UA, locale: 'pl-PL', viewport: { width: 1280, height: 900 } });
       await ctx.route('**/*', r => ['image', 'media', 'font'].includes(r.request().resourceType()) ? r.abort() : r.continue());
+      const s = st.firmy.find(x => x.nazwa === f.nazwa);
       let w; if (Date.now() > KONIEC) w = { nazwa: f.nazwa, ok: false, stan: 'zabrakło czasu', oferty: [] };
-      else try { w = await firma(ctx, f); } catch (e) { w = { nazwa: f.nazwa, ok: false, stan: String(e.message).slice(0, 90), oferty: [] }; }
+      else try { w = await firma(ctx, f, s?.oferty); } catch (e) { w = { nazwa: f.nazwa, ok: false, stan: String(e.message).slice(0, 90), oferty: [] }; }
       await ctx.close().catch(() => {});
-      const s = st.firmy.find(x => x.nazwa === f.nazwa); // awaria strony: poprzednie oferty zostają najwyżej 7 dni
+      // awaria strony: poprzednie oferty zostają najwyżej 7 dni
       if (w.ok) w.ostatnio = DZIS; else if (s && s.ostatnio && wiek(s.ostatnio) < 7) { w.oferty = s.oferty; w.ostatnio = s.ostatnio; }
       if (w.ok) { // niepełna odpowiedź strony: oferta znika dopiero po 3 dniach bez śladu
         for (const o of w.oferty) o.widziana = DZIS;
@@ -161,7 +182,7 @@ async function firma(ctx, f) {
         for (const o of s?.oferty || []) { const kiedy = o.widziana || s.ostatnio; if (!mam.has(o.url) && !NIE.test(o.tytul) && kiedy && wiek(kiedy) < 3) w.oferty.push({ ...o, widziana: kiedy }); }
       }
       for (const o of w.oferty) if (!o.data) { const p = s?.oferty.find(x => x.url === o.url); o.data = p?.data || ''; }
-      delete w.kariera; wyn.push(w); console.log(`${w.ok ? 'OK ' : 'NIE'} ${f.nazwa} | stron ${w.odwiedzone || 0}, kandydatów ${w.kandydatow || 0}, ofert ${w.oferty.length} ${w.stan}`); }
+      delete w.kariera; wyn.push(w); console.log(`${w.ok ? 'OK ' : 'NIE'} ${f.nazwa} | stron ${w.odwiedzone || 0}, kandydatów ${w.kandydatow || 0}${w.mapa ? ', mapa ' + w.mapa : ''}, ofert ${w.oferty.length} ${w.stan}`); }
   }));
   await b.close(); const kol = F.map(f => wyn.find(w => w.nazwa === f.nazwa)).filter(Boolean);
   if (!TYLKO || TYLKO.test('EURES')) { // publiczna baza europejska; awaria: poprzednie oferty zostają najwyżej 7 dni
