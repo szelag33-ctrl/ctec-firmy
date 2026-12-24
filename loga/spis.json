@@ -304,6 +304,13 @@
   "stan": "fetch failed",
   "wer": 2
  },
+ "biovico": {
+  "adres": "https://biovico.com/",
+  "dnia": "2026-12-24",
+  "stan": "ok",
+  "wer": 2,
+  "plik": "027c7445eb90.png"
+ },
  "blirt": {
   "adres": "https://blirt.eu/",
   "dnia": "2026-12-24",
@@ -645,6 +652,20 @@
   "stan": "ok",
   "plik": "800a9cb0c456.png"
  },
+ "cwbk 5 wojskowy szpital kliniczny": {
+  "adres": "https://5wszk.com.pl/",
+  "dnia": "2026-12-24",
+  "stan": "ok",
+  "wer": 2,
+  "plik": "746b937d9f91.png"
+ },
+ "cwbk białystok uniwersytet medyczny": {
+  "adres": "https://www.umb.edu.pl/",
+  "dnia": "2026-12-24",
+  "stan": "ok",
+  "wer": 2,
+  "plik": "0def3f057d0e.png"
+ },
  "cwbk brzozów szpital specjalistyczny": {
   "adres": "https://cwbk.szpital-brzozow.pl/",
   "dnia": "2026-12-24",
@@ -730,6 +751,13 @@
   "dnia": "2026-12-24",
   "stan": "fetch failed",
   "wer": 2
+ },
+ "cwbk kraków 5 wojskowy szpital kliniczny": {
+  "adres": "https://5wszk.com.pl/",
+  "dnia": "2026-12-24",
+  "stan": "ok",
+  "wer": 2,
+  "plik": "5e3a6b3495da.png"
  },
  "cwbk kraków uniwersytet jagielloński cm": {
   "adres": "https://jcwbk.cm-uj.krakow.pl/",
@@ -2323,6 +2351,13 @@
   "stan": "fetch failed",
   "wer": 2
  },
+ "uniwersytet medyczny w białymstoku": {
+  "adres": "https://www.umb.edu.pl/",
+  "dnia": "2026-12-24",
+  "stan": "ok",
+  "wer": 2,
+  "plik": "fd48330cb93b.png"
+ },
  "uniwersytet medyczny w lublinie": {
   "adres": "https://www.umlub.pl/",
   "dnia": "2026-12-24",
@@ -2347,6 +2382,12 @@
   "adres": "https://bip.umw.edu.pl/",
   "dnia": "2026-12-24",
   "stan": "brak dużej ikony",
+  "wer": 2
+ },
+ "uniwersytet mikołaja kopernika w toruniu": {
+  "adres": "https://www.umk.pl/",
+  "dnia": "2026-12-24",
+  "stan": "fetch failed",
   "wer": 2
  },
  "urteste": {
