@@ -169,6 +169,16 @@ async function firma(ctx, f) {
     const klucz = n => n.toLowerCase().replace(/\s*\([^)]*\)$/, '').trim();
     for (const f of e) { const w = kol.find(k => klucz(k.nazwa) === klucz(f.nazwa)); if (!w) kol.push(f); else { const t = new Set(w.oferty.map(o => o.tytul.toLowerCase())); w.oferty.push(...f.oferty.filter(o => !t.has(o.tytul.toLowerCase()))); w.ok = true; w.ostatnio = w.ostatnio || DZIS; } }
   }
+  if (!TYLKO || TYLKO.test('MAILE')) try { // oferty z powiadomień: tytuł, firma, miasto i link do portalu; znikają po 21 dniach, bo portali nie czytamy
+    const ADR = [[/^https:\/\/www\.pracuj\.pl\/praca\/[^?#\s"'<>]+,oferta,\d+$/, 'Pracuj.pl'], [/^https:\/\/www\.linkedin\.com\/jobs\/view\/\d+\/?$/, 'LinkedIn']]; let n = 0;
+    const kl = n => n.toLowerCase().replace(/\s*\([^)]*\)$/, '').trim(), mam = new Set(kol.flatMap(f => f.oferty.map(o => kl(f.nazwa) + '|' + o.tytul.toLowerCase())));
+    for (const o of JSON.parse(fs.readFileSync(path.join(__dirname, 'z-maili.json'), 'utf8')).oferty) {
+      const a = ADR.find(([r]) => r.test(o.url)), k = kl(o.firma) + '|' + o.tytul.toLowerCase(); if (!a || !(wiek(o.data) <= 21) || mam.has(k)) continue; mam.add(k); n++;
+      const nazwa = `${o.firma} (${a[1]})`; let f = kol.find(x => x.nazwa === nazwa); if (!f) kol.push(f = { nazwa, stan: '', zrodlo: 'powiadomienia', oferty: [], ok: true, ostatnio: DZIS });
+      f.oferty.push({ tytul: o.tytul, url: o.url, miasta: o.miasta, data: o.data, inne: false, widziana: DZIS });
+    }
+    console.log('OK  powiadomienia | ofert', n);
+  } catch (x) { console.log('NIE powiadomienia', x.message); }
   // ta sama oferta u kilku firm z grupy: zostaje u właściciela (firmy z polem swiat mają pierwszeństwo)
   const bylo = new Set(), sw = new Set(F.filter(f => f.swiat).map(f => f.nazwa));
   for (const w of [...kol].sort((a, b) => sw.has(b.nazwa) - sw.has(a.nazwa))) w.oferty = w.oferty.filter(o => !bylo.has(o.url) && bylo.add(o.url));
