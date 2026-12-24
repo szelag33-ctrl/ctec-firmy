@@ -10,3 +10,5 @@ Każdy wpis ma `nazwa` i `system`:
 | `link` | `url`: strona kariery (https) | pokazuje link do strony kariery |
 
 Zasady: tylko oficjalne źródła, które pozwalają na odczyt przez programy. Bez ofert z LinkedIn, Pracuj.pl i Praca.pl. Repozytorium jest publiczne, więc nie ma tu haseł ani danych prywatnych.
+
+Co noc `zbieracz/` czyta też EURES, publiczną europejską bazę ofert, w której są oferty polskich urzędów pracy.

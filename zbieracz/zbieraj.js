@@ -163,6 +163,12 @@ async function firma(ctx, f) {
       delete w.kariera; wyn.push(w); console.log(`${w.ok ? 'OK ' : 'NIE'} ${f.nazwa} | stron ${w.odwiedzone || 0}, kandydatów ${w.kandydatow || 0}, ofert ${w.oferty.length} ${w.stan}`); }
   }));
   await b.close(); const kol = F.map(f => wyn.find(w => w.nazwa === f.nazwa)).filter(Boolean);
+  if (!TYLKO || TYLKO.test('EURES')) { // publiczna baza europejska; awaria: poprzednie oferty zostają najwyżej 7 dni
+    let e; try { const w = await require('./eures.js')(miasta, DZIS); e = w.firmy; console.log(`OK  EURES | sprawdzone ${w.sprawdzone}, ofert ${e.reduce((a, f) => a + f.oferty.length, 0)}`); }
+    catch (x) { e = st.firmy.filter(f => f.zrodlo === 'EURES' && wiek(f.ostatnio) < 7); console.log('NIE EURES', x.message); }
+    const klucz = n => n.toLowerCase().replace(/\s*\([^)]*\)$/, '').trim();
+    for (const f of e) { const w = kol.find(k => klucz(k.nazwa) === klucz(f.nazwa)); if (!w) kol.push(f); else { const t = new Set(w.oferty.map(o => o.tytul.toLowerCase())); w.oferty.push(...f.oferty.filter(o => !t.has(o.tytul.toLowerCase()))); w.ok = true; w.ostatnio = w.ostatnio || DZIS; } }
+  }
   // ta sama oferta u kilku firm z grupy: zostaje u właściciela (firmy z polem swiat mają pierwszeństwo)
   const bylo = new Set(), sw = new Set(F.filter(f => f.swiat).map(f => f.nazwa));
   for (const w of [...kol].sort((a, b) => sw.has(b.nazwa) - sw.has(a.nazwa))) w.oferty = w.oferty.filter(o => !bylo.has(o.url) && bylo.add(o.url));
