@@ -4,7 +4,7 @@ const fs = require('fs'), path = require('path');
 let pw; try { pw = require('playwright-core'); } catch { pw = require('playwright'); } const { chromium } = pw;
 const ROOT = path.join(__dirname, '..'), UA = 'CTEC-jobs/1.0 (+https://www.ct-ec.eu/jobs/)';
 const TYLKO = process.argv[2] ? new RegExp(process.argv[2], 'i') : null, WYJ = process.argv[3] || path.join(ROOT, 'strony.json');
-const NARAZ = 10, MAX_STRON = 5, MAX_OFERT = 40, NA_FIRME = 420e3, KONIEC = Date.now() + 45 * 60e3, DZIS = new Date().toISOString().slice(0, 10), STARE = 120;
+const NARAZ = 14, MAX_STRON = 5, MAX_OFERT = 40, NA_FIRME = 420e3, KONIEC = Date.now() + 65 * 60e3, DZIS = new Date().toISOString().slice(0, 10), STARE = 120;
 const ZAKAZ = /(^|\.)(linkedin|pracuj|praca|indeed|jooble|facebook|instagram|youtube|twitter|x|google|olx|goldenline|glassdoor|aplikuj|gowork|rocketjobs|nofluffjobs|justjoin|mp)\.(com|pl|it)$/;
 
 const KLIN = /clinical|\bCRAs?\b|\bCTAs?\b|\bCRC\b|trial|study (start|coord|manag|deliver|assoc)|site (activation|contract|monitor|manag|coord)|start.?up (spec|assoc|manag|lead)|\bSSU\b|regulatory|pharmacovig|drug safety|patient safety|biostat|statistical program|\bSAS\b|\be?TMF\b|\bGCP\b|medical (monitor|writ|advis|affairs|scien)|feasib|epidemiologist|badani\p{L}*[\s-]+klinicz|badacz|farmakowigil|rejestracj\p{L}* lek/iu;
