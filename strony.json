@@ -1,5 +1,5 @@
 {
- "zaktualizowano": "2026-12-27T04:31:43.460Z",
+ "zaktualizowano": "2026-12-27T08:12:06.798Z",
  "ofert": 269,
  "firmy": [
   {
@@ -286,7 +286,7 @@
     }
    ],
    "tytul": "Search Poland Jobs at Parexel",
-   "kandydatow": 83,
+   "kandydatow": 86,
    "ok": true,
    "ostatnio": "2026-12-27"
   },
@@ -1109,7 +1109,7 @@
     }
    ],
    "tytul": "Narodowy Instytut Onkologii im. Marii Skłodowskiej-Curie – Państwowy Instytut Badawczy – O",
-   "kandydatow": 5,
+   "kandydatow": 4,
    "ok": true,
    "ostatnio": "2026-12-27"
   },
@@ -1667,7 +1667,7 @@
    "odwiedzone": 9,
    "oferty": [],
    "tytul": "Find Your Career with Eli Lilly | Lilly Careers",
-   "kandydatow": 0,
+   "kandydatow": 2,
    "ok": true,
    "ostatnio": "2026-12-27"
   },
@@ -2308,6 +2308,16 @@
    "ostatnio": "2026-12-27"
   },
   {
+   "nazwa": "Med-Gastr (Łódź)",
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
+   "oferty": [],
+   "tytul": "Współpraca",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-27"
+  },
+  {
    "nazwa": "Salve Medica (Łódź)",
    "stan": "",
    "odwiedzone": 5,
@@ -2561,7 +2571,7 @@
    "odwiedzone": 5,
    "oferty": [],
    "tytul": "Kliniki leczenia niepłodności i laboratoria medyczne | Grupa INVICTA",
-   "kandydatow": 15,
+   "kandydatow": 12,
    "ok": true,
    "ostatnio": "2026-12-27"
   },
@@ -2818,7 +2828,7 @@
   {
    "nazwa": "VivaMed (Warszawa)",
    "stan": "",
-   "odwiedzone": 5,
+   "odwiedzone": 4,
    "oferty": [],
    "tytul": "VivaMed Centrum Medyczne Targówek Przychodnia Targówek",
    "kandydatow": 0,
@@ -3065,12 +3075,13 @@
   },
   {
    "nazwa": "Uniwersytecki Szpital Kliniczny (Wrocław)",
-   "stan": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.usk.wroc.pl/",
-   "odwiedzone": 0,
+   "stan": "",
+   "odwiedzone": 5,
    "oferty": [],
+   "tytul": "Uniwersytecki Szpital Kliniczny we Wrocławiu",
    "kandydatow": 0,
-   "ok": false,
-   "ostatnio": "2026-12-26"
+   "ok": true,
+   "ostatnio": "2026-12-27"
   },
   {
    "nazwa": "Szpital Uniwersytecki (Kraków)",
@@ -3104,7 +3115,7 @@
   },
   {
    "nazwa": "Uniwersytet Medyczny w Łodzi",
-   "stan": "HTTP 403",
+   "stan": "",
    "odwiedzone": 5,
    "oferty": [],
    "tytul": "Uniwersytet Medyczny w Łodzi - największa uczelnia medyczna w Polsce",
@@ -3138,7 +3149,7 @@
    "odwiedzone": 5,
    "oferty": [],
    "tytul": "Uniwersytet Medyczny im. Karola Marcinkowskiego w Poznaniu",
-   "kandydatow": 5,
+   "kandydatow": 13,
    "ok": true,
    "ostatnio": "2026-12-27"
   },
@@ -3164,11 +3175,11 @@
   },
   {
    "nazwa": "Phlexglobal",
-   "stan": "",
-   "odwiedzone": 9,
+   "stan": "HTTP 429",
+   "odwiedzone": 7,
    "oferty": [],
    "tytul": "Phlexglobal | Industry-Leading Trial Master File Solutions",
-   "kandydatow": 0,
+   "kandydatow": 1,
    "ok": true,
    "ostatnio": "2026-12-27"
   },
@@ -3414,14 +3425,14 @@
   {
    "nazwa": "Fortrea",
    "stan": "",
-   "odwiedzone": 6,
+   "odwiedzone": 5,
    "oferty": [
     {
      "tytul": "Principal Biostatistician",
      "miasta": [
       "Warszawa"
      ],
-     "data": "2026-12-26",
+     "data": "2026-12-27",
      "inne": true,
      "zdalna": false,
      "url": "https://careers.fortrea.com/us/en/job/264734/Principal-Biostatistician",
@@ -3540,7 +3551,7 @@
    ],
    "mapa": 0,
    "tytul": "Careers at Fortrea | Fortrea Jobs",
-   "kandydatow": 29,
+   "kandydatow": 21,
    "ok": true,
    "ostatnio": "2026-12-27"
   },
@@ -3694,12 +3705,11 @@
   },
   {
    "nazwa": "Herbapol Wrocław",
-   "stan": "",
-   "odwiedzone": 4,
+   "stan": "page.goto: Timeout 25000ms exceeded.",
+   "odwiedzone": 0,
    "oferty": [],
-   "tytul": "Herbapol Wrocław",
    "kandydatow": 0,
-   "ok": true,
+   "ok": false,
    "ostatnio": "2026-12-27"
   },
   {
@@ -4690,7 +4700,7 @@
    "odwiedzone": 9,
    "oferty": [],
    "tytul": "Search Jobs | Siemens Healthineers",
-   "kandydatow": 55,
+   "kandydatow": 51,
    "ok": true,
    "ostatnio": "2026-12-27"
   },
@@ -4750,7 +4760,7 @@
    "odwiedzone": 9,
    "oferty": [],
    "tytul": "Careers - Join Allucent and Build a Successful Future",
-   "kandydatow": 70,
+   "kandydatow": 82,
    "ok": true,
    "ostatnio": "2026-12-27"
   },
@@ -4776,7 +4786,7 @@
   },
   {
    "nazwa": "Certara",
-   "stan": "page.goto: Timeout 25000ms exceeded.",
+   "stan": "HTTP 504",
    "odwiedzone": 0,
    "oferty": [],
    "kandydatow": 0,
@@ -4819,7 +4829,7 @@
    "oferty": [],
    "mapa": 0,
    "tytul": "Clinical Trial Manager Jobs: Research Pharmacovigilance | Clario",
-   "kandydatow": 2,
+   "kandydatow": 3,
    "ok": true,
    "ostatnio": "2026-12-27"
   },
@@ -4872,7 +4882,7 @@
    "odwiedzone": 9,
    "oferty": [],
    "tytul": "Join Excelya: the global CRO that puts you first",
-   "kandydatow": 39,
+   "kandydatow": 33,
    "ok": true,
    "ostatnio": "2026-12-27"
   },
