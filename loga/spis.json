@@ -248,6 +248,20 @@
   "wer": 2,
   "plik": "f7c24821f67c.png"
  },
+ "beigene": {
+  "adres": "https://beonemedicines.com/",
+  "dnia": "2026-12-28",
+  "stan": "ok",
+  "wer": 3,
+  "plik": "a5190eda2b95.png"
+ },
+ "beone medicines": {
+  "adres": "https://beonemedicines.com/",
+  "dnia": "2026-12-28",
+  "stan": "ok",
+  "wer": 3,
+  "plik": "aa17262973d5.png"
+ },
  "berlin chemie menarini": {
   "adres": "https://www.berlin-chemie.pl/",
   "dnia": "2026-12-24",
@@ -1301,6 +1315,13 @@
   "wer": 3,
   "plik": "b4ac2a9a5493.png"
  },
+ "grafton": {
+  "adres": "https://pl.grafton.com/",
+  "dnia": "2026-12-28",
+  "stan": "ok",
+  "wer": 3,
+  "plik": "08f404c7db6b.png"
+ },
  "grifols": {
   "adres": "https://www.grifols.com/",
   "dnia": "2026-12-24",
@@ -1885,6 +1906,12 @@
   "dnia": "2026-12-24",
   "stan": "ok",
   "plik": "9ef32f7c17a5.png"
+ },
+ "neuca": {
+  "adres": "https://neuca.pl/",
+  "dnia": "2026-12-28",
+  "stan": "HTTP 403",
+  "wer": 3
  },
  "neuro care centrum medyczne": {
   "adres": "https://www.neuro-care.pl/",
@@ -2536,6 +2563,13 @@
   "stan": "ok",
   "plik": "981eb32ccc51.png"
  },
+ "uniwersytecki szpital kliniczny": {
+  "adres": "https://www.usk.opole.pl/",
+  "dnia": "2026-12-28",
+  "stan": "ok",
+  "wer": 3,
+  "plik": "b65c35f8481a.png"
+ },
  "uniwersyteckie centrum kliniczne": {
   "adres": "https://uck.pl/",
   "dnia": "2026-12-24",
@@ -2595,6 +2629,12 @@
   "plik": "70eb64d70386.png"
  },
  "urząd rejestracji produktów leczniczych": {
+  "adres": "https://www.urpl.gov.pl/",
+  "dnia": "2026-12-28",
+  "stan": "robots",
+  "wer": 3
+ },
+ "urząd rejestracji produktów leczniczych wyrobów medycznych": {
   "adres": "https://www.urpl.gov.pl/",
   "dnia": "2026-12-28",
   "stan": "robots",
