@@ -863,20 +863,6 @@
   "stan": "robots",
   "wer": 3
  },
- "cwbk pomorski uniwersytet medyczny": {
-  "adres": "https://cwbk.pum.edu.pl/",
-  "dnia": "2026-12-28",
-  "stan": "ok",
-  "wer": 3,
-  "plik": "80f410dc7bd4.png"
- },
- "cwbk szczecin pomorski uniwersytet medyczny": {
-  "adres": "https://cwbk.pum.edu.pl/",
-  "dnia": "2026-12-28",
-  "stan": "ok",
-  "wer": 3,
-  "plik": "c1048ba232cb.png"
- },
  "cwbk szpital im a sokołowskiego": {
   "adres": "https://ocwbk.zdrowie.walbrzych.pl/",
   "dnia": "2026-12-28",
@@ -1323,6 +1309,12 @@
   "stan": "HTTP 403",
   "wer": 3
  },
+ "grafton": {
+  "adres": "https://pl.grafton.com/",
+  "dnia": "2026-12-28",
+  "stan": "brak dużej ikony",
+  "wer": 3
+ },
  "grifols": {
   "adres": "https://www.grifols.com/",
   "dnia": "2026-12-24",
@@ -1424,10 +1416,11 @@
   "plik": "11b144c7f45e.png"
  },
  "indero": {
-  "adres": "https://www.inderoresearch.com/",
+  "adres": "https://www.inderocro.com/",
   "dnia": "2026-12-28",
-  "stan": "fetch failed",
-  "wer": 3
+  "stan": "ok",
+  "wer": 3,
+  "plik": "a857495924e3.png"
  },
  "infermedica": {
   "adres": "https://infermedica.com/",
@@ -1464,13 +1457,6 @@
   "dnia": "2026-12-24",
   "stan": "ok",
   "plik": "05701a50affb.png"
- },
- "instytut matki i dziecka": {
-  "adres": "https://imid.med.pl/",
-  "dnia": "2026-12-28",
-  "stan": "ok",
-  "wer": 3,
-  "plik": "62109cc21dc2.png"
  },
  "instytut medycyny pracy": {
   "adres": "https://www.imp.lodz.pl/",
@@ -1537,6 +1523,20 @@
   "dnia": "2026-12-24",
   "stan": "ok",
   "plik": "cd645868eee3.png"
+ },
+ "johnson johnson": {
+  "adres": "https://www.jnj.com/",
+  "dnia": "2026-12-28",
+  "stan": "ok",
+  "wer": 3,
+  "plik": "241a3c271b3f.png"
+ },
+ "johnson johnson private": {
+  "adres": "https://www.jnj.com/",
+  "dnia": "2026-12-28",
+  "stan": "ok",
+  "wer": 3,
+  "plik": "1236111fb082.png"
  },
  "jss medical research": {
   "adres": "https://jssresearch.com/",
@@ -1626,13 +1626,6 @@
   "dnia": "2026-12-24",
   "stan": "ok",
   "plik": "a9e8a163a62e.png"
- },
- "leo pharma": {
-  "adres": "https://www.leo-pharma.com/",
-  "dnia": "2026-12-28",
-  "stan": "ok",
-  "wer": 3,
-  "plik": "9dda403caa33.png"
  },
  "lifelancer": {
   "adres": "https://lifelancer.com/",
@@ -2556,6 +2549,12 @@
   "dnia": "2026-12-24",
   "stan": "ok",
   "plik": "981eb32ccc51.png"
+ },
+ "uniwersytecki szpital kliniczny": {
+  "adres": "https://www.usk.opole.pl/",
+  "dnia": "2026-12-28",
+  "stan": "brak dużej ikony",
+  "wer": 3
  },
  "uniwersyteckie centrum kliniczne": {
   "adres": "https://uck.pl/",
