@@ -1,6 +1,6 @@
 {
- "zaktualizowano": "2026-12-28T04:42:35.440Z",
- "ofert": 308,
+ "zaktualizowano": "2026-12-28T08:14:49.423Z",
+ "ofert": 303,
  "firmy": [
   {
    "nazwa": "Polpharma",
@@ -49,7 +49,7 @@
   {
    "nazwa": "MSD",
    "stan": "HTTP 429",
-   "odwiedzone": 4,
+   "odwiedzone": 3,
    "oferty": [
     {
      "tytul": "Director, EU Regulatory Policy",
@@ -63,7 +63,7 @@
      "widziana": "2026-12-24"
     }
    ],
-   "mapa": 784,
+   "mapa": 0,
    "tytul": "Discover Career Opportunities at MSD | MSD Careers",
    "kandydatow": 20,
    "ok": true,
@@ -295,7 +295,7 @@
     }
    ],
    "tytul": "Search Poland Jobs at Parexel",
-   "kandydatow": 86,
+   "kandydatow": 85,
    "ok": true,
    "ostatnio": "2026-12-28"
   },
@@ -429,6 +429,17 @@
      "widziana": "2026-12-28"
     },
     {
+     "tytul": "Global Study Manager",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-21",
+     "inne": true,
+     "zdalna": false,
+     "url": "https://careers.iconplc.com/job/barcelona/global-study-manager/3784/46565685504",
+     "widziana": "2026-12-28"
+    },
+    {
      "tytul": "Senior/Clinical Trial Manager - Biotech",
      "miasta": [
       "Warszawa",
@@ -438,17 +449,6 @@
      "inne": true,
      "zdalna": false,
      "url": "https://careers.iconplc.com/job/bucharest/senior-clinical-trial-manager-biotech/3784/46672263168",
-     "widziana": "2026-12-28"
-    },
-    {
-     "tytul": "Global Study Manager",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-10-21",
-     "inne": true,
-     "zdalna": false,
-     "url": "https://careers.iconplc.com/job/madrid/global-study-manager/3784/46562888128",
      "widziana": "2026-12-28"
     },
     {
@@ -664,168 +664,14 @@
      "widziana": "2026-12-28"
     },
     {
-     "tytul": "Clinical Trial Associate",
-     "url": "https://pl.jooble.org/desc/4626267304189911927?ckey=clinical+research&rgn=0&pos=93&groupId=47693&elckey=-4441582589671626788&p=2&aq=7048854458929255885&cid=611&jobAge=124&brelb=100&bscr=66.9153&scr=66.9153",
+     "tytul": "Global Study Manager",
      "miasta": [
       "Warszawa"
      ],
-     "data": "2026-12-23",
-     "inne": false,
+     "data": "2026-10-21",
+     "inne": true,
      "zdalna": false,
-     "widziana": "2026-12-28"
-    },
-    {
-     "tytul": "Clinical Data Coordinator I",
-     "url": "https://pl.jooble.org/desc/-5354143006146843786?ckey=koordynator+bada%c5%84+klinicznych&rgn=0&pos=46&groupId=43861&elckey=-8138322880696501303&p=1&aq=-8743124178036392874&cid=611&jobAge=244&brelb=100&bscr=37.559296&scr=37.559296",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-12-18",
-     "inne": false,
-     "zdalna": false,
-     "widziana": "2026-12-28"
-    },
-    {
-     "tytul": "Site Contracts Negotiator I (German Speaker)",
-     "url": "https://pl.jooble.org/desc/44213427699193050?ckey=study+start-up&rgn=0&pos=62&groupId=0&elckey=-4496969233445185754&p=2&aq=3741211657740073892&cid=611&jobAge=292&brelb=100&bscr=55.95601&scr=55.95601",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-12-16",
-     "inne": false,
-     "zdalna": false,
-     "widziana": "2026-12-28"
-    },
-    {
-     "tytul": "Site Contracts Negotiator",
-     "url": "https://pl.jooble.org/desc/5921220825024657039?ckey=study+start-up&rgn=0&pos=74&groupId=0&elckey=-4496969233445185754&p=2&aq=3741211657740073892&cid=611&jobAge=316&brelb=100&bscr=55.91793&scr=55.91793",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-12-15",
-     "inne": false,
-     "zdalna": false,
-     "widziana": "2026-12-28"
-    },
-    {
-     "tytul": "Study Start Up Associate II (Italian Speaker)",
-     "url": "https://pl.jooble.org/desc/2370141269327127404?ckey=clinical+research&rgn=0&pos=28&groupId=47693&elckey=-4441582589671626788&p=1&aq=8384510797666814510&cid=611&jobAge=436&brelb=100&bscr=91.44025&scr=91.44025",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-12-10",
-     "inne": false,
-     "zdalna": false,
-     "widziana": "2026-12-28"
-    },
-    {
-     "tytul": "Senior CRA",
-     "url": "https://pl.jooble.org/desc/-5715433876825382827?ckey=badania+kliniczne&rgn=0&pos=115&groupId=47693&elckey=8682815897629295793&p=3&aq=2027356535839384888&cid=611&jobAge=460&brelb=100&bscr=84.15844&scr=84.15844",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-12-09",
-     "inne": false,
-     "zdalna": false,
-     "widziana": "2026-12-28"
-    },
-    {
-     "tytul": "TMF Specialist I",
-     "url": "https://pl.jooble.org/desc/5297139261046111549?ckey=clinical+research&rgn=0&pos=19&groupId=47693&elckey=-4441582589671626788&p=1&aq=8384510797666814510&cid=611&jobAge=460&brelb=100&bscr=96.18007&scr=96.18007",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-12-09",
-     "inne": false,
-     "zdalna": false,
-     "widziana": "2026-12-28"
-    },
-    {
-     "tytul": "TMF Lead",
-     "url": "https://pl.jooble.org/desc/-4107384204361108953?ckey=clinical+research&rgn=0&pos=29&groupId=47693&elckey=-4441582589671626788&p=1&aq=8384510797666814510&cid=611&jobAge=580&brelb=100&bscr=90.99397&scr=90.99397",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-12-04",
-     "inne": false,
-     "zdalna": false,
-     "widziana": "2026-12-28"
-    },
-    {
-     "tytul": "Clinical Data Coordinator II",
-     "url": "https://pl.jooble.org/desc/2568172840359362638?ckey=clinical+research&rgn=0&pos=13&groupId=47693&elckey=-4441582589671626788&p=1&aq=8384510797666814510&cid=611&jobAge=628&brelb=100&bscr=112.180115&scr=112.180115",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-12-02",
-     "inne": false,
-     "zdalna": false,
-     "widziana": "2026-12-28"
-    },
-    {
-     "tytul": "Clinical System Support Project Manager",
-     "url": "https://pl.jooble.org/desc/-4930639763248954124?ckey=clinical+research&rgn=0&pos=226&groupId=47693&elckey=-4441582589671626788&p=5&aq=6066104103643405580&cid=611&jobAge=628&brelb=100&bscr=48.949158&scr=48.949158",
-     "miasta": [
-      "Gdańsk"
-     ],
-     "data": "2026-12-02",
-     "inne": false,
-     "zdalna": false,
-     "widziana": "2026-12-28"
-    },
-    {
-     "tytul": "Pharmacovigilance Associate",
-     "url": "https://pl.jooble.org/desc/-3666209453203126768?ckey=clinical+research&rgn=0&pos=35&groupId=47693&elckey=-4441582589671626788&p=1&aq=8384510797666814510&cid=611&jobAge=628&brelb=100&bscr=88.29782&scr=88.29782",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-12-02",
-     "inne": false,
-     "zdalna": false,
-     "widziana": "2026-12-28"
-    },
-    {
-     "tytul": "Clinical Study Assistant",
-     "url": "https://pl.jooble.org/desc/-6022046626678649398?ckey=clinical+research&rgn=0&pos=46&groupId=47693&elckey=-4441582589671626788&p=1&aq=8384510797666814510&cid=611&jobAge=652&brelb=100&bscr=85.60965&scr=85.60965",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-12-01",
-     "inne": false,
-     "zdalna": false,
-     "widziana": "2026-12-28"
-    },
-    {
-     "tytul": "Senior Pharmacovigilance Associate",
-     "url": "https://pl.jooble.org/desc/-8080285813523104210?ckey=clinical+research&rgn=0&pos=114&groupId=47693&elckey=-4441582589671626788&p=3&aq=-2193875157536675289&cid=611&jobAge=652&brelb=100&bscr=62.18949&scr=62.18949",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-12-01",
-     "inne": false,
-     "zdalna": false,
-     "widziana": "2026-12-28"
-    },
-    {
-     "tytul": "Global Study Lead",
-     "url": "https://pl.jooble.org/desc/-4002902806320529450?ckey=study+start-up&rgn=0&pos=10&groupId=0&elckey=-4496969233445185754&p=1&aq=491422779501306&cid=611&jobAge=796&brelb=100&bscr=136.18634&scr=136.18634",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-11-25",
-     "inne": false,
-     "zdalna": false,
-     "widziana": "2026-12-28"
-    },
-    {
-     "tytul": "Site Contracts Negotiator II (German speaker)",
-     "url": "https://pl.jooble.org/desc/6846022134444607927?ckey=study+start-up&rgn=0&pos=46&groupId=0&elckey=-4496969233445185754&p=1&aq=491422779501306&cid=611&jobAge=916&brelb=100&bscr=57.003094&scr=57.003094",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-11-20",
-     "inne": false,
-     "zdalna": false,
+     "url": "https://careers.iconplc.com/job/madrid/global-study-manager/3784/46562888128",
      "widziana": "2026-12-28"
     },
     {
@@ -1102,6 +948,105 @@
      "zdalna": false,
      "url": "https://careers.iconplc.com/job/warsaw/lead-site-resourcing/3784/46562886912",
      "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "Clinical Trial Associate",
+     "url": "https://pl.jooble.org/desc/4626267304189911927?ckey=clinical+research&rgn=0&pos=93&groupId=47693&elckey=-4441582589671626788&p=2&aq=7048854458929255885&cid=611&jobAge=124&brelb=100&bscr=66.9153&scr=66.9153",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-23",
+     "inne": false,
+     "zdalna": false,
+     "widziana": "2026-12-28"
+    },
+    {
+     "tytul": "Site Contracts Negotiator I (German Speaker)",
+     "url": "https://pl.jooble.org/desc/44213427699193050?ckey=study+start-up&rgn=0&pos=62&groupId=0&elckey=-4496969233445185754&p=2&aq=3741211657740073892&cid=611&jobAge=292&brelb=100&bscr=55.95601&scr=55.95601",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-16",
+     "inne": false,
+     "zdalna": false,
+     "widziana": "2026-12-28"
+    },
+    {
+     "tytul": "Site Contracts Negotiator",
+     "url": "https://pl.jooble.org/desc/5921220825024657039?ckey=study+start-up&rgn=0&pos=74&groupId=0&elckey=-4496969233445185754&p=2&aq=3741211657740073892&cid=611&jobAge=316&brelb=100&bscr=55.91793&scr=55.91793",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-15",
+     "inne": false,
+     "zdalna": false,
+     "widziana": "2026-12-28"
+    },
+    {
+     "tytul": "Clinical System Support Project Manager",
+     "url": "https://pl.jooble.org/desc/-4930639763248954124?ckey=clinical+research&rgn=0&pos=226&groupId=47693&elckey=-4441582589671626788&p=5&aq=6066104103643405580&cid=611&jobAge=628&brelb=100&bscr=48.949158&scr=48.949158",
+     "miasta": [
+      "Gdańsk"
+     ],
+     "data": "2026-12-02",
+     "inne": false,
+     "zdalna": false,
+     "widziana": "2026-12-28"
+    },
+    {
+     "tytul": "Pharmacovigilance Associate",
+     "url": "https://pl.jooble.org/desc/-3666209453203126768?ckey=clinical+research&rgn=0&pos=35&groupId=47693&elckey=-4441582589671626788&p=1&aq=8384510797666814510&cid=611&jobAge=628&brelb=100&bscr=88.29782&scr=88.29782",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-02",
+     "inne": false,
+     "zdalna": false,
+     "widziana": "2026-12-28"
+    },
+    {
+     "tytul": "Clinical Study Assistant",
+     "url": "https://pl.jooble.org/desc/-6022046626678649398?ckey=clinical+research&rgn=0&pos=46&groupId=47693&elckey=-4441582589671626788&p=1&aq=8384510797666814510&cid=611&jobAge=652&brelb=100&bscr=85.60965&scr=85.60965",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-01",
+     "inne": false,
+     "zdalna": false,
+     "widziana": "2026-12-28"
+    },
+    {
+     "tytul": "Senior Pharmacovigilance Associate",
+     "url": "https://pl.jooble.org/desc/-8080285813523104210?ckey=clinical+research&rgn=0&pos=114&groupId=47693&elckey=-4441582589671626788&p=3&aq=-2193875157536675289&cid=611&jobAge=652&brelb=100&bscr=62.18949&scr=62.18949",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-01",
+     "inne": false,
+     "zdalna": false,
+     "widziana": "2026-12-28"
+    },
+    {
+     "tytul": "Global Study Lead",
+     "url": "https://pl.jooble.org/desc/-4002902806320529450?ckey=study+start-up&rgn=0&pos=10&groupId=0&elckey=-4496969233445185754&p=1&aq=491422779501306&cid=611&jobAge=796&brelb=100&bscr=136.18634&scr=136.18634",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-11-25",
+     "inne": false,
+     "zdalna": false,
+     "widziana": "2026-12-28"
+    },
+    {
+     "tytul": "Site Contracts Negotiator II (German speaker)",
+     "url": "https://pl.jooble.org/desc/6846022134444607927?ckey=study+start-up&rgn=0&pos=46&groupId=0&elckey=-4496969233445185754&p=1&aq=491422779501306&cid=611&jobAge=916&brelb=100&bscr=57.003094&scr=57.003094",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-11-20",
+     "inne": false,
+     "zdalna": false,
+     "widziana": "2026-12-28"
     }
    ],
    "tytul": "Search Poland Jobs at ICON",
@@ -1543,7 +1488,7 @@
   {
    "nazwa": "Narodowy Instytut Onkologii (Gliwice)",
    "stan": "",
-   "odwiedzone": 5,
+   "odwiedzone": 2,
    "oferty": [
     {
      "tytul": "Specjalisty biostatystyk/bioinformatyk inżynieryjno-techniczny",
@@ -1558,7 +1503,7 @@
     }
    ],
    "tytul": "Narodowy Instytut Onkologii im. Marii Skłodowskiej-Curie – Państwowy Instytut Badawczy – O",
-   "kandydatow": 7,
+   "kandydatow": 4,
    "ok": true,
    "ostatnio": "2026-12-28"
   },
@@ -1709,12 +1654,11 @@
   },
   {
    "nazwa": "CWBK Bydgoszcz, Collegium Medicum UMK",
-   "stan": "nie znaleziono strony kariery",
-   "odwiedzone": 2,
+   "stan": "page.goto: Timeout 25000ms exceeded.",
+   "odwiedzone": 0,
    "oferty": [],
-   "tytul": "Centrum Wsparcia Badań Klinicznych UMK CM",
    "kandydatow": 0,
-   "ok": true,
+   "ok": false,
    "ostatnio": "2026-12-28"
   },
   {
@@ -2065,7 +2009,7 @@
     }
    ],
    "tytul": "Bayer Careers",
-   "kandydatow": 5,
+   "kandydatow": 6,
    "ok": true,
    "ostatnio": "2026-12-28"
   },
@@ -2095,7 +2039,7 @@
    "stan": "HTTP 403",
    "odwiedzone": 9,
    "oferty": [],
-   "tytul": "Loading https://www.boehringer-ingelheim.com/careers//",
+   "tytul": "Poland - BoehringerPRD Jobs",
    "kandydatow": 21,
    "ok": true,
    "ostatnio": "2026-12-28"
@@ -2116,7 +2060,7 @@
    "odwiedzone": 9,
    "oferty": [],
    "tytul": "Find Your Career with Eli Lilly | Lilly Careers",
-   "kandydatow": 4,
+   "kandydatow": 2,
    "ok": true,
    "ostatnio": "2026-12-28"
   },
@@ -2911,7 +2855,7 @@
    "odwiedzone": 5,
    "oferty": [],
    "tytul": "4WSK",
-   "kandydatow": 15,
+   "kandydatow": 12,
    "ok": true,
    "ostatnio": "2026-12-28"
   },
@@ -3459,12 +3403,13 @@
   },
   {
    "nazwa": "Narodowy Instytut Kardiologii",
-   "stan": "HTTP 508",
-   "odwiedzone": 0,
+   "stan": "",
+   "odwiedzone": 5,
    "oferty": [],
-   "kandydatow": 0,
-   "ok": false,
-   "ostatnio": "2026-12-27"
+   "tytul": "Narodowy Instytut Kardiologii - Państwowy Instytut Badawczy - Strona główna",
+   "kandydatow": 20,
+   "ok": true,
+   "ostatnio": "2026-12-28"
   },
   {
    "nazwa": "Instytut Hematologii i Transfuzjologii",
@@ -3480,7 +3425,7 @@
    "odwiedzone": 5,
    "oferty": [],
    "tytul": "CZD Warszawa",
-   "kandydatow": 7,
+   "kandydatow": 6,
    "ok": true,
    "ostatnio": "2026-12-28"
   },
@@ -3555,7 +3500,7 @@
   {
    "nazwa": "Uniwersytet Medyczny w Łodzi",
    "stan": "",
-   "odwiedzone": 5,
+   "odwiedzone": 4,
    "oferty": [],
    "tytul": "Uniwersytet Medyczny w Łodzi - największa uczelnia medyczna w Polsce",
    "kandydatow": 2,
@@ -3614,11 +3559,11 @@
   },
   {
    "nazwa": "Phlexglobal",
-   "stan": "",
-   "odwiedzone": 9,
+   "stan": "HTTP 429",
+   "odwiedzone": 7,
    "oferty": [],
    "tytul": "Phlexglobal | Industry-Leading Trial Master File Solutions",
-   "kandydatow": 0,
+   "kandydatow": 1,
    "ok": true,
    "ostatnio": "2026-12-28"
   },
@@ -3871,7 +3816,7 @@
      "miasta": [
       "Warszawa"
      ],
-     "data": "2026-12-27",
+     "data": "2026-12-28",
      "inne": true,
      "zdalna": false,
      "url": "https://careers.fortrea.com/us/en/job/264734/Principal-Biostatistician",
@@ -4409,7 +4354,7 @@
    "odwiedzone": 5,
    "oferty": [],
    "tytul": "Strona główna - Penta Hospitals Polska",
-   "kandydatow": 19,
+   "kandydatow": 17,
    "ok": true,
    "ostatnio": "2026-12-28"
   },
@@ -4523,11 +4468,13 @@
   },
   {
    "nazwa": "Państwowy Instytut Medyczny MSWiA",
-   "stan": "page.goto: Timeout 25000ms exceeded.",
-   "odwiedzone": 0,
+   "stan": "",
+   "odwiedzone": 4,
    "oferty": [],
+   "tytul": "Strona główna Państwowego Instytutu Medycznego MSWiA - Państwowy Instytut Medyczny MSWiA -",
    "kandydatow": 0,
-   "ok": false
+   "ok": true,
+   "ostatnio": "2026-12-28"
   },
   {
    "nazwa": "Centrum Onkologii Ziemi Lubelskiej",
@@ -4581,12 +4528,11 @@
   },
   {
    "nazwa": "Collegium Medicum UMK (Bydgoszcz)",
-   "stan": "",
-   "odwiedzone": 5,
+   "stan": "page.goto: Timeout 25000ms exceeded.",
+   "odwiedzone": 0,
    "oferty": [],
-   "tytul": "Collegium Medicum UMK",
-   "kandydatow": 2,
-   "ok": true,
+   "kandydatow": 0,
+   "ok": false,
    "ostatnio": "2026-12-28"
   },
   {
@@ -5116,7 +5062,7 @@
    "odwiedzone": 9,
    "oferty": [],
    "tytul": "Search Jobs | Siemens Healthineers",
-   "kandydatow": 55,
+   "kandydatow": 53,
    "ok": true,
    "ostatnio": "2026-12-28"
   },
@@ -5176,7 +5122,7 @@
    "odwiedzone": 9,
    "oferty": [],
    "tytul": "Careers - Join Allucent and Build a Successful Future",
-   "kandydatow": 59,
+   "kandydatow": 73,
    "ok": true,
    "ostatnio": "2026-12-28"
   },
@@ -5235,7 +5181,7 @@
    "oferty": [],
    "mapa": 0,
    "tytul": "Clinical Trial Manager Jobs: Research Pharmacovigilance | Clario",
-   "kandydatow": 2,
+   "kandydatow": 3,
    "ok": true,
    "ostatnio": "2026-12-28"
   },
@@ -5319,7 +5265,7 @@
    "odwiedzone": 9,
    "oferty": [],
    "tytul": "Labcorp Careers",
-   "kandydatow": 24,
+   "kandydatow": 22,
    "ok": true,
    "ostatnio": "2026-12-28"
   },
