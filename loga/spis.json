@@ -62,12 +62,6 @@
   "stan": "ok",
   "plik": "c6cc229e2639.png"
  },
- "aethercore": {
-  "adres": "",
-  "dnia": "2026-12-28",
-  "stan": "nieznany adres",
-  "wer": 3
- },
  "affidea": {
   "adres": "https://affidea.pl/",
   "dnia": "2026-12-24",
@@ -85,12 +79,6 @@
   "dnia": "2026-12-24",
   "stan": "ok",
   "plik": "b751d4e35793.png"
- },
- "aixial group": {
-  "adres": "https://www.aixialgroup.com/",
-  "dnia": "2026-12-28",
-  "stan": "HTTP 403",
-  "wer": 3
  },
  "alimentiv": {
   "adres": "https://www.alimentiv.com/",
@@ -153,12 +141,6 @@
   "dnia": "2026-12-24",
   "stan": "ok",
   "plik": "974c6fd40246.png"
- },
- "antal": {
-  "adres": "https://antal.pl/",
-  "dnia": "2026-12-28",
-  "stan": "HTTP 403",
-  "wer": 3
  },
  "aop health": {
   "adres": "https://www.aop-health.com/",
@@ -244,18 +226,6 @@
   "stan": "ok",
   "wer": 2,
   "plik": "f7c24821f67c.png"
- },
- "beigene": {
-  "adres": "https://beonemedicines.com/",
-  "dnia": "2026-12-28",
-  "stan": "HTTP 403",
-  "wer": 3
- },
- "beone medicines": {
-  "adres": "https://beonemedicines.com/",
-  "dnia": "2026-12-28",
-  "stan": "HTTP 403",
-  "wer": 3
  },
  "berlin chemie menarini": {
   "adres": "https://www.berlin-chemie.pl/",
@@ -1303,18 +1273,6 @@
   "stan": "ok",
   "plik": "29f5af179392.png"
  },
- "globaldev group": {
-  "adres": "https://globaldev.tech/",
-  "dnia": "2026-12-28",
-  "stan": "HTTP 403",
-  "wer": 3
- },
- "grafton": {
-  "adres": "https://pl.grafton.com/",
-  "dnia": "2026-12-28",
-  "stan": "brak dużej ikony",
-  "wer": 3
- },
  "grifols": {
   "adres": "https://www.grifols.com/",
   "dnia": "2026-12-24",
@@ -1820,12 +1778,6 @@
   "stan": "ok",
   "plik": "642584cc2b5b.png"
  },
- "milestone one": {
-  "adres": "",
-  "dnia": "2026-12-28",
-  "stan": "nieznany adres",
-  "wer": 3
- },
  "mim fertility": {
   "adres": "https://mimfertility.ai/",
   "dnia": "2026-12-24",
@@ -1898,12 +1850,6 @@
   "dnia": "2026-12-24",
   "stan": "ok",
   "plik": "9ef32f7c17a5.png"
- },
- "neuca": {
-  "adres": "https://neuca.pl/",
-  "dnia": "2026-12-28",
-  "stan": "HTTP 403",
-  "wer": 3
  },
  "neuro care centrum medyczne": {
   "adres": "https://www.neuro-care.pl/",
@@ -1995,12 +1941,6 @@
   "stan": "ok",
   "plik": "8cda81af965f.png"
  },
- "opis": {
-  "adres": "https://www.opisresearch.com/",
-  "dnia": "2026-12-28",
-  "stan": "The operation was aborted due to timeout",
-  "wer": 3
- },
  "optimapharm": {
   "adres": "https://optimapharmgroup.com/",
   "dnia": "2026-12-24",
@@ -2073,12 +2013,6 @@
   "stan": "ok",
   "wer": 3,
   "plik": "4806ad37040f.png"
- },
- "pharmbiotest poland": {
-  "adres": "https://pharmbiotest.com/",
-  "dnia": "2026-12-28",
-  "stan": "HTTP 403",
-  "wer": 3
  },
  "phastar": {
   "adres": "https://phastar.com/",
@@ -2256,12 +2190,6 @@
   "stan": "ok",
   "wer": 3,
   "plik": "87a1b7daa2a3.png"
- },
- "red sky": {
-  "adres": "",
-  "dnia": "2026-12-28",
-  "stan": "nieznany adres",
-  "wer": 3
  },
  "regeneron": {
   "adres": "https://careers.regeneron.com/",
@@ -2493,18 +2421,6 @@
   "stan": "ok",
   "plik": "dfeaab657d2b.png"
  },
- "talent flow": {
-  "adres": "",
-  "dnia": "2026-12-28",
-  "stan": "nieznany adres",
-  "wer": 3
- },
- "talentflow": {
-  "adres": "",
-  "dnia": "2026-12-28",
-  "stan": "nieznany adres",
-  "wer": 3
- },
  "teva": {
   "adres": "https://careers.teva/",
   "dnia": "2026-12-28",
@@ -2549,12 +2465,6 @@
   "dnia": "2026-12-24",
   "stan": "ok",
   "plik": "981eb32ccc51.png"
- },
- "uniwersytecki szpital kliniczny": {
-  "adres": "https://www.usk.opole.pl/",
-  "dnia": "2026-12-28",
-  "stan": "brak dużej ikony",
-  "wer": 3
  },
  "uniwersyteckie centrum kliniczne": {
   "adres": "https://uck.pl/",
@@ -2620,35 +2530,17 @@
   "stan": "robots",
   "wer": 3
  },
- "urząd rejestracji produktów leczniczych wyrobów medycznych": {
-  "adres": "",
-  "dnia": "2026-12-28",
-  "stan": "nieznany adres",
-  "wer": 3
- },
  "usp zdrowie": {
   "adres": "https://uspzdrowie.pl/",
   "dnia": "2026-12-24",
   "stan": "ok",
   "plik": "e23398d71956.png"
  },
- "vascowork": {
-  "adres": "",
-  "dnia": "2026-12-28",
-  "stan": "nieznany adres",
-  "wer": 3
- },
  "vaxican": {
   "adres": "https://www.vaxican.com/",
   "dnia": "2026-12-24",
   "stan": "ok",
   "plik": "3fb6e3811147.png"
- },
- "vb idea": {
-  "adres": "",
-  "dnia": "2026-12-28",
-  "stan": "nieznany adres",
-  "wer": 3
  },
  "veeva systems": {
   "adres": "https://www.veeva.com/",

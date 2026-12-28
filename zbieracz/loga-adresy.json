@@ -104,7 +104,8 @@
  ],
  "NEUCA": [
   "https://neuca.pl/",
-  "https://www.neuca.pl/"
+  "https://www.neuca.pl/",
+  "https://kariera.neuca.pl/"
  ],
  "Medison Pharma": "https://www.medisonpharma.com/",
  "Aixial Group": "https://www.aixialgroup.com/",
@@ -122,11 +123,17 @@
   "https://www.freseniusmedicalcare.com/",
   "https://freseniusmedicalcare.com/"
  ],
- "Antal": "https://antal.pl/",
+ "Antal": [
+  "https://antal.pl/",
+  "https://www.antal.com/"
+ ],
  "Aspen Pharma": "https://www.aspenpharma.com/",
  "Johnson & Johnson Private": "https://www.jnj.com/",
  "LILT": "https://lilt.com/",
- "Grafton": "https://pl.grafton.com/",
+ "Grafton": [
+  "https://pl.grafton.com/",
+  "https://www.grafton.com/"
+ ],
  "SciencePharma": [
   "https://sciencepharma.com/",
   "https://www.qbdgroup.com/"
@@ -135,9 +142,39 @@
  "Theramex": "https://www.theramex.com/",
  "SGS": "https://www.sgs.com/",
  "Adecco": "https://www.adecco.com/",
- "Globaldev Group": "https://globaldev.tech/",
+ "Globaldev Group": [
+  "https://globaldev.tech/",
+  "https://www.globaldev.tech/"
+ ],
  "Astellas Pharma": "https://www.astellas.com/",
  "Med Communications International": "https://www.medcommunications.com/",
- "OPIS": "https://www.opisresearch.com/",
- "Humaneva / Pratia": "https://www.pratia.com/"
+ "OPIS": [
+  "https://www.opisresearch.com/",
+  "https://opisresearch.com/"
+ ],
+ "Humaneva / Pratia": "https://www.pratia.com/",
+ "VB Idea": "https://vbidea.pl/",
+ "VascoWork": "https://vascowork.com/",
+ "Talent Flow": [
+  "https://talentflow.pl/"
+ ],
+ "talentflow": [
+  "https://talentflow.pl/"
+ ],
+ "Milestone One": [
+  "https://milestoneone.com/",
+  "https://www.milestoneone.com/"
+ ],
+ "Urząd Rejestracji Produktów Leczniczych, Wyrobów Medycznych": [
+  "https://www.urpl.gov.pl/",
+  "https://www.gov.pl/web/urpl"
+ ],
+ "Uniwersytecki Szpital Kliniczny": [
+  "https://www.usk.opole.pl/",
+  "https://usk.opole.pl/"
+ ],
+ "Pharmbiotest Poland": [
+  "https://pharmbiotest.com/",
+  "https://pharmbiotest.pl/"
+ ]
 }
