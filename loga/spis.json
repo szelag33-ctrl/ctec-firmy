@@ -1323,13 +1323,6 @@
   "stan": "HTTP 403",
   "wer": 3
  },
- "grafton": {
-  "adres": "https://pl.grafton.com/",
-  "dnia": "2026-12-28",
-  "stan": "ok",
-  "wer": 3,
-  "plik": "08f404c7db6b.png"
- },
  "grifols": {
   "adres": "https://www.grifols.com/",
   "dnia": "2026-12-24",
@@ -1544,18 +1537,6 @@
   "dnia": "2026-12-24",
   "stan": "ok",
   "plik": "cd645868eee3.png"
- },
- "johnson johnson": {
-  "adres": "https://www.jnj.com/",
-  "dnia": "2026-12-28",
-  "stan": "brak dużej ikony",
-  "wer": 3
- },
- "johnson johnson private": {
-  "adres": "https://www.jnj.com/",
-  "dnia": "2026-12-28",
-  "stan": "brak dużej ikony",
-  "wer": 3
  },
  "jss medical research": {
   "adres": "https://jssresearch.com/",
@@ -2575,12 +2556,6 @@
   "dnia": "2026-12-24",
   "stan": "ok",
   "plik": "981eb32ccc51.png"
- },
- "uniwersytecki szpital kliniczny": {
-  "adres": "https://www.usk.opole.pl/",
-  "dnia": "2026-12-28",
-  "stan": "fetch failed",
-  "wer": 3
  },
  "uniwersyteckie centrum kliniczne": {
   "adres": "https://uck.pl/",

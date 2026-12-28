@@ -4,8 +4,8 @@ const fs = require('fs'), path = require('path');
 let pw; try { pw = require('playwright-core'); } catch { pw = require('playwright'); }
 const ROOT = path.join(__dirname, '..'), KAT = path.join(ROOT, 'loga'), SPIS = path.join(KAT, 'spis.json'), UA = 'CTEC-jobs/1.0 (+https://www.ct-ec.eu/jobs/)', DZIS = new Date().toISOString().slice(0, 10), KONIEC = Date.now() + (+process.env.MIN || 14) * 60e3;
 const norma = s => s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim(); // tak samo jak w oferty.php
-const POMIN = /^(angelius|neurologiczny nzoz|linden|cwbk poznań)/; // znaleziona ikona nie jest logotypem
-const TYLKO_NAGLOWEK = /^(precision for medicine|biostat)$/; // ikona tych stron nie jest logotypem, bierzemy logo z nagłówka
+const POMIN = /^(angelius|neurologiczny nzoz|linden|leo pharma|instytut matki i dziecka|cwbk pomorski|cwbk szczecin|cwbk poznań)/; // znaleziona ikona nie jest logotypem
+const TYLKO_NAGLOWEK = /^(precision for medicine|biostat|grafton)$/; // ikona tych stron nie jest logotypem, bierzemy logo z nagłówka
 const wiek = d => (Date.parse(DZIS) - Date.parse(d)) / 864e5;
 const get = (u, ms = 15e3) => fetch(u, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(ms) });
 const OBCE = /myworkdayjobs\.com|smartrecruiters\.com|greenhouse\.io|lever\.co|ashbyhq\.com|teamtailor\.com|icims\.com|traffit|pracujunas|psbk\.abm|elevato|eightfold/; // to logo systemu, nie firmy
@@ -19,8 +19,8 @@ async function ikony(u) {
   let n = 0; for (const m of h.matchAll(/<img\b[^>]*>/gi)) { if (!/logo/i.test(m[0]) || /partner|client|award|footer|iso|unia|fundusz|bip/i.test(m[0])) continue; const x = (m[0].match(/\s(?:data-src|src)\s*=\s*["']([^"']+)/i) || [])[1]; if (x && !/^data:/.test(x) && n++ < 2) K.push([abs(x), 10 - n]); } // zapas: logo z nagłówka strony
   return K.filter(k => k[0]).sort((a, b) => b[1] - a[1]).slice(0, 9).map(k => k[0]);
 }
-const RYSUJ = async ({ src, svg, min, zrzut }) => { const m = new Image(); m.src = src; try { await m.decode(); } catch { return null; } if (!svg && Math.max(m.naturalWidth, m.naturalHeight) < min) return null;
-            const c = document.createElement('canvas'); c.width = c.height = 128; const g = c.getContext('2d', { willReadFrequently: true }), W = m.naturalWidth || 128, H = m.naturalHeight || 128; if (W / H > 7 || H / W > 3) return null;
+const RYSUJ = async ({ src, svg, min, zrzut, szer = 7 }) => { const m = new Image(); m.src = src; try { await m.decode(); } catch { return null; } if (!svg && Math.max(m.naturalWidth, m.naturalHeight) < min) return null;
+            const c = document.createElement('canvas'); c.width = c.height = 128; const g = c.getContext('2d', { willReadFrequently: true }), W = m.naturalWidth || 128, H = m.naturalHeight || 128; if (W / H > szer || H / W > 3) return null;
             const s = Math.min(128 / W, 128 / H); g.imageSmoothingQuality = 'high'; g.drawImage(m, (128 - W * s) / 2, (128 - H * s) / 2, W * s, H * s);
             const q = g.getImageData(0, 0, 128, 128).data; let n = 0, jas = 0; for (let i = 0; i < q.length; i += 4) if (q[i + 3] > 100) { n++; jas += (q[i] * .3 + q[i + 1] * .59 + q[i + 2] * .11); } if (n < 200) return null; const j = jas / n;
             if (n > (zrzut ? 0 : 16000) && j > 250) return null; // pusty biały kwadrat
@@ -29,10 +29,10 @@ const RYSUJ = async ({ src, svg, min, zrzut }) => { const m = new Image(); m.src
 // logo z nagłówka strony (także SVG wpisane w kod), gdy firma nie podaje ikony
 async function naglowek(b, p, u) {
   const c = await b.newContext({ userAgent: UA, viewport: { width: 1280, height: 800 }, deviceScaleFactor: 2 }); try { const q = await c.newPage(), o = await q.goto(u, { waitUntil: 'domcontentloaded', timeout: 25e3 }); if (!o || o.status() >= 400) throw Error('HTTP ' + (o ? o.status() : '?')); await q.waitForTimeout(3000);
-    const ok = await q.evaluate(() => { const zly = /partner|client|klient|award|iso|unia|fundusz|bip|cookie|consent|onetrust/i, op = e => [e.id, e.getAttribute('class'), e.getAttribute('alt'), e.getAttribute('src'), e.getAttribute('aria-label'), e.getAttribute('title')].join(' ');
-      for (const e of document.querySelectorAll('img,svg')) { const r = e.getBoundingClientRect(); if (r.width < 24 || r.height < 14 || r.width > 600 || r.height > 260 || r.top < 0 || r.top > 260 || r.left > 900 || r.width / r.height > 7) continue; const a = e.closest('a'), dom = a && new URL(a.href, location.href).hostname === location.hostname && new URL(a.href, location.href).pathname.length < 5, t = [e, e.parentElement, a, a && a.parentElement].filter(Boolean).map(op).join(' ');
+    const ok = await q.evaluate(() => { const zly = /partner|client|klient|award|\biso\b|unia|fundusz|bip|cookie|consent|onetrust/i, op = e => [e.id, e.getAttribute('class'), e.getAttribute('alt'), e.getAttribute('src'), e.getAttribute('aria-label'), e.getAttribute('title')].join(' ');
+      for (const e of document.querySelectorAll('img,svg')) { const r = e.getBoundingClientRect(); if (r.width < 24 || r.height < 14 || r.width > 600 || r.height > 260 || r.top < 0 || r.top > 260 || r.left > 900 || r.width / r.height > 11) continue; const a = e.closest('a'), dom = a && new URL(a.href, location.href).hostname === location.hostname && new URL(a.href, location.href).pathname.length < 5, t = [e, e.parentElement, a, a && a.parentElement].filter(Boolean).map(op).join(' ');
         if (zly.test(t) || !(/logo|brand/i.test(t) || dom)) continue; e.setAttribute('data-ctec-logo', '1'); return true; } return false; });
-    if (!ok) return null; const d = await q.locator('[data-ctec-logo]').first().screenshot({ timeout: 8000 }); return await p.evaluate(RYSUJ, { src: 'data:image/png;base64,' + d.toString('base64'), svg: false, min: 32, zrzut: true });
+    if (!ok) { console.log('nagłówek bez logo', u); return null; } const d = await q.locator('[data-ctec-logo]').first().screenshot({ timeout: 8000 }); return await p.evaluate(RYSUJ, { src: 'data:image/png;base64,' + d.toString('base64'), svg: false, min: 32, zrzut: true, szer: 11 });
   } finally { await c.close(); } }
 // otwarta baza Wikidata/Wikimedia Commons: logo tylko, gdy oficjalna strona w bazie to ta sama domena; dla firmy bez znanego adresu tylko jedno dokładne trafienie w nazwę
 const dom = u => { try { return new URL(u).hostname.replace(/^www\./, '').split('.').slice(-2).join('.'); } catch { return ''; } };
@@ -42,7 +42,7 @@ async function wikidata(nazwa, adresy) {
   const E = Object.values((await wd({ action: 'wbgetentities', ids: ids.map(x => x.id).join('|'), props: 'claims|labels|aliases|descriptions' })).entities || {}), w = (e, k) => (e.claims?.[k] || []).filter(x => x.rank !== 'deprecated' && !x.qualifiers?.P582).sort((a, b) => (b.rank === 'preferred') - (a.rank === 'preferred')).map(x => x.mainsnak?.datavalue?.value).filter(Boolean);
   const T = E.filter(e => adresy.length ? w(e, 'P856').some(x => adresy.some(a => dom(a) === dom(x))) : [...Object.values(e.labels || {}), ...Object.values(e.aliases || {}).flat()].some(x => norma(x.value) === norma(q)) && w(e, 'P856').length && /compan|pharma|biotech|firm|business|corporation|enterprise|hospital|research organi[sz]ation/i.test(e.descriptions?.en?.value || ''));
   if (!T.length || (!adresy.length && T.length > 1)) return null; return { adres: w(T[0], 'P856')[0], logo: w(T[0], 'P154')[0] }; }
-async function commons(p, plik) { const r = await get('https://commons.wikimedia.org/wiki/Special:FilePath/' + encodeURIComponent(plik) + '?width=330'); if (!r.ok) return null; const d = Buffer.from(await r.arrayBuffer()), ty = (r.headers.get('content-type') || '').split(';')[0]; return /^image\/(png|jpeg|svg\+xml|webp)$/.test(ty) ? p.evaluate(RYSUJ, { src: `data:${ty};base64,` + d.toString('base64'), svg: /svg/.test(ty), min: 48 }) : null; }
+async function commons(p, plik) { const r = await get('https://commons.wikimedia.org/wiki/Special:FilePath/' + encodeURIComponent(plik) + '?width=330'); if (!r.ok) return null; const d = Buffer.from(await r.arrayBuffer()), ty = (r.headers.get('content-type') || '').split(';')[0]; return /^image\/(png|jpeg|svg\+xml|webp)$/.test(ty) ? p.evaluate(RYSUJ, { src: `data:${ty};base64,` + d.toString('base64'), svg: /svg/.test(ty), min: 48, szer: 11 }) : null; }
 (async () => {
   fs.mkdirSync(KAT, { recursive: true }); let S = {}; try { S = JSON.parse(fs.readFileSync(SPIS, 'utf8')); } catch {}
   const Z = new Map(), ZAP = {}, dod = (n, u) => { const k = norma(n.replace(/\s*\([^)]*\)$/, '')); if (k && !POMIN.test(k) && /^https:/.test(u) && !OBCE.test(new URL(u).hostname) && (!/(^|\.)abm\.gov\.pl$/.test(new URL(u).hostname) || /^agencja/.test(k)) && !Z.has(k)) Z.set(k, new URL(u).origin + '/'); };
