@@ -139,6 +139,9 @@ async function firma(ctx, f, dawne = []) {
   }
   w.kandydatow = kand.size;
   const L = [...kand.values()].sort((a, b) => KLIN.test(b.t) - KLIN.test(a.t)).slice(0, global ? 70 : MAX_OFERT), po = new Set();
+  // strona może przerwać („za dużo zapytań”): na zmianę oferty najdawniej potwierdzone i jeszcze nieznane, żeby każda doczekała się sprawdzenia
+  const wid = new Map(dawne.map(o => [o.url, o.widziana || ''])), znane = L.filter(k => wid.has(k.u)).sort((a, b) => wid.get(a.u).localeCompare(wid.get(b.u))), inne = L.filter(k => !wid.has(k.u)); L.length = 0;
+  while (znane.length || inne.length) { if (znane.length) L.push(znane.shift()); if (inne.length) L.push(inne.shift()); }
   let odm = 0, obce = 0; const nie = (t, p) => { if (KLIN.test(t)) console.log(`   - ${f.nazwa}: ${t.slice(0, 80)} [${p}]`); };
   for (const k of L) {
     if (Date.now() - T0 > NA_FIRME) { w.stan = w.stan || 'limit czasu'; break; }
@@ -185,7 +188,7 @@ async function firma(ctx, f, dawne = []) {
       if (w.ok) { // niepełna odpowiedź strony: oferta znika dopiero po 3 dniach bez śladu
         for (const o of w.oferty) o.widziana = DZIS;
         const mam = new Set(w.oferty.map(o => o.url));
-        for (const o of s?.oferty || []) { const kiedy = o.widziana || s.ostatnio; if (!mam.has(o.url) && !NIE.test(o.tytul) && kiedy && wiek(kiedy) < (/myworkdayjobs\.com/.test(o.url) ? 7 : 3)) w.oferty.push({ ...o, widziana: kiedy }); }
+        for (const o of s?.oferty || []) { const kiedy = o.widziana || s.ostatnio; if (!mam.has(o.url) && !NIE.test(o.tytul) && kiedy && wiek(kiedy) < (/myworkdayjobs\.com/.test(o.url) ? 7 : /429|403|limit czasu/.test(w.stan) ? 10 : 3)) w.oferty.push({ ...o, widziana: kiedy }); }
       }
       for (const o of w.oferty) if (!o.data) { const p = s?.oferty.find(x => x.url === o.url); o.data = p?.data || ''; }
       delete w.kariera; wyn.push(w); console.log(`${w.ok ? 'OK ' : 'NIE'} ${f.nazwa} | stron ${w.odwiedzone || 0}, kandydatów ${w.kandydatow || 0}${w.mapa ? ', mapa ' + w.mapa : ''}, ofert ${w.oferty.length} ${w.stan}`); }

@@ -1,6 +1,6 @@
 {
  "zaktualizowano": "2026-12-28T04:42:35.440Z",
- "ofert": 283,
+ "ofert": 308,
  "firmy": [
   {
    "nazwa": "Polpharma",
@@ -827,6 +827,281 @@
      "inne": false,
      "zdalna": false,
      "widziana": "2026-12-28"
+    },
+    {
+     "tytul": "Clinical Associate",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-10",
+     "inne": false,
+     "zdalna": false,
+     "url": "https://careers.iconplc.com/job/warsaw/clinical-associate/3784/47646291840",
+     "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "Integrated Timelines Study Manager",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-07",
+     "inne": true,
+     "zdalna": false,
+     "url": "https://careers.iconplc.com/job/reading/integrated-timelines-study-manager/3784/47490283968",
+     "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "Clinical Data Coordinator II",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-02",
+     "inne": false,
+     "zdalna": false,
+     "url": "https://careers.iconplc.com/job/warsaw/clinical-data-coordinator-ii/3784/47427697792",
+     "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "Senior Medical Writer",
+     "miasta": [
+      "Gdańsk"
+     ],
+     "data": "2026-11-17",
+     "inne": true,
+     "zdalna": false,
+     "url": "https://careers.iconplc.com/job/reading/senior-medical-writer/3784/46989304256",
+     "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "RWE Senior Medical Writer",
+     "miasta": [
+      "Gdańsk"
+     ],
+     "data": "2026-11-09",
+     "inne": true,
+     "zdalna": false,
+     "url": "https://careers.iconplc.com/job/reading/rwe-senior-medical-writer/3784/46750137984",
+     "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "Senior CRA",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-09",
+     "inne": false,
+     "zdalna": false,
+     "url": "https://careers.iconplc.com/job/warsaw/senior-cra/3784/46621868864",
+     "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "TMF Lead",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-11-23",
+     "inne": true,
+     "zdalna": false,
+     "url": "https://careers.iconplc.com/job/warsaw/tmf-lead/3784/47165720000",
+     "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "Clinical Research Coordinator",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-15",
+     "inne": false,
+     "zdalna": false,
+     "url": "https://careers.iconplc.com/job/warsaw/clinical-research-coordinator/3784/46562886528",
+     "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "Study Start Up Associate II (Italian Speaker)",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-10",
+     "inne": true,
+     "zdalna": false,
+     "url": "https://careers.iconplc.com/job/warsaw/study-start-up-associate-ii-italian-speaker/3784/46562885312",
+     "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "Principal Biostatistician",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-10-01",
+     "inne": true,
+     "zdalna": false,
+     "url": "https://careers.iconplc.com/job/warsaw/principal-biostatistician/3784/46565690112",
+     "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "Clinical Data Coordinator I",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-18",
+     "inne": false,
+     "zdalna": false,
+     "url": "https://careers.iconplc.com/job/warsaw/clinical-data-coordinator-i/3784/47870339136",
+     "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "Senior Medical Writer",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-11-11",
+     "inne": true,
+     "zdalna": false,
+     "url": "https://careers.iconplc.com/job/swansea/senior-medical-writer/3784/46565687232",
+     "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "Site Management Associate",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-01",
+     "inne": false,
+     "zdalna": false,
+     "url": "https://careers.iconplc.com/job/warsaw/site-management-associate/3784/46565685952",
+     "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "Global Clinical Delivery Manager",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-21",
+     "inne": true,
+     "zdalna": false,
+     "url": "https://careers.iconplc.com/job/sofia/global-clinical-delivery-manager/3784/46565685824",
+     "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "Site Management Associate II with German",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-21",
+     "inne": true,
+     "zdalna": false,
+     "url": "https://careers.iconplc.com/job/sofia/site-management-associate-ii-with-german/3784/47953192960",
+     "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "Clinical Trial Supply Manager",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-17",
+     "inne": true,
+     "zdalna": false,
+     "url": "https://careers.iconplc.com/job/warsaw/clinical-trial-supply-manager/3784/47851506176",
+     "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "Clinical Supplies Project Manager",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-17",
+     "inne": true,
+     "zdalna": false,
+     "url": "https://careers.iconplc.com/job/warsaw/clinical-supplies-project-manager/3784/47851505664",
+     "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "Manager, Feasibility and Site Activation",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-16",
+     "inne": true,
+     "zdalna": false,
+     "url": "https://careers.iconplc.com/job/sofia/manager-feasibility-and-site-activation/3784/47818467968",
+     "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "Study Start Up Associate I",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-21",
+     "inne": true,
+     "zdalna": false,
+     "url": "https://careers.iconplc.com/job/czechia/study-start-up-associate-i/3784/47958954688",
+     "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "TMF Specialist I",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-09",
+     "inne": false,
+     "zdalna": false,
+     "url": "https://careers.iconplc.com/job/warsaw/tmf-specialist-i/3784/47623638976",
+     "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "Group Lead, FSA",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-15",
+     "inne": true,
+     "zdalna": false,
+     "url": "https://careers.iconplc.com/job/bucharest/group-lead-fsa/3784/47792108864",
+     "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "Project Analyst I",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-15",
+     "inne": true,
+     "zdalna": false,
+     "url": "https://careers.iconplc.com/job/warsaw/project-analyst-i/3784/47792108736",
+     "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "Medical Director - Immunology",
+     "miasta": [
+      "Gdańsk"
+     ],
+     "data": "2026-11-24",
+     "inne": true,
+     "zdalna": false,
+     "url": "https://careers.iconplc.com/job/livingston/medical-director-immunology/3784/47195354240",
+     "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "Senior Programmer",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-16",
+     "inne": true,
+     "zdalna": false,
+     "url": "https://careers.iconplc.com/job/johannesburg/senior-programmer/3784/46672263232",
+     "widziana": "2026-12-24"
+    },
+    {
+     "tytul": "Lead, Site Resourcing",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-10-09",
+     "inne": false,
+     "zdalna": false,
+     "url": "https://careers.iconplc.com/job/warsaw/lead-site-resourcing/3784/46562886912",
+     "widziana": "2026-12-24"
     }
    ],
    "tytul": "Search Poland Jobs at ICON",
