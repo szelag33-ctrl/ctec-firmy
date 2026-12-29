@@ -1,6 +1,6 @@
 {
- "zaktualizowano": "2026-12-29T05:34:38.725Z",
- "ofert": 304,
+ "zaktualizowano": "2026-12-29T08:12:11.794Z",
+ "ofert": 309,
  "firmy": [
   {
    "nazwa": "Polpharma",
@@ -49,7 +49,7 @@
   {
    "nazwa": "MSD",
    "stan": "HTTP 429",
-   "odwiedzone": 4,
+   "odwiedzone": 3,
    "oferty": [
     {
      "tytul": "Director, EU Regulatory Policy",
@@ -63,7 +63,7 @@
      "widziana": "2026-12-24"
     }
    ],
-   "mapa": 808,
+   "mapa": 0,
    "tytul": "Discover Career Opportunities at MSD | MSD Careers",
    "kandydatow": 20,
    "ok": true,
@@ -295,7 +295,7 @@
     }
    ],
    "tytul": "Search Poland Jobs at Parexel",
-   "kandydatow": 82,
+   "kandydatow": 85,
    "ok": true,
    "ostatnio": "2026-12-29"
   },
@@ -407,14 +407,14 @@
    "odwiedzone": 4,
    "oferty": [
     {
-     "tytul": "Project Manager, Feasibility Site Activation (PM / Senior PM)",
+     "tytul": "Global Study Manager",
      "miasta": [
       "Warszawa"
      ],
-     "data": "2026-12-14",
+     "data": "2026-12-21",
      "inne": true,
      "zdalna": false,
-     "url": "https://careers.iconplc.com/job/warsaw/project-manager-feasibility-site-activation-pm-senior-pm/3784/47775132288",
+     "url": "https://careers.iconplc.com/job/barcelona/global-study-manager/3784/46565685504",
      "widziana": "2026-12-29"
     },
     {
@@ -426,6 +426,17 @@
      "inne": true,
      "zdalna": false,
      "url": "https://careers.iconplc.com/job/barcelona/clinical-operations-manager/3784/48159494848",
+     "widziana": "2026-12-29"
+    },
+    {
+     "tytul": "Project Manager, Feasibility Site Activation (PM / Senior PM)",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-14",
+     "inne": true,
+     "zdalna": false,
+     "url": "https://careers.iconplc.com/job/warsaw/project-manager-feasibility-site-activation-pm-senior-pm/3784/47775132288",
      "widziana": "2026-12-29"
     },
     {
@@ -449,17 +460,6 @@
      "inne": true,
      "zdalna": false,
      "url": "https://careers.iconplc.com/job/bucharest/senior-clinical-trial-manager-biotech/3784/46672263168",
-     "widziana": "2026-12-29"
-    },
-    {
-     "tytul": "Global Study Manager",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-10-21",
-     "inne": true,
-     "zdalna": false,
-     "url": "https://careers.iconplc.com/job/madrid/global-study-manager/3784/46562888128",
      "widziana": "2026-12-29"
     },
     {
@@ -668,11 +668,11 @@
      "miasta": [
       "Warszawa"
      ],
-     "data": "2026-12-21",
+     "data": "2026-10-21",
      "inne": true,
      "zdalna": false,
-     "url": "https://careers.iconplc.com/job/barcelona/global-study-manager/3784/46565685504",
-     "widziana": "2026-12-28"
+     "url": "https://careers.iconplc.com/job/madrid/global-study-manager/3784/46562888128",
+     "widziana": "2026-12-29"
     },
     {
      "tytul": "CSM/ Project Manager",
@@ -1061,7 +1061,7 @@
     }
    ],
    "tytul": "Search Poland Jobs at ICON",
-   "kandydatow": 44,
+   "kandydatow": 42,
    "ok": true,
    "ostatnio": "2026-12-29"
   },
@@ -1453,6 +1453,16 @@
    "ostatnio": "2026-12-24"
   },
   {
+   "nazwa": "Everest Clinical Research",
+   "stan": "",
+   "odwiedzone": 1,
+   "oferty": [],
+   "tytul": "Careers - Everest Clinical Research",
+   "kandydatow": 0,
+   "ok": true,
+   "ostatnio": "2026-12-29"
+  },
+  {
    "nazwa": "TFS HealthScience",
    "stan": "",
    "odwiedzone": 9,
@@ -1499,7 +1509,7 @@
   {
    "nazwa": "Narodowy Instytut Onkologii (Gliwice)",
    "stan": "",
-   "odwiedzone": 3,
+   "odwiedzone": 5,
    "oferty": [
     {
      "tytul": "Specjalisty biostatystyk/bioinformatyk inżynieryjno-techniczny",
@@ -1514,7 +1524,7 @@
     }
    ],
    "tytul": "Narodowy Instytut Onkologii im. Marii Skłodowskiej-Curie – Państwowy Instytut Badawczy – O",
-   "kandydatow": 5,
+   "kandydatow": 6,
    "ok": true,
    "ostatnio": "2026-12-29"
   },
@@ -1591,7 +1601,7 @@
    "odwiedzone": 3,
    "oferty": [],
    "tytul": "Badania kliniczne – Szpitale Pomorskie Sp. z o.o.",
-   "kandydatow": 8,
+   "kandydatow": 7,
    "ok": true,
    "ostatnio": "2026-12-29"
   },
@@ -1689,7 +1699,7 @@
    "odwiedzone": 3,
    "oferty": [],
    "tytul": "lubuskie centrum wsparcia badań klinicznych",
-   "kandydatow": 0,
+   "kandydatow": 1,
    "ok": true,
    "ostatnio": "2026-12-29"
   },
@@ -2867,7 +2877,7 @@
    "odwiedzone": 5,
    "oferty": [],
    "tytul": "4WSK",
-   "kandydatow": 11,
+   "kandydatow": 15,
    "ok": true,
    "ostatnio": "2026-12-29"
   },
@@ -3365,11 +3375,11 @@
   },
   {
    "nazwa": "Warszawski Uniwersytet Medyczny",
-   "stan": "",
-   "odwiedzone": 2,
+   "stan": "HTTP 403",
+   "odwiedzone": 5,
    "oferty": [],
    "tytul": "Biuletyn Informacji Publicznej Warszawskiego Uniwersytetu Medycznego",
-   "kandydatow": 0,
+   "kandydatow": 14,
    "ok": true,
    "ostatnio": "2026-12-29"
   },
@@ -3512,7 +3522,7 @@
   {
    "nazwa": "Uniwersytet Medyczny w Łodzi",
    "stan": "HTTP 403",
-   "odwiedzone": 5,
+   "odwiedzone": 4,
    "oferty": [],
    "tytul": "Uniwersytet Medyczny w Łodzi - największa uczelnia medyczna w Polsce",
    "kandydatow": 2,
@@ -3571,11 +3581,11 @@
   },
   {
    "nazwa": "Phlexglobal",
-   "stan": "",
-   "odwiedzone": 9,
+   "stan": "HTTP 429",
+   "odwiedzone": 7,
    "oferty": [],
    "tytul": "Phlexglobal | Industry-Leading Trial Master File Solutions",
-   "kandydatow": 0,
+   "kandydatow": 1,
    "ok": true,
    "ostatnio": "2026-12-29"
   },
@@ -3947,7 +3957,7 @@
    ],
    "mapa": 0,
    "tytul": "Careers at Fortrea | Fortrea Jobs",
-   "kandydatow": 21,
+   "kandydatow": 20,
    "ok": true,
    "ostatnio": "2026-12-29"
   },
@@ -4102,7 +4112,7 @@
   {
    "nazwa": "Herbapol Wrocław",
    "stan": "",
-   "odwiedzone": 4,
+   "odwiedzone": 3,
    "oferty": [],
    "tytul": "Herbapol Wrocław",
    "kandydatow": 0,
@@ -4874,7 +4884,7 @@
    "odwiedzone": 9,
    "oferty": [],
    "tytul": "ONE STADA CAREER PORTAL",
-   "kandydatow": 10,
+   "kandydatow": 9,
    "ok": true,
    "ostatnio": "2026-12-29"
   },
@@ -5091,7 +5101,7 @@
    "odwiedzone": 9,
    "oferty": [],
    "tytul": "Search Jobs | Siemens Healthineers",
-   "kandydatow": 56,
+   "kandydatow": 50,
    "ok": true,
    "ostatnio": "2026-12-29"
   },
@@ -5151,7 +5161,7 @@
    "odwiedzone": 9,
    "oferty": [],
    "tytul": "Careers - Join Allucent and Build a Successful Future",
-   "kandydatow": 70,
+   "kandydatow": 78,
    "ok": true,
    "ostatnio": "2026-12-29"
   },
@@ -5220,7 +5230,7 @@
    "oferty": [],
    "mapa": 0,
    "tytul": "Clinical Trial Manager Jobs: Research Pharmacovigilance | Clario",
-   "kandydatow": 2,
+   "kandydatow": 3,
    "ok": true,
    "ostatnio": "2026-12-29"
   },
@@ -5303,7 +5313,7 @@
    "odwiedzone": 9,
    "oferty": [],
    "tytul": "Careers at Almac Group - Almac",
-   "kandydatow": 1,
+   "kandydatow": 0,
    "ok": true,
    "ostatnio": "2026-12-29"
   },
@@ -5325,6 +5335,88 @@
    "mapa": 0,
    "kandydatow": 0,
    "ok": false
+  },
+  {
+   "nazwa": "Premier Research (LinkedIn)",
+   "stan": "",
+   "zrodlo": "powiadomienia",
+   "oferty": [
+    {
+     "tytul": "Clinical Lead II - Dermatology",
+     "url": "https://www.linkedin.com/jobs/view/4482700586/",
+     "miasta": [],
+     "data": "2026-12-28",
+     "inne": false,
+     "widziana": "2026-12-29"
+    }
+   ],
+   "ok": true,
+   "ostatnio": "2026-12-29"
+  },
+  {
+   "nazwa": "Moderna (LinkedIn)",
+   "stan": "",
+   "zrodlo": "powiadomienia",
+   "oferty": [
+    {
+     "tytul": "Senior Specialist, Global Case Management",
+     "url": "https://www.linkedin.com/jobs/view/4497773257/",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-28",
+     "inne": false,
+     "widziana": "2026-12-29"
+    }
+   ],
+   "ok": true,
+   "ostatnio": "2026-12-29"
+  },
+  {
+   "nazwa": "TFS HealthScience (LinkedIn)",
+   "stan": "",
+   "zrodlo": "powiadomienia",
+   "oferty": [
+    {
+     "tytul": "Principal Data Manager",
+     "url": "https://www.linkedin.com/jobs/view/4482488678/",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-28",
+     "inne": false,
+     "widziana": "2026-12-29"
+    },
+    {
+     "tytul": "EDC/CDMS Database Programming Strategy & Transformation Lead",
+     "url": "https://www.linkedin.com/jobs/view/4482489665/",
+     "miasta": [],
+     "data": "2026-12-28",
+     "inne": false,
+     "widziana": "2026-12-29"
+    }
+   ],
+   "ok": true,
+   "ostatnio": "2026-12-29"
+  },
+  {
+   "nazwa": "Everest Clinical Research (LinkedIn)",
+   "stan": "",
+   "zrodlo": "powiadomienia",
+   "oferty": [
+    {
+     "tytul": "Quality Assurance Auditor I",
+     "url": "https://www.linkedin.com/jobs/view/4456407836/",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-28",
+     "inne": false,
+     "widziana": "2026-12-29"
+    }
+   ],
+   "ok": true,
+   "ostatnio": "2026-12-29"
   },
   {
    "nazwa": "Pharmbiotest Poland (Pracuj.pl)",
