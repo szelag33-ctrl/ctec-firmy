@@ -1,5 +1,10 @@
 {
  "oferty": [
+  { "tytul": "Clinical Lead II - Dermatology", "firma": "Premier Research", "miasta": [], "data": "2026-12-28", "url": "https://www.linkedin.com/jobs/view/4482700586/" },
+  { "tytul": "Senior Specialist, Global Case Management", "firma": "Moderna", "miasta": ["Warszawa"], "data": "2026-12-28", "url": "https://www.linkedin.com/jobs/view/4497773257/" },
+  { "tytul": "Principal Data Manager", "firma": "TFS HealthScience", "miasta": ["Warszawa"], "data": "2026-12-28", "url": "https://www.linkedin.com/jobs/view/4482488678/" },
+  { "tytul": "EDC/CDMS Database Programming Strategy & Transformation Lead", "firma": "TFS HealthScience", "miasta": [], "data": "2026-12-28", "url": "https://www.linkedin.com/jobs/view/4482489665/" },
+  { "tytul": "Quality Assurance Auditor I", "firma": "Everest Clinical Research", "miasta": ["Warszawa"], "data": "2026-12-28", "url": "https://www.linkedin.com/jobs/view/4456407836/" },
   { "tytul": "Starszy Biostatystyk / Lider ds. Rozwoju Klinicznego", "firma": "Pharmbiotest Poland", "miasta": ["Grudziądz"], "data": "2026-12-26", "url": "https://www.pracuj.pl/praca/starszy-biostatystyk-lider-ds-rozwoju-klinicznego-grudziadz-mieszka-i-5,oferta,1005277174" },
   { "tytul": "Starszy Specjalista / Starsza Specjalistka ds. kontaktów klinicznych", "firma": "FutureMeds", "miasta": ["Warszawa"], "data": "2026-12-24", "url": "https://www.pracuj.pl/praca/starszy-specjalista-starsza-specjalistka-ds-kontaktow-klinicznych-warszawa-sw-wincentego-93,oferta,1005289636" },
   { "tytul": "Stażysta / Stażystka ds. wsparcia badań klinicznych (GMASE Poland – Clinical Trial Team Support)", "firma": "Randstad Polska", "miasta": ["Warszawa"], "data": "2026-12-24", "url": "https://www.pracuj.pl/praca/stazysta-stazystka-ds-wsparcia-badan-klinicznych-gmase-poland-clinical-trial-tea-warszawa,oferta,1005288923" }

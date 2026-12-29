@@ -13,6 +13,7 @@
   {"nazwa": "Optimapharm", "system": "link", "url": "https://optimapharmgroup.com/", "swiat": true},
   {"nazwa": "AstraZeneca", "system": "link", "url": "https://careers.astrazeneca.com/search-jobs/Poland", "strony": ["https://astrazeneca.wd3.myworkdayjobs.com/Careers"], "swiat": true},
   {"nazwa": "GSK", "system": "link", "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers", "strony": ["https://gsk.wd5.myworkdayjobs.com/GSKCareers"], "swiat": true},
+  {"nazwa": "Everest Clinical Research", "system": "link", "url": "https://everestclinical.com/careers/", "swiat": true},
   {"nazwa": "TFS HealthScience", "system": "link", "url": "https://tfscro.com/careers/", "swiat": true},
   {"nazwa": "Uniwersytecki Szpital Kliniczny (Opole)", "system": "link", "url": "https://www.usk.opole.pl/"},
   {"nazwa": "Narodowy Instytut Onkologii (Gliwice)", "system": "link", "url": "https://www.gliwice.nio.gov.pl/"},
