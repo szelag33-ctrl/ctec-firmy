@@ -1197,6 +1197,13 @@
   "stan": "ok",
   "plik": "8bdafc554495.png"
  },
+ "everest clinical research": {
+  "adres": "https://everestclinical.com/",
+  "dnia": "2026-12-30",
+  "stan": "ok",
+  "wer": 3,
+  "plik": "1087ed4ee011.png"
+ },
  "excelya": {
   "adres": "https://excelya.com/",
   "dnia": "2026-12-24",
@@ -1537,6 +1544,12 @@
   "stan": "ok",
   "wer": 3,
   "plik": "241a3c271b3f.png"
+ },
+ "johnson johnson españa": {
+  "adres": "",
+  "dnia": "2026-12-30",
+  "stan": "nieznany adres",
+  "wer": 3
  },
  "johnson johnson private": {
   "adres": "https://www.jnj.com/",
