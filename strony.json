@@ -1,5 +1,5 @@
 {
- "zaktualizowano": "2026-12-30T08:12:00.051Z",
+ "zaktualizowano": "2026-12-30T10:13:58.807Z",
  "ofert": 323,
  "firmy": [
   {
@@ -42,7 +42,7 @@
     }
    ],
    "tytul": "Careers | EMD Group",
-   "kandydatow": 6,
+   "kandydatow": 0,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -313,7 +313,7 @@
     }
    ],
    "tytul": "Search Poland Jobs at Parexel",
-   "kandydatow": 85,
+   "kandydatow": 83,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -433,17 +433,6 @@
    "odwiedzone": 4,
    "oferty": [
     {
-     "tytul": "Global Study Manager",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-12-21",
-     "inne": true,
-     "zdalna": false,
-     "url": "https://careers.iconplc.com/job/barcelona/global-study-manager/3784/46565685504",
-     "widziana": "2026-12-30"
-    },
-    {
      "tytul": "Clinical Operations Manager",
      "miasta": [
       "Warszawa"
@@ -486,6 +475,17 @@
      "inne": true,
      "zdalna": false,
      "url": "https://careers.iconplc.com/job/bucharest/senior-clinical-trial-manager-biotech/3784/46672263168",
+     "widziana": "2026-12-30"
+    },
+    {
+     "tytul": "Global Study Manager",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-10-21",
+     "inne": true,
+     "zdalna": false,
+     "url": "https://careers.iconplc.com/job/madrid/global-study-manager/3784/46562888128",
      "widziana": "2026-12-30"
     },
     {
@@ -694,10 +694,10 @@
      "miasta": [
       "Warszawa"
      ],
-     "data": "2026-10-21",
+     "data": "2026-12-21",
      "inne": true,
      "zdalna": false,
-     "url": "https://careers.iconplc.com/job/madrid/global-study-manager/3784/46562888128",
+     "url": "https://careers.iconplc.com/job/barcelona/global-study-manager/3784/46565685504",
      "widziana": "2026-12-30"
     },
     {
@@ -1219,8 +1219,8 @@
   },
   {
    "nazwa": "Optimapharm",
-   "stan": "",
-   "odwiedzone": 9,
+   "stan": "page.goto: Timeout 25000ms exceeded.",
+   "odwiedzone": 0,
    "oferty": [
     {
      "tytul": "Senior Project Manager",
@@ -1232,9 +1232,8 @@
      "widziana": "2026-12-30"
     }
    ],
-   "tytul": "Optimapharm | Global CRO Services | 40+ Countries",
-   "kandydatow": 23,
-   "ok": true,
+   "kandydatow": 0,
+   "ok": false,
    "ostatnio": "2026-12-30"
   },
   {
@@ -1518,7 +1517,7 @@
      "widziana": "2026-12-30"
     }
    ],
-   "tytul": "Careers - Everest Clinical Research",
+   "tytul": "Proszę czekać…",
    "kandydatow": 0,
    "ok": true,
    "ostatnio": "2026-12-30"
@@ -1854,7 +1853,7 @@
    "odwiedzone": 3,
    "oferty": [],
    "tytul": "lubuskie centrum wsparcia badań klinicznych",
-   "kandydatow": 1,
+   "kandydatow": 0,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -2028,7 +2027,7 @@
    ],
    "mapa": 0,
    "tytul": "Search our Job Opportunities at Sanofi",
-   "kandydatow": 23,
+   "kandydatow": 17,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -2073,7 +2072,7 @@
    ],
    "mapa": 0,
    "tytul": "Explore current job openings | Johnson & Johnson Careers",
-   "kandydatow": 16,
+   "kandydatow": 17,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -2100,12 +2099,11 @@
   },
   {
    "nazwa": "Celon Pharma",
-   "stan": "",
-   "odwiedzone": 5,
+   "stan": "HTTP 403",
+   "odwiedzone": 0,
    "oferty": [],
-   "tytul": "Join us - Celon Pharma",
-   "kandydatow": 2,
-   "ok": true,
+   "kandydatow": 0,
+   "ok": false,
    "ostatnio": "2026-12-30"
   },
   {
@@ -2120,12 +2118,11 @@
   },
   {
    "nazwa": "Clinical Best Solutions",
-   "stan": "",
-   "odwiedzone": 1,
+   "stan": "HTTP 429",
+   "odwiedzone": 0,
    "oferty": [],
-   "tytul": "Oferty pracy - badania kliniczne | Praca dla lekarzy Warszawa",
    "kandydatow": 0,
-   "ok": true,
+   "ok": false,
    "ostatnio": "2026-12-30"
   },
   {
@@ -2174,7 +2171,7 @@
    "odwiedzone": 1,
    "oferty": [],
    "tytul": "Bayer Careers",
-   "kandydatow": 5,
+   "kandydatow": 4,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -2212,10 +2209,10 @@
   {
    "nazwa": "Chiesi",
    "stan": "",
-   "odwiedzone": 5,
+   "odwiedzone": 1,
    "oferty": [],
-   "tytul": "Kariera w Chiesi",
-   "kandydatow": 1,
+   "tytul": "Proszę czekać…",
+   "kandydatow": 0,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -2225,7 +2222,7 @@
    "odwiedzone": 9,
    "oferty": [],
    "tytul": "Find Your Career with Eli Lilly | Lilly Careers",
-   "kandydatow": 0,
+   "kandydatow": 2,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -2256,7 +2253,7 @@
    "odwiedzone": 9,
    "oferty": [],
    "tytul": "Find a job",
-   "kandydatow": 0,
+   "kandydatow": 1,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -2355,7 +2352,7 @@
    "odwiedzone": 5,
    "oferty": [],
    "tytul": "Kariera w Grupie LUX MED | LUX MED",
-   "kandydatow": 7,
+   "kandydatow": 6,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -2647,11 +2644,11 @@
   },
   {
    "nazwa": "Bioton (Macierzysz)",
-   "stan": "",
-   "odwiedzone": 5,
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
    "oferty": [],
-   "tytul": "W Bioton zapewniamy kompleksowe rozwiązania w leczeniu cukrzycy",
-   "kandydatow": 2,
+   "tytul": "Proszę czekać…",
+   "kandydatow": 0,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -2837,10 +2834,10 @@
   },
   {
    "nazwa": "Centrum Badawczo-Rozwojowe Novasome (Wrocław)",
-   "stan": "",
-   "odwiedzone": 5,
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
    "oferty": [],
-   "tytul": "Centrum Badawczo-Rozwojowe, agencja Badawcza | Novasome",
+   "tytul": "Proszę czekać…",
    "kandydatow": 0,
    "ok": true,
    "ostatnio": "2026-12-30"
@@ -2850,7 +2847,7 @@
    "stan": "nie znaleziono strony kariery",
    "odwiedzone": 1,
    "oferty": [],
-   "tytul": "Zakład Opieki Zdrowotnej METABOLICA - badania kliniczne w Tarnowie",
+   "tytul": "Proszę czekać…",
    "kandydatow": 0,
    "ok": true,
    "ostatnio": "2026-12-30"
@@ -2901,7 +2898,7 @@
    "stan": "nie znaleziono strony kariery",
    "odwiedzone": 1,
    "oferty": [],
-   "tytul": "Badania kliniczne - Vita Longa sp. z o.o.",
+   "tytul": "Proszę czekać…",
    "kandydatow": 0,
    "ok": true,
    "ostatnio": "2026-12-30"
@@ -2909,9 +2906,9 @@
   {
    "nazwa": "AmiCare Centrum Medyczne (Łódź)",
    "stan": "nie znaleziono strony kariery",
-   "odwiedzone": 2,
+   "odwiedzone": 1,
    "oferty": [],
-   "tytul": "Kolonoskopia i gastroskopia Łódź - AmiCare Centrum Medyczne",
+   "tytul": "Proszę czekać…",
    "kandydatow": 0,
    "ok": true,
    "ostatnio": "2026-12-30"
@@ -2986,12 +2983,11 @@
   },
   {
    "nazwa": "Centrum Medyczne HCP (Poznań)",
-   "stan": "",
-   "odwiedzone": 5,
+   "stan": "page.goto: Timeout 25000ms exceeded.",
+   "odwiedzone": 0,
    "oferty": [],
-   "tytul": "Badania kliniczne",
-   "kandydatow": 17,
-   "ok": true,
+   "kandydatow": 0,
+   "ok": false,
    "ostatnio": "2026-12-30"
   },
   {
@@ -3119,7 +3115,7 @@
    "stan": "nie znaleziono strony kariery",
    "odwiedzone": 1,
    "oferty": [],
-   "tytul": "ETG Network na Mokotowie – nowoczesne centrum diagnostyczne",
+   "tytul": "Proszę czekać…",
    "kandydatow": 0,
    "ok": true,
    "ostatnio": "2026-12-30"
@@ -3140,7 +3136,7 @@
    "odwiedzone": 5,
    "oferty": [],
    "tytul": "Kliniki leczenia niepłodności i laboratoria medyczne | Grupa INVICTA",
-   "kandydatow": 12,
+   "kandydatow": 11,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -3319,7 +3315,7 @@
    "stan": "nie znaleziono strony kariery",
    "odwiedzone": 1,
    "oferty": [],
-   "tytul": "Badania kliniczne Białystok, ośrodek | RENEW Clinic",
+   "tytul": "Proszę czekać…",
    "kandydatow": 0,
    "ok": true,
    "ostatnio": "2026-12-30"
@@ -3356,21 +3352,22 @@
   },
   {
    "nazwa": "Szpital św. Łukasza (Bielsko-Biała)",
-   "stan": "",
-   "odwiedzone": 2,
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
    "oferty": [],
-   "tytul": "",
-   "kandydatow": 2,
+   "tytul": "Proszę czekać…",
+   "kandydatow": 0,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
   {
    "nazwa": "Kardio-Med Silesia (Zabrze)",
-   "stan": "HTTP 500",
-   "odwiedzone": 0,
+   "stan": "",
+   "odwiedzone": 5,
    "oferty": [],
-   "kandydatow": 0,
-   "ok": false,
+   "tytul": "Badania Kliniczne – Śląski Park Technologii Medycznych Kardio-Med Silesia sp. z o. o. - Ka",
+   "kandydatow": 8,
+   "ok": true,
    "ostatnio": "2026-12-30"
   },
   {
@@ -3532,7 +3529,7 @@
    "odwiedzone": 5,
    "oferty": [],
    "tytul": "Aktualne oferty pracy | Centrum Medyczne Medicover",
-   "kandydatow": 48,
+   "kandydatow": 49,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -3548,11 +3545,11 @@
   },
   {
    "nazwa": "Warszawski Uniwersytet Medyczny",
-   "stan": "",
-   "odwiedzone": 2,
+   "stan": "HTTP 403",
+   "odwiedzone": 5,
    "oferty": [],
    "tytul": "Biuletyn Informacji Publicznej Warszawskiego Uniwersytetu Medycznego",
-   "kandydatow": 0,
+   "kandydatow": 14,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -3784,20 +3781,20 @@
   },
   {
    "nazwa": "JSS Medical Research",
-   "stan": "",
-   "odwiedzone": 2,
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
    "oferty": [],
-   "tytul": "JSS Medical Research",
+   "tytul": "Proszę czekać…",
    "kandydatow": 0,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
   {
    "nazwa": "Brillance",
-   "stan": "",
-   "odwiedzone": 3,
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
    "oferty": [],
-   "tytul": "Brillance | Twój partner CRO w Europie Środkowej",
+   "tytul": "Proszę czekać…",
    "kandydatow": 0,
    "ok": true,
    "ostatnio": "2026-12-30"
@@ -3852,11 +3849,11 @@
   },
   {
    "nazwa": "Scope Fluidics",
-   "stan": "",
-   "odwiedzone": 5,
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
    "oferty": [],
-   "tytul": "Scope Fluidics - SCOPE FLUIDICS",
-   "kandydatow": 2,
+   "tytul": "Proszę czekać…",
+   "kandydatow": 0,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -3942,12 +3939,11 @@
   },
   {
    "nazwa": "Immuthera",
-   "stan": "nie znaleziono strony kariery",
-   "odwiedzone": 1,
+   "stan": "page.goto: Timeout 25000ms exceeded.",
+   "odwiedzone": 0,
    "oferty": [],
-   "tytul": "Immuthera – Pioneering Immune Modifying Therapies",
    "kandydatow": 0,
-   "ok": true,
+   "ok": false,
    "ostatnio": "2026-12-30"
   },
   {
@@ -4010,7 +4006,7 @@
      "miasta": [
       "Warszawa"
      ],
-     "data": "2026-12-29",
+     "data": "2026-12-30",
      "inne": true,
      "zdalna": false,
      "url": "https://careers.fortrea.com/us/en/job/264734/Principal-Biostatistician",
@@ -4252,12 +4248,11 @@
   },
   {
    "nazwa": "Biomed Kraków",
-   "stan": "",
-   "odwiedzone": 5,
+   "stan": "page.goto: Timeout 25000ms exceeded.",
+   "odwiedzone": 0,
    "oferty": [],
-   "tytul": "Strona główna - Biomed",
    "kandydatow": 0,
-   "ok": true,
+   "ok": false,
    "ostatnio": "2026-12-30"
   },
   {
@@ -4272,12 +4267,11 @@
   },
   {
    "nazwa": "Farmapol",
-   "stan": "nie znaleziono strony kariery",
-   "odwiedzone": 1,
+   "stan": "page.goto: Timeout 25000ms exceeded.",
+   "odwiedzone": 0,
    "oferty": [],
-   "tytul": "Farmapol - leki, suplementy diety i kosmetyki - Farmapol",
    "kandydatow": 0,
-   "ok": true,
+   "ok": false,
    "ostatnio": "2026-12-30"
   },
   {
@@ -4312,7 +4306,7 @@
   },
   {
    "nazwa": "Baxter Polska",
-   "stan": "",
+   "stan": "HTTP 403",
    "odwiedzone": 5,
    "oferty": [
     {
@@ -4406,12 +4400,11 @@
   },
   {
    "nazwa": "Balton",
-   "stan": "",
-   "odwiedzone": 4,
+   "stan": "page.goto: Timeout 25000ms exceeded.",
+   "odwiedzone": 0,
    "oferty": [],
-   "tytul": "Strona główna Balton - Producent wyrobów medycznych jednorazowego użytku",
-   "kandydatow": 1,
-   "ok": true,
+   "kandydatow": 0,
+   "ok": false,
    "ostatnio": "2026-12-30"
   },
   {
@@ -4557,7 +4550,7 @@
    "odwiedzone": 2,
    "oferty": [],
    "tytul": "Europejskie Centrum Zdrowia Otwock, Warszawa, ECZ Otwock",
-   "kandydatow": 0,
+   "kandydatow": 1,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -4799,10 +4792,10 @@
   },
   {
    "nazwa": "Hasco-Lek",
-   "stan": "",
-   "odwiedzone": 5,
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
    "oferty": [],
-   "tytul": "Inspiruje nas Twoje zdrowie i komfort życia | Hasco-Lek",
+   "tytul": "Proszę czekać…",
    "kandydatow": 0,
    "ok": true,
    "ostatnio": "2026-12-30"
@@ -5071,12 +5064,11 @@
   },
   {
    "nazwa": "Swixx BioPharma",
-   "stan": "",
-   "odwiedzone": 3,
+   "stan": "page.goto: Timeout 25000ms exceeded.",
+   "odwiedzone": 0,
    "oferty": [],
-   "tytul": "About us | Swixx BioPharma | Modern Medicines for All",
    "kandydatow": 0,
-   "ok": true,
+   "ok": false,
    "ostatnio": "2026-12-30"
   },
   {
@@ -5148,12 +5140,13 @@
   },
   {
    "nazwa": "Lundbeck",
-   "stan": "HTTP 403",
-   "odwiedzone": 0,
+   "stan": "",
+   "odwiedzone": 9,
    "oferty": [],
+   "tytul": "Careers",
    "kandydatow": 0,
-   "ok": false,
-   "ostatnio": "2026-12-26"
+   "ok": true,
+   "ostatnio": "2026-12-30"
   },
   {
    "nazwa": "Ferring",
@@ -5250,11 +5243,24 @@
   {
    "nazwa": "Recordati",
    "stan": "HTTP 403",
-   "odwiedzone": 0,
-   "oferty": [],
-   "kandydatow": 0,
-   "ok": false,
-   "ostatnio": "2026-12-26"
+   "odwiedzone": 8,
+   "oferty": [
+    {
+     "tytul": "Medical Science Liaison",
+     "url": "https://pl.jooble.org/desc/1852959746691139635?ckey=clinical+data&rgn=0&pos=20&groupId=62017&elckey=-6202437570924070886&p=1&aq=-3045695719808781133&cid=611&jobAge=284&brelb=100&bscr=47.044724&scr=47.044724",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-18",
+     "inne": false,
+     "zdalna": false,
+     "widziana": "2026-12-30"
+    }
+   ],
+   "tytul": "Home Page - Recordati",
+   "kandydatow": 1,
+   "ok": true,
+   "ostatnio": "2026-12-30"
   },
   {
    "nazwa": "Abbott",
@@ -5282,7 +5288,7 @@
    "odwiedzone": 9,
    "oferty": [],
    "tytul": "Search Jobs | Siemens Healthineers",
-   "kandydatow": 42,
+   "kandydatow": 44,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -5353,7 +5359,7 @@
     }
    ],
    "tytul": "Careers - Join Allucent and Build a Successful Future",
-   "kandydatow": 67,
+   "kandydatow": 78,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -5412,7 +5418,7 @@
    "oferty": [],
    "mapa": 0,
    "tytul": "Clinical Trial Manager Jobs: Research Pharmacovigilance | Clario",
-   "kandydatow": 3,
+   "kandydatow": 2,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -5465,7 +5471,7 @@
    "odwiedzone": 9,
    "oferty": [],
    "tytul": "Join Excelya: the global CRO that puts you first",
-   "kandydatow": 40,
+   "kandydatow": 43,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -5495,7 +5501,7 @@
    "odwiedzone": 9,
    "oferty": [],
    "tytul": "Careers at Almac Group - Almac",
-   "kandydatow": 0,
+   "kandydatow": 1,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -6880,26 +6886,6 @@
      "url": "https://pl.jooble.org/desc/-5404669707486531146?ckey=medical+advisor&rgn=0&pos=10&groupId=55162&elckey=5363000439287458776&p=1&aq=9187498660406690229&cid=611&jobAge=292&brelb=10&bscr=34.344273&scr=34.344273",
      "miasta": [
       "Katowice"
-     ],
-     "data": "2026-12-18",
-     "inne": false,
-     "zdalna": false,
-     "widziana": "2026-12-30"
-    }
-   ],
-   "ok": true,
-   "ostatnio": "2026-12-30"
-  },
-  {
-   "nazwa": "Recordati (Jooble)",
-   "stan": "",
-   "zrodlo": "Jooble",
-   "oferty": [
-    {
-     "tytul": "Medical Science Liaison",
-     "url": "https://pl.jooble.org/desc/1852959746691139635?ckey=clinical+data&rgn=0&pos=20&groupId=62017&elckey=-6202437570924070886&p=1&aq=-3045695719808781133&cid=611&jobAge=284&brelb=100&bscr=47.044724&scr=47.044724",
-     "miasta": [
-      "Warszawa"
      ],
      "data": "2026-12-18",
      "inne": false,
