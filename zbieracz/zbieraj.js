@@ -55,6 +55,18 @@ async function mapa(adresy) { // [adres tablicy na myworkdayjobs.com] -> { url, 
   return { w, ile };
 }
 
+/* serwisy typu careers.firma.com/…/search-results?keywords=Poland: pełna lista ofert z Polski z własnej wyszukiwarki serwisu, jednym zapytaniem */
+async function wyszukiwarka(u) { // -> [{ u, t, b, data }] albo null, gdy to inny serwis
+  try {
+    if (!await robots(u)) return null; const n = { 'User-Agent': UA }, r = await fetch(u, { headers: n, signal: AbortSignal.timeout(25e3) }); if (!r.ok || !/phenom|phApp/.test(await r.text())) return null;
+    const c = new URL(r.url), [, kraj, jez] = c.pathname.match(/^\/([\w-]+)\/([a-z]{2})\//) || []; if (!kraj || !await robots(c.origin + '/widgets')) return null;
+    const q = await fetch(c.origin + '/widgets', { method: 'POST', headers: { ...n, 'Content-Type': 'application/json' }, signal: AbortSignal.timeout(25e3), body: JSON.stringify({ lang: `${jez}_${kraj}`, deviceType: 'desktop', country: kraj, pageName: 'search-results', ddoKey: 'refineSearch', sortBy: '', subsearch: '', from: 0, jobs: true, counts: true, all_fields: ['category', 'country', 'city'], size: 200, clearAll: false, jdsource: 'facets', isSliderEnable: false, pageId: 'page10', siteType: 'external', keywords: '', global: true, selected_fields: { country: ['Poland'] }, locationData: {} }) });
+    if (!q.ok) return null; const J = (await q.json())?.refineSearch?.data?.jobs; if (!Array.isArray(J)) return null;
+    const baza = u.replace(/\/search-results.*$/, '');
+    return J.filter(j => j && typeof j.title === 'string' && /^[\w-]+$/.test(String(j.jobId))).map(j => ({ t: norm(j.title), b: [...new Set([].concat(j.multi_location?.length ? j.multi_location : j.cityStateCountry || j.location || ''))].join('; '), data: dzien(j.postedDate), k: /regulatory|clinical|pharmacovig|drug safety|patient safety|biostat|medical affairs/i.test(j.category || '') || /clinical (trial|research|stud|development|operation|data)|pharmacovig|\bCDISC\b|\bGCP\b/i.test([j.descriptionTeaser, ...[].concat(j.ml_skills || [])].join(' ')), u: `${baza}/job/${j.jobId}/${norm(j.title).replace(/[^A-Za-z0-9]+/g, '-').replace(/^-|-$/g, '')}` })).filter(j => /Poland|Polska/i.test(j.b));
+  } catch { return null; }
+}
+
 /* otwiera stronę i zbiera to, co widzi człowiek */
 let kolejka = Promise.resolve(), odmowy = 0; // wspólny serwer wielu firm: po jednym, z przerwą; jedna mapa ofert na firmę na dobę; pierwsza odmowa = koniec na dziś
 const przerwa = za => { if (za) odmowy++; return new Promise(r => setTimeout(r, za ? 0 : 8000)); };
@@ -119,6 +131,13 @@ async function firma(ctx, f, dawne = []) {
       zMapy.push(o ? { ...o } : { tytul: x.t.slice(0, 160), miasta: x.eu ? [] : miasta(x.b + ' ' + x.t), data: '', inne: false, ...(x.eu && { eu: true }), zdalna: /remote|home.?(office|based)|virtual/i.test(x.b + ' ' + x.t), url: x.u }); }
     if (m.ile) { w.odwiedzone = 1; w.kariera = true; } else w.stan = 'mapa ofert niedostępna';
   }
+  const PH = [f.url, ...(f.strony || [])].find(u => /\/search-results\?keywords=/.test(u)), ph = PH && await wyszukiwarka(PH);
+  if (ph) { // tytuł, dział albo zapowiedź o badaniach wystarcza; resztę sprawdzamy w treści oferty
+    w.mapa = ph.length; w.odwiedzone++; w.kariera = true; w.stan = ''; kol.length = 0;
+    for (const x of ph) { if (NIE.test(x.t) || !ROLA.test(x.t) || (x.data && wiek(x.data) > STARE)) continue;
+      if (KLIN.test(x.t) || (x.k && !INNE.test(x.t))) zMapy.push({ tytul: x.t.slice(0, 160), miasta: miasta(x.b), data: x.data, inne: x.b.split('; ').some(l => !czyPL(l)), zdalna: /remote|home.?(office|based)|virtual/i.test(x.b + ' ' + x.t), url: x.u });
+      else if (!INNE.test(x.t)) kand.set(x.u, x); }
+  }
   while (kol.length && w.odwiedzone < (global ? 9 : MAX_STRON) && Date.now() - T0 < NA_FIRME) {
     kol.sort((a, b) => b[1] - a[1]); const [u, pkt] = kol.shift(); if (byly.has(klucz(u))) continue; byly.add(klucz(u));
     const s = await otworz(ctx, u, 2500); if (s.blad) { w.stan = w.stan || s.blad; if (/429/.test(s.blad)) break; continue; }
@@ -149,7 +168,7 @@ async function firma(ctx, f, dawne = []) {
     let { t, u } = k, ld = k.ld, tekst = k.nag || '', data = '', s = null;
     if (!k.nag && (!ld || !ld.description)) { s = await otworz(ctx, u, 800); if (s.blad) { nie(t, s.blad); if (/429|403/.test(s.blad)) { w.stan = s.blad; if (++odm > 2) break; } continue; } tekst = s.tekst; data = dzien(s.data); ld = s.ld.length === 1 ? s.ld[0] : ld; }
     if (ld) { tekst = tekst || norm(String(ld.description || '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/<[^>]+>/g, ' ')); data = dzien(ld.datePosted) || data; if (ld.validThrough && dzien(ld.validThrough) && dzien(ld.validThrough) < DZIS) continue; t = norm(ld.title) || t; }
-    data = data || dataPL(k.b); if (data && wiek(data) > STARE) { nie(t, 'stare ' + data); continue; }
+    data = data || k.data || dataPL(k.b); if (data && wiek(data) > STARE) { nie(t, 'stare ' + data); continue; }
     if (/oferta (jest )?(nieaktualna|wygasła|zakończona)|rekrutacja zakończona|no longer (available|accepting)|job (has )?expired/i.test(tekst)) continue;
     if (poTerminie(tekst) || /archiwaln/i.test(u + ' ' + t)) { nie(t, 'po terminie'); continue; }
     const tr = (tekst.match(TRESC) || []).length; if (!KLIN.test(t) && (tr < 3 || INNE.test(t) || !(ld || data))) continue; // bez daty i danych oferty liczy się tylko tytuł           // sam tytuł albo wyraźny temat w treści
