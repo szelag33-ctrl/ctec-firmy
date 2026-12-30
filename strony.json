@@ -1,6 +1,6 @@
 {
- "zaktualizowano": "2026-12-30T10:40:51.539Z",
- "ofert": 331,
+ "zaktualizowano": "2026-12-30T11:09:31.249Z",
+ "ofert": 327,
  "firmy": [
   {
    "nazwa": "Polpharma",
@@ -104,7 +104,7 @@
   {
    "nazwa": "MSD",
    "stan": "HTTP 429",
-   "odwiedzone": 4,
+   "odwiedzone": 3,
    "oferty": [
     {
      "tytul": "Director, EU Regulatory Policy",
@@ -118,7 +118,7 @@
      "widziana": "2026-12-24"
     }
    ],
-   "mapa": 818,
+   "mapa": 0,
    "tytul": "Discover Career Opportunities at MSD | MSD Careers",
    "kandydatow": 20,
    "ok": true,
@@ -667,17 +667,6 @@
      "widziana": "2026-12-30"
     },
     {
-     "tytul": "AI Engineer",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-12-10",
-     "inne": true,
-     "zdalna": false,
-     "url": "https://careers.iconplc.com/job/dublin/ai-engineer/3784/46562888704",
-     "widziana": "2026-12-30"
-    },
-    {
      "tytul": "Project Manager - Independent DMC and Endpoint Adjudication",
      "miasta": [
       "Warszawa"
@@ -1166,7 +1155,7 @@
     }
    ],
    "tytul": "Search Poland Jobs at ICON",
-   "kandydatow": 40,
+   "kandydatow": 39,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -1734,7 +1723,7 @@
     }
    ],
    "tytul": "Narodowy Instytut Onkologii im. Marii Skłodowskiej-Curie – Państwowy Instytut Badawczy – O",
-   "kandydatow": 7,
+   "kandydatow": 6,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -1909,7 +1898,7 @@
    "odwiedzone": 3,
    "oferty": [],
    "tytul": "lubuskie centrum wsparcia badań klinicznych",
-   "kandydatow": 1,
+   "kandydatow": 0,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -2045,57 +2034,34 @@
   },
   {
    "nazwa": "Novartis",
-   "stan": "mapa ofert niedostępna",
-   "odwiedzone": 0,
-   "oferty": [],
+   "stan": "",
+   "odwiedzone": 9,
+   "oferty": [
+    {
+     "tytul": "Medical Manager (Neurology) (Medical Advisor)",
+     "url": "https://pl.jooble.org/desc/-337951210210206342?ckey=clinical+research&rgn=0&pos=161&groupId=47693&elckey=9030239007107677529&p=4&aq=-6211648702965116313&cid=611&jobAge=676&brelb=100&bscr=54.663788&scr=54.663788",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-02",
+     "inne": false,
+     "zdalna": false,
+     "widziana": "2026-12-30"
+    }
+   ],
    "mapa": 0,
-   "kandydatow": 0,
-   "ok": false,
-   "ostatnio": "2026-12-26"
+   "tytul": "Career Search | Novartis",
+   "kandydatow": 5,
+   "ok": true,
+   "ostatnio": "2026-12-30"
   },
   {
    "nazwa": "Roche",
    "stan": "",
    "odwiedzone": 1,
-   "oferty": [
-    {
-     "tytul": "Team Lead Engineering Primary Data Analysis, Aggregation and Reporting",
-     "miasta": [
-      "Warszawa",
-      "Poznań"
-     ],
-     "data": "2026-09-10",
-     "inne": true,
-     "zdalna": false,
-     "url": "https://careers.roche.com/global/en/job/202602-103261/Team-Lead-Engineering-Primary-Data-Analysis-Aggregation-and-Reporting",
-     "widziana": "2026-12-30"
-    },
-    {
-     "tytul": "Product Owner for Developer Intelligence - RDT Engineering Excellence & Experience",
-     "miasta": [
-      "Warszawa",
-      "Poznań"
-     ],
-     "data": "2026-11-23",
-     "inne": false,
-     "zdalna": false,
-     "url": "https://careers.roche.com/global/en/job/202611-128427/Product-Owner-for-Developer-Intelligence-RDT-Engineering-Excellence-Experience",
-     "widziana": "2026-12-30"
-    },
-    {
-     "tytul": "Data and AI Engineer - RDT Pharma R&D",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-12-21",
-     "inne": false,
-     "zdalna": false,
-     "url": "https://careers.roche.com/global/en/job/202609-123188/Data-and-AI-Engineer-RDT-Pharma-R-D",
-     "widziana": "2026-12-30"
-    }
-   ],
+   "oferty": [],
    "mapa": 59,
-   "kandydatow": 31,
+   "kandydatow": 30,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -2163,7 +2129,7 @@
    ],
    "mapa": 0,
    "tytul": "Explore current job openings | Johnson & Johnson Careers",
-   "kandydatow": 16,
+   "kandydatow": 15,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -2264,7 +2230,7 @@
    "odwiedzone": 1,
    "oferty": [],
    "tytul": "Bayer Careers",
-   "kandydatow": 4,
+   "kandydatow": 5,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -3230,7 +3196,7 @@
    "odwiedzone": 5,
    "oferty": [],
    "tytul": "Kliniki leczenia niepłodności i laboratoria medyczne | Grupa INVICTA",
-   "kandydatow": 11,
+   "kandydatow": 12,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -3530,7 +3496,7 @@
    "odwiedzone": 5,
    "oferty": [],
    "tytul": "Szpital św. Łukasza w Bolesławcu",
-   "kandydatow": 6,
+   "kandydatow": 5,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -3905,11 +3871,13 @@
   },
   {
    "nazwa": "Medicalgorithmics",
-   "stan": "HTTP 403",
-   "odwiedzone": 0,
+   "stan": "",
+   "odwiedzone": 5,
    "oferty": [],
-   "kandydatow": 0,
-   "ok": false
+   "tytul": "Medicalgorithmics - The most effective technology solutions for cardiology",
+   "kandydatow": 5,
+   "ok": true,
+   "ostatnio": "2026-12-30"
   },
   {
    "nazwa": "Medinice",
@@ -3924,10 +3892,10 @@
   {
    "nazwa": "Infermedica",
    "stan": "",
-   "odwiedzone": 2,
+   "odwiedzone": 5,
    "oferty": [],
    "tytul": "Infermedica | Clinical AI Triage: Right Care, Every Time",
-   "kandydatow": 3,
+   "kandydatow": 2,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -4220,7 +4188,7 @@
    ],
    "mapa": 0,
    "tytul": "Careers at Fortrea | Fortrea Jobs",
-   "kandydatow": 21,
+   "kandydatow": 20,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -4648,7 +4616,7 @@
    "odwiedzone": 2,
    "oferty": [],
    "tytul": "Europejskie Centrum Zdrowia Otwock, Warszawa, ECZ Otwock",
-   "kandydatow": 1,
+   "kandydatow": 0,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -5146,7 +5114,7 @@
    "odwiedzone": 9,
    "oferty": [],
    "tytul": "ONE STADA CAREER PORTAL",
-   "kandydatow": 11,
+   "kandydatow": 12,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -5444,7 +5412,7 @@
     }
    ],
    "tytul": "Careers - Join Allucent and Build a Successful Future",
-   "kandydatow": 76,
+   "kandydatow": 69,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -5513,7 +5481,7 @@
    "odwiedzone": 9,
    "oferty": [],
    "tytul": "Careers at Medidata | Join Our Team",
-   "kandydatow": 45,
+   "kandydatow": 44,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -5556,7 +5524,7 @@
    "odwiedzone": 9,
    "oferty": [],
    "tytul": "Join Excelya: the global CRO that puts you first",
-   "kandydatow": 43,
+   "kandydatow": 42,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -7550,26 +7518,6 @@
       "Warszawa"
      ],
      "data": "2026-12-04",
-     "inne": false,
-     "zdalna": false,
-     "widziana": "2026-12-30"
-    }
-   ],
-   "ok": true,
-   "ostatnio": "2026-12-30"
-  },
-  {
-   "nazwa": "Novartis (Jooble)",
-   "stan": "",
-   "zrodlo": "Jooble",
-   "oferty": [
-    {
-     "tytul": "Medical Manager (Neurology) (Medical Advisor)",
-     "url": "https://pl.jooble.org/desc/-337951210210206342?ckey=clinical+research&rgn=0&pos=161&groupId=47693&elckey=9030239007107677529&p=4&aq=-6211648702965116313&cid=611&jobAge=676&brelb=100&bscr=54.663788&scr=54.663788",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-12-02",
      "inne": false,
      "zdalna": false,
      "widziana": "2026-12-30"
