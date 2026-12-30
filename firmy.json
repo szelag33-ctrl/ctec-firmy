@@ -1,6 +1,6 @@
 {"firmy": [
   {"nazwa": "Polpharma", "system": "link", "url": "https://polpharma.wd3.myworkdayjobs.com/Polpharma"},
-  {"nazwa": "Merck", "system": "link", "url": "https://careers.merckgroup.com/global/en/", "swiat": true, "strony": ["https://careers.merckgroup.com/global/en/search-results?keywords=Poland"]},
+  {"nazwa": "Merck", "system": "link", "url": "https://careers.merckgroup.com/global/en/", "swiat": true, "strony": ["https://careers.merckgroup.com/global/en/search-results?keywords=Poland", "https://careers.merckgroup.com/global/en/search-results?keywords=Poland&from=10&s=1", "https://careers.merckgroup.com/global/en/search-results?keywords=Poland&from=20&s=1", "https://careers.merckgroup.com/global/en/search-results?keywords=Warsaw", "https://careers.merckgroup.com/global/en/search-results?keywords=Warsaw&from=10&s=1", "https://careers.merckgroup.com/global/en/search-results?keywords=clinical%20Warsaw", "https://careers.merckgroup.com/global/en/search-results?keywords=clinical%20trial%20Poland"]},
   {"nazwa": "MSD", "system": "link", "url": "https://jobs.msd.com/", "swiat": true, "strony": ["https://msd.wd5.myworkdayjobs.com/SearchJobs"]},
   {"nazwa": "Parexel", "system": "link", "url": "https://jobs.parexel.com/en/location/poland-jobs/877/798544/2", "swiat": true},
   {"nazwa": "Premier Research", "system": "link", "url": "https://premier-research.com/careers/", "swiat": true},
