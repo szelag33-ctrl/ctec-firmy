@@ -174,7 +174,7 @@ async function firma(ctx, f, dawne = []) {
 
 (async () => {
   const F = JSON.parse(fs.readFileSync(path.join(ROOT, 'firmy.json'), 'utf8')).firmy.filter(x => x.system === 'link' && !x.bez_ofert && /^https:/.test(x.url) && (!TYLKO || TYLKO.test(x.nazwa)));
-  let st = { firmy: [] }; try { st = JSON.parse(fs.readFileSync(WYJ, 'utf8')); st.firmy = st.firmy.filter(f => f.zrodlo !== 'Jooble'); for (const f of st.firmy) f.oferty = f.oferty.filter(o => !/jooble\.org\//.test(o.url)); } catch {}
+  let st = { firmy: [] }; try { st = JSON.parse(fs.readFileSync(WYJ, 'utf8')); st.firmy = st.firmy.filter(f => f.zrodlo !== 'Jooble'); for (const f of st.firmy) f.oferty = f.oferty.filter(o => !/jooble\.org\/|\/\/www\.(linkedin|pracuj)\./.test(o.url)); } catch {}
   const b = await chromium.launch(process.env.CHROME ? { executablePath: process.env.CHROME } : {}), wyn = []; let i = 0;
   await Promise.all(Array.from({ length: NARAZ }, async () => {
     while (i < F.length) { const f = F[i++], ctx = await b.newContext({ userAgent: UA, locale: 'pl-PL', viewport: { width: 1280, height: 900 } });
@@ -205,7 +205,8 @@ async function firma(ctx, f, dawne = []) {
     const kl = n => n.toLowerCase().replace(/\s*\([^)]*\)$/, '').trim(), mam = new Set(kol.flatMap(f => f.oferty.map(o => kl(f.nazwa) + '|' + o.tytul.toLowerCase())));
     for (const o of JSON.parse(fs.readFileSync(path.join(__dirname, 'z-maili.json'), 'utf8')).oferty) {
       const a = ADR.find(([r]) => r.test(o.url)), k = kl(o.firma) + '|' + o.tytul.toLowerCase(); if (!a || !(wiek(o.data) <= 21) || mam.has(k)) continue; mam.add(k); n++;
-      const nazwa = `${o.firma} (${a[1]})`; let f = kol.find(x => x.nazwa === nazwa); if (!f) kol.push(f = { nazwa, stan: '', zrodlo: 'powiadomienia', oferty: [], ok: true, ostatnio: DZIS });
+      const nazwa = `${o.firma} (${a[1]})`; // jak przy Jooble: firma z działającą stroną dostaje ofertę do swojej listy, inaczej serwer pominąłby drugi wpis tej samej firmy
+      let f = kol.find(x => x.ok && !/\((Pracuj\.pl|LinkedIn)\)$/.test(x.nazwa) && kl(x.nazwa) === kl(o.firma)) || kol.find(x => x.nazwa === nazwa); if (!f) kol.push(f = { nazwa, stan: '', zrodlo: 'powiadomienia', oferty: [], ok: true, ostatnio: DZIS });
       f.oferty.push({ tytul: o.tytul, url: o.url, miasta: o.miasta, data: o.data, inne: false, widziana: DZIS });
     }
     console.log('OK  powiadomienia | ofert', n);
