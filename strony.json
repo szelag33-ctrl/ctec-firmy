@@ -1,6 +1,6 @@
 {
- "zaktualizowano": "2026-12-30T04:38:10.766Z",
- "ofert": 320,
+ "zaktualizowano": "2026-12-30T08:12:00.051Z",
+ "ofert": 323,
  "firmy": [
   {
    "nazwa": "Polpharma",
@@ -75,15 +75,6 @@
    "odwiedzone": 9,
    "oferty": [
     {
-     "tytul": "Medical Writer II",
-     "miasta": [],
-     "data": "2026-12-02",
-     "inne": true,
-     "zdalna": true,
-     "url": "https://jobs.parexel.com/en/job/poland/medical-writer-ii/877/104088213568",
-     "widziana": "2026-12-30"
-    },
-    {
      "tytul": "Senior Regulatory Affairs Consultant - CMC Bio/Plasma Products (Home Based)",
      "miasta": [],
      "data": "2026-12-29",
@@ -93,21 +84,30 @@
      "widziana": "2026-12-30"
     },
     {
-     "tytul": "Clinical Writer - Regulatory Affairs Consultant - Homebased",
-     "miasta": [],
-     "data": "2026-12-11",
-     "inne": true,
-     "zdalna": true,
-     "url": "https://jobs.parexel.com/en/job/romania/clinical-writer-regulatory-affairs-consultant-homebased/877/104477801440",
-     "widziana": "2026-12-30"
-    },
-    {
      "tytul": "Regulatory Affairs Consultant - CMC Bio/Plasma Products (Home Based)",
      "miasta": [],
      "data": "2026-12-29",
      "inne": true,
      "zdalna": true,
      "url": "https://jobs.parexel.com/en/job/italy/regulatory-affairs-consultant-cmc-bio-plasma-products-home-based/877/105210400832",
+     "widziana": "2026-12-30"
+    },
+    {
+     "tytul": "Medical Writer II",
+     "miasta": [],
+     "data": "2026-12-02",
+     "inne": true,
+     "zdalna": true,
+     "url": "https://jobs.parexel.com/en/job/poland/medical-writer-ii/877/104088213568",
+     "widziana": "2026-12-30"
+    },
+    {
+     "tytul": "Clinical Writer - Regulatory Affairs Consultant - Homebased",
+     "miasta": [],
+     "data": "2026-12-11",
+     "inne": true,
+     "zdalna": true,
+     "url": "https://jobs.parexel.com/en/job/romania/clinical-writer-regulatory-affairs-consultant-homebased/877/104477801440",
      "widziana": "2026-12-30"
     },
     {
@@ -341,6 +341,14 @@
      "widziana": "2026-12-24"
     },
     {
+     "tytul": "Clinical Lead II - Dermatology",
+     "url": "https://www.linkedin.com/jobs/view/4482700586/",
+     "miasta": [],
+     "data": "2026-12-28",
+     "inne": false,
+     "widziana": "2026-12-30"
+    },
+    {
      "tytul": "Clinical Research Associate II, Oncology, Dermatology Neuroscience - Poland",
      "url": "https://pl.jooble.org/desc/-6934629650731703301?ckey=badania+kliniczne&rgn=0&pos=74&groupId=47693&elckey=3707893420699048494&p=2&aq=-3379706826909897826&cid=611&jobAge=652&brelb=100&bscr=90.39453&scr=90.39453",
      "miasta": [],
@@ -425,6 +433,17 @@
    "odwiedzone": 4,
    "oferty": [
     {
+     "tytul": "Global Study Manager",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-21",
+     "inne": true,
+     "zdalna": false,
+     "url": "https://careers.iconplc.com/job/barcelona/global-study-manager/3784/46565685504",
+     "widziana": "2026-12-30"
+    },
+    {
      "tytul": "Clinical Operations Manager",
      "miasta": [
       "Warszawa"
@@ -467,17 +486,6 @@
      "inne": true,
      "zdalna": false,
      "url": "https://careers.iconplc.com/job/bucharest/senior-clinical-trial-manager-biotech/3784/46672263168",
-     "widziana": "2026-12-30"
-    },
-    {
-     "tytul": "Global Study Manager",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-10-21",
-     "inne": true,
-     "zdalna": false,
-     "url": "https://careers.iconplc.com/job/madrid/global-study-manager/3784/46562888128",
      "widziana": "2026-12-30"
     },
     {
@@ -536,19 +544,6 @@
      "widziana": "2026-12-30"
     },
     {
-     "tytul": "Project Manager, Innovation & Change Management (Pharma)",
-     "miasta": [
-      "Warszawa",
-      "Gdańsk",
-      "Poznań"
-     ],
-     "data": "2026-12-29",
-     "inne": false,
-     "zdalna": false,
-     "url": "https://careers.iconplc.com/job/warsaw/project-manager-innovation-and-change-management-pharma/3784/48021135168",
-     "widziana": "2026-12-30"
-    },
-    {
      "tytul": "Clinical Python Developer",
      "miasta": [
       "Warszawa"
@@ -557,17 +552,6 @@
      "inne": true,
      "zdalna": false,
      "url": "https://careers.iconplc.com/job/dublin/clinical-python-developer/3784/46565684800",
-     "widziana": "2026-12-30"
-    },
-    {
-     "tytul": "Patient Recruitment Specialist",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-12-17",
-     "inne": true,
-     "zdalna": false,
-     "url": "https://careers.iconplc.com/job/reading/patient-recruitment-specialist/3784/47851503872",
      "widziana": "2026-12-30"
     },
     {
@@ -590,6 +574,30 @@
      "inne": true,
      "zdalna": false,
      "url": "https://careers.iconplc.com/job/paris/principal-medical-writer/3784/47450112448",
+     "widziana": "2026-12-30"
+    },
+    {
+     "tytul": "Project Manager, Innovation & Change Management (Pharma)",
+     "miasta": [
+      "Warszawa",
+      "Gdańsk",
+      "Poznań"
+     ],
+     "data": "2026-12-29",
+     "inne": false,
+     "zdalna": false,
+     "url": "https://careers.iconplc.com/job/warsaw/project-manager-innovation-and-change-management-pharma/3784/48021135168",
+     "widziana": "2026-12-30"
+    },
+    {
+     "tytul": "Patient Recruitment Specialist",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-17",
+     "inne": true,
+     "zdalna": false,
+     "url": "https://careers.iconplc.com/job/reading/patient-recruitment-specialist/3784/47851503872",
      "widziana": "2026-12-30"
     },
     {
@@ -686,11 +694,11 @@
      "miasta": [
       "Warszawa"
      ],
-     "data": "2026-12-21",
+     "data": "2026-10-21",
      "inne": true,
      "zdalna": false,
-     "url": "https://careers.iconplc.com/job/barcelona/global-study-manager/3784/46565685504",
-     "widziana": "2026-12-29"
+     "url": "https://careers.iconplc.com/job/madrid/global-study-manager/3784/46562888128",
+     "widziana": "2026-12-30"
     },
     {
      "tytul": "Project Manager, Innovation & Change Management",
@@ -1498,7 +1506,18 @@
    "nazwa": "Everest Clinical Research",
    "stan": "",
    "odwiedzone": 1,
-   "oferty": [],
+   "oferty": [
+    {
+     "tytul": "Quality Assurance Auditor I",
+     "url": "https://www.linkedin.com/jobs/view/4456407836/",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-28",
+     "inne": false,
+     "widziana": "2026-12-30"
+    }
+   ],
    "tytul": "Careers - Everest Clinical Research",
    "kandydatow": 0,
    "ok": true,
@@ -1519,10 +1538,104 @@
      "zdalna": true,
      "url": "https://careers.tfscro.com/jobs/8873691-study-start-up-lead",
      "widziana": "2026-12-30"
+    },
+    {
+     "tytul": "Principal Data Manager",
+     "url": "https://www.linkedin.com/jobs/view/4482488678/",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-28",
+     "inne": false,
+     "widziana": "2026-12-30"
+    },
+    {
+     "tytul": "EDC/CDMS Database Programming Strategy & Transformation Lead",
+     "url": "https://www.linkedin.com/jobs/view/4482489665/",
+     "miasta": [],
+     "data": "2026-12-28",
+     "inne": false,
+     "widziana": "2026-12-30"
     }
    ],
    "tytul": "TFS HealthScience Careers | Clinical Research & CRO Jobs - TFS HealthScience",
    "kandydatow": 6,
+   "ok": true,
+   "ostatnio": "2026-12-30"
+  },
+  {
+   "nazwa": "Indero",
+   "stan": "",
+   "odwiedzone": 9,
+   "oferty": [
+    {
+     "tytul": "Site Budget and Contract Lead (Poland)",
+     "url": "https://www.linkedin.com/jobs/view/4483136303/",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-29",
+     "inne": false,
+     "widziana": "2026-12-30"
+    },
+    {
+     "tytul": "Senior Clinical Data Manager (Poland)",
+     "url": "https://pl.jooble.org/desc/2574664222335065576?ckey=clinical+research&rgn=0&pos=246&groupId=47693&elckey=9030239007107677529&p=5&aq=-6766782131471168311&cid=611&jobAge=76&brelb=100&bscr=47.419437&scr=47.419437",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-27",
+     "inne": false,
+     "zdalna": false,
+     "widziana": "2026-12-30"
+    },
+    {
+     "tytul": "Risk Manager (Clinical Research)-Poland",
+     "url": "https://pl.jooble.org/desc/-9071266138968007663?ckey=clinical+trial&rgn=0&pos=245&groupId=47693&elckey=520714016942528836&p=5&aq=-975453326366828287&cid=611&jobAge=724&brelb=100&bscr=46.440796&scr=46.440796",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-21",
+     "inne": false,
+     "zdalna": false,
+     "widziana": "2026-12-30"
+    },
+    {
+     "tytul": "Medical Monitor, Dermatology, Europe",
+     "url": "https://pl.jooble.org/desc/4305304458973643911?ckey=medical+science+liaison&rgn=0&pos=55&groupId=50774&elckey=-5181874983994060640&p=2&aq=8673335977578610808&cid=611&jobAge=364&brelb=100&bscr=100.147766&scr=100.147766",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-15",
+     "inne": true,
+     "zdalna": false,
+     "widziana": "2026-12-30"
+    },
+    {
+     "tytul": "Medical Monitor, Rheumatology, Europe",
+     "url": "https://pl.jooble.org/desc/-3613220611685174975?ckey=clinical+research&rgn=0&pos=25&groupId=47693&elckey=9030239007107677529&p=1&aq=3366585584620270757&cid=611&jobAge=652&brelb=100&bscr=92.291565&scr=92.291565",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-03",
+     "inne": true,
+     "zdalna": false,
+     "widziana": "2026-12-30"
+    },
+    {
+     "tytul": "Site Contracts & Budget Manager (Poland)",
+     "url": "https://pl.jooble.org/desc/2597582893785167931?ckey=clinical+operations&rgn=0&pos=94&groupId=62520&elckey=8752341894742387014&p=2&aq=-646362280701135868&cid=611&jobAge=1012&brelb=100&bscr=55.36259&scr=55.36259",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-11-18",
+     "inne": false,
+     "zdalna": false,
+     "widziana": "2026-12-30"
+    }
+   ],
+   "tytul": "Jobs at Indero",
+   "kandydatow": 72,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -1566,7 +1679,7 @@
     }
    ],
    "tytul": "Narodowy Instytut Onkologii im. Marii Skłodowskiej-Curie – Państwowy Instytut Badawczy – O",
-   "kandydatow": 5,
+   "kandydatow": 6,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -1741,7 +1854,7 @@
    "odwiedzone": 3,
    "oferty": [],
    "tytul": "lubuskie centrum wsparcia badań klinicznych",
-   "kandydatow": 0,
+   "kandydatow": 1,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -1960,7 +2073,7 @@
    ],
    "mapa": 0,
    "tytul": "Explore current job openings | Johnson & Johnson Careers",
-   "kandydatow": 15,
+   "kandydatow": 16,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -2001,7 +2114,7 @@
    "odwiedzone": 5,
    "oferty": [],
    "tytul": "Careers - Selvita",
-   "kandydatow": 0,
+   "kandydatow": 13,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -2112,7 +2225,7 @@
    "odwiedzone": 9,
    "oferty": [],
    "tytul": "Find Your Career with Eli Lilly | Lilly Careers",
-   "kandydatow": 2,
+   "kandydatow": 0,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -2143,7 +2256,7 @@
    "odwiedzone": 9,
    "oferty": [],
    "tytul": "Find a job",
-   "kandydatow": 1,
+   "kandydatow": 0,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -2242,7 +2355,7 @@
    "odwiedzone": 5,
    "oferty": [],
    "tytul": "Kariera w Grupie LUX MED | LUX MED",
-   "kandydatow": 8,
+   "kandydatow": 7,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -2746,7 +2859,18 @@
    "nazwa": "Pharmbiotest Poland (Grudziądz)",
    "stan": "HTTP 403",
    "odwiedzone": 1,
-   "oferty": [],
+   "oferty": [
+    {
+     "tytul": "Starszy Biostatystyk / Lider ds. Rozwoju Klinicznego",
+     "url": "https://www.pracuj.pl/praca/starszy-biostatystyk-lider-ds-rozwoju-klinicznego-grudziadz-mieszka-i-5,oferta,1005277174",
+     "miasta": [
+      "Grudziądz"
+     ],
+     "data": "2026-12-26",
+     "inne": false,
+     "widziana": "2026-12-30"
+    }
+   ],
    "tytul": "Organizacja badań kontraktowych (CRO) & Usługi Bioanalityczne",
    "kandydatow": 0,
    "ok": true,
@@ -2842,12 +2966,13 @@
   },
   {
    "nazwa": "Centrum Medyczne ClinHouse (Zabrze)",
-   "stan": "page.goto: Timeout 25000ms exceeded.",
-   "odwiedzone": 0,
+   "stan": "nie znaleziono strony kariery",
+   "odwiedzone": 1,
    "oferty": [],
+   "tytul": "ClinHouse » Strona główna",
    "kandydatow": 0,
-   "ok": false,
-   "ostatnio": "2026-12-29"
+   "ok": true,
+   "ostatnio": "2026-12-30"
   },
   {
    "nazwa": "Angelius (Katowice)",
@@ -3015,7 +3140,7 @@
    "odwiedzone": 5,
    "oferty": [],
    "tytul": "Kliniki leczenia niepłodności i laboratoria medyczne | Grupa INVICTA",
-   "kandydatow": 15,
+   "kandydatow": 12,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -3241,12 +3366,11 @@
   },
   {
    "nazwa": "Kardio-Med Silesia (Zabrze)",
-   "stan": "",
-   "odwiedzone": 5,
+   "stan": "HTTP 500",
+   "odwiedzone": 0,
    "oferty": [],
-   "tytul": "Badania Kliniczne – Śląski Park Technologii Medycznych Kardio-Med Silesia sp. z o. o. - Ka",
-   "kandydatow": 8,
-   "ok": true,
+   "kandydatow": 0,
+   "ok": false,
    "ostatnio": "2026-12-30"
   },
   {
@@ -3363,7 +3487,18 @@
    "nazwa": "FutureMeds",
    "stan": "",
    "odwiedzone": 5,
-   "oferty": [],
+   "oferty": [
+    {
+     "tytul": "Starszy Specjalista / Starsza Specjalistka ds. kontaktów klinicznych",
+     "url": "https://www.pracuj.pl/praca/starszy-specjalista-starsza-specjalistka-ds-kontaktow-klinicznych-warszawa-sw-wincentego-93,oferta,1005289636",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-24",
+     "inne": false,
+     "widziana": "2026-12-30"
+    }
+   ],
    "tytul": "FutureMeds",
    "kandydatow": 1,
    "ok": true,
@@ -3397,7 +3532,7 @@
    "odwiedzone": 5,
    "oferty": [],
    "tytul": "Aktualne oferty pracy | Centrum Medyczne Medicover",
-   "kandydatow": 49,
+   "kandydatow": 48,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -3519,12 +3654,13 @@
   },
   {
    "nazwa": "Uniwersytecki Szpital Kliniczny (Wrocław)",
-   "stan": "page.goto: Timeout 25000ms exceeded.",
-   "odwiedzone": 0,
+   "stan": "",
+   "odwiedzone": 5,
    "oferty": [],
+   "tytul": "Uniwersytecki Szpital Kliniczny we Wrocławiu",
    "kandydatow": 0,
-   "ok": false,
-   "ostatnio": "2026-12-29"
+   "ok": true,
+   "ostatnio": "2026-12-30"
   },
   {
    "nazwa": "Szpital Uniwersytecki (Kraków)",
@@ -3558,8 +3694,8 @@
   },
   {
    "nazwa": "Uniwersytet Medyczny w Łodzi",
-   "stan": "HTTP 403",
-   "odwiedzone": 5,
+   "stan": "",
+   "odwiedzone": 4,
    "oferty": [],
    "tytul": "Uniwersytet Medyczny w Łodzi - największa uczelnia medyczna w Polsce",
    "kandydatow": 2,
@@ -3993,7 +4129,7 @@
    ],
    "mapa": 0,
    "tytul": "Careers at Fortrea | Fortrea Jobs",
-   "kandydatow": 20,
+   "kandydatow": 21,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -4919,7 +5055,7 @@
    "odwiedzone": 9,
    "oferty": [],
    "tytul": "ONE STADA CAREER PORTAL",
-   "kandydatow": 11,
+   "kandydatow": 12,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -5033,6 +5169,16 @@
    "odwiedzone": 1,
    "oferty": [
     {
+     "tytul": "Senior Specialist, Global Case Management",
+     "url": "https://www.linkedin.com/jobs/view/4497773257/",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-28",
+     "inne": false,
+     "widziana": "2026-12-30"
+    },
+    {
      "tytul": "Senior Manager, Commercial & Medical Affairs Business Partner",
      "url": "https://pl.jooble.org/desc/8617532466955873806?ckey=medical+science+liaison&rgn=0&pos=27&groupId=50774&elckey=-5181874983994060640&p=1&aq=-540994502771440146&cid=611&jobAge=284&brelb=100&bscr=146.47356&scr=146.47356",
      "miasta": [
@@ -5136,7 +5282,7 @@
    "odwiedzone": 9,
    "oferty": [],
    "tytul": "Search Jobs | Siemens Healthineers",
-   "kandydatow": 33,
+   "kandydatow": 42,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -5194,9 +5340,20 @@
    "nazwa": "Allucent",
    "stan": "",
    "odwiedzone": 9,
-   "oferty": [],
+   "oferty": [
+    {
+     "tytul": "Site & Patient Engagement Manager II (Europe)",
+     "url": "https://www.linkedin.com/jobs/view/4506679991/",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-29",
+     "inne": false,
+     "widziana": "2026-12-30"
+    }
+   ],
    "tytul": "Careers - Join Allucent and Build a Successful Future",
-   "kandydatow": 84,
+   "kandydatow": 67,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -5255,7 +5412,7 @@
    "oferty": [],
    "mapa": 0,
    "tytul": "Clinical Trial Manager Jobs: Research Pharmacovigilance | Clario",
-   "kandydatow": 2,
+   "kandydatow": 3,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -5308,7 +5465,7 @@
    "odwiedzone": 9,
    "oferty": [],
    "tytul": "Join Excelya: the global CRO that puts you first",
-   "kandydatow": 33,
+   "kandydatow": 40,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -5328,7 +5485,7 @@
    "odwiedzone": 9,
    "oferty": [],
    "tytul": "Labcorp Careers",
-   "kandydatow": 23,
+   "kandydatow": 22,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -5338,7 +5495,7 @@
    "odwiedzone": 9,
    "oferty": [],
    "tytul": "Careers at Almac Group - Almac",
-   "kandydatow": 1,
+   "kandydatow": 0,
    "ok": true,
    "ostatnio": "2026-12-30"
   },
@@ -5362,118 +5519,17 @@
    "ok": false
   },
   {
-   "nazwa": "Premier Research (LinkedIn)",
+   "nazwa": "Ośrodek Badań Klinicznych CLINSANTE (LinkedIn)",
    "stan": "",
    "zrodlo": "powiadomienia",
    "oferty": [
     {
-     "tytul": "Clinical Lead II - Dermatology",
-     "url": "https://www.linkedin.com/jobs/view/4482700586/",
-     "miasta": [],
-     "data": "2026-12-28",
-     "inne": false,
-     "widziana": "2026-12-30"
-    }
-   ],
-   "ok": true,
-   "ostatnio": "2026-12-30"
-  },
-  {
-   "nazwa": "Moderna (LinkedIn)",
-   "stan": "",
-   "zrodlo": "powiadomienia",
-   "oferty": [
-    {
-     "tytul": "Senior Specialist, Global Case Management",
-     "url": "https://www.linkedin.com/jobs/view/4497773257/",
+     "tytul": "Koordynator badań klinicznych",
+     "url": "https://www.linkedin.com/jobs/view/4502878253/",
      "miasta": [
-      "Warszawa"
+      "Bydgoszcz"
      ],
-     "data": "2026-12-28",
-     "inne": false,
-     "widziana": "2026-12-30"
-    }
-   ],
-   "ok": true,
-   "ostatnio": "2026-12-30"
-  },
-  {
-   "nazwa": "TFS HealthScience (LinkedIn)",
-   "stan": "",
-   "zrodlo": "powiadomienia",
-   "oferty": [
-    {
-     "tytul": "Principal Data Manager",
-     "url": "https://www.linkedin.com/jobs/view/4482488678/",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-12-28",
-     "inne": false,
-     "widziana": "2026-12-30"
-    },
-    {
-     "tytul": "EDC/CDMS Database Programming Strategy & Transformation Lead",
-     "url": "https://www.linkedin.com/jobs/view/4482489665/",
-     "miasta": [],
-     "data": "2026-12-28",
-     "inne": false,
-     "widziana": "2026-12-30"
-    }
-   ],
-   "ok": true,
-   "ostatnio": "2026-12-30"
-  },
-  {
-   "nazwa": "Everest Clinical Research (LinkedIn)",
-   "stan": "",
-   "zrodlo": "powiadomienia",
-   "oferty": [
-    {
-     "tytul": "Quality Assurance Auditor I",
-     "url": "https://www.linkedin.com/jobs/view/4456407836/",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-12-28",
-     "inne": false,
-     "widziana": "2026-12-30"
-    }
-   ],
-   "ok": true,
-   "ostatnio": "2026-12-30"
-  },
-  {
-   "nazwa": "Pharmbiotest Poland (Pracuj.pl)",
-   "stan": "",
-   "zrodlo": "powiadomienia",
-   "oferty": [
-    {
-     "tytul": "Starszy Biostatystyk / Lider ds. Rozwoju Klinicznego",
-     "url": "https://www.pracuj.pl/praca/starszy-biostatystyk-lider-ds-rozwoju-klinicznego-grudziadz-mieszka-i-5,oferta,1005277174",
-     "miasta": [
-      "Grudziądz"
-     ],
-     "data": "2026-12-26",
-     "inne": false,
-     "widziana": "2026-12-30"
-    }
-   ],
-   "ok": true,
-   "ostatnio": "2026-12-30"
-  },
-  {
-   "nazwa": "FutureMeds (Pracuj.pl)",
-   "stan": "",
-   "zrodlo": "powiadomienia",
-   "oferty": [
-    {
-     "tytul": "Starszy Specjalista / Starsza Specjalistka ds. kontaktów klinicznych",
-     "url": "https://www.pracuj.pl/praca/starszy-specjalista-starsza-specjalistka-ds-kontaktow-klinicznych-warszawa-sw-wincentego-93,oferta,1005289636",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-12-24",
+     "data": "2026-12-29",
      "inne": false,
      "widziana": "2026-12-30"
     }
@@ -5816,70 +5872,6 @@
       "Warszawa"
      ],
      "data": "2026-12-17",
-     "inne": false,
-     "zdalna": false,
-     "widziana": "2026-12-30"
-    }
-   ],
-   "ok": true,
-   "ostatnio": "2026-12-30"
-  },
-  {
-   "nazwa": "Indero (Jooble)",
-   "stan": "",
-   "zrodlo": "Jooble",
-   "oferty": [
-    {
-     "tytul": "Senior Clinical Data Manager (Poland)",
-     "url": "https://pl.jooble.org/desc/2574664222335065576?ckey=clinical+research&rgn=0&pos=246&groupId=47693&elckey=9030239007107677529&p=5&aq=-6766782131471168311&cid=611&jobAge=76&brelb=100&bscr=47.419437&scr=47.419437",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-12-27",
-     "inne": false,
-     "zdalna": false,
-     "widziana": "2026-12-30"
-    },
-    {
-     "tytul": "Risk Manager (Clinical Research)-Poland",
-     "url": "https://pl.jooble.org/desc/-9071266138968007663?ckey=clinical+trial&rgn=0&pos=245&groupId=47693&elckey=520714016942528836&p=5&aq=-975453326366828287&cid=611&jobAge=724&brelb=100&bscr=46.440796&scr=46.440796",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-12-21",
-     "inne": false,
-     "zdalna": false,
-     "widziana": "2026-12-30"
-    },
-    {
-     "tytul": "Medical Monitor, Dermatology, Europe",
-     "url": "https://pl.jooble.org/desc/4305304458973643911?ckey=medical+science+liaison&rgn=0&pos=55&groupId=50774&elckey=-5181874983994060640&p=2&aq=8673335977578610808&cid=611&jobAge=364&brelb=100&bscr=100.147766&scr=100.147766",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-12-15",
-     "inne": true,
-     "zdalna": false,
-     "widziana": "2026-12-30"
-    },
-    {
-     "tytul": "Medical Monitor, Rheumatology, Europe",
-     "url": "https://pl.jooble.org/desc/-3613220611685174975?ckey=clinical+research&rgn=0&pos=25&groupId=47693&elckey=9030239007107677529&p=1&aq=3366585584620270757&cid=611&jobAge=652&brelb=100&bscr=92.291565&scr=92.291565",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-12-03",
-     "inne": true,
-     "zdalna": false,
-     "widziana": "2026-12-30"
-    },
-    {
-     "tytul": "Site Contracts & Budget Manager (Poland)",
-     "url": "https://pl.jooble.org/desc/2597582893785167931?ckey=clinical+operations&rgn=0&pos=94&groupId=62520&elckey=8752341894742387014&p=2&aq=-646362280701135868&cid=611&jobAge=1012&brelb=100&bscr=55.36259&scr=55.36259",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-11-18",
      "inne": false,
      "zdalna": false,
      "widziana": "2026-12-30"
