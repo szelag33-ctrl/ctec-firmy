@@ -1,21 +1,117 @@
 {
- "zaktualizowano": "2026-12-30",
+ "zaktualizowano": "2026-12-31",
  "oferty": [
+  {
+   "tytul": "Consulting Clinician - MADRS Clinical Rater (Polish Fluency)",
+   "firma": "Cogstate",
+   "miejsce": "Polska",
+   "data": "2026-12-30",
+   "zdalna": false,
+   "url": "https://pl.jooble.org/desc/8227041689122646092?ckey=clinical+research&rgn=0&pos=52&groupId=47693&elckey=-1694127870098251466&p=2&aq=-7813467524226856266&cid=611&jobAge=28&brelb=100&bscr=76.52997&scr=76.52997"
+  },
+  {
+   "tytul": "Director, Global Regulatory Affairs",
+   "firma": "Medison Pharma",
+   "miejsce": "Warszawa",
+   "data": "2026-12-30",
+   "zdalna": false,
+   "url": "https://pl.jooble.org/desc/9187740179060473315?ckey=regulatory+affairs&rgn=0&pos=66&groupId=47649&elckey=1568798513863364358&p=2&aq=3168942216313334078&cid=611&jobAge=532&brelb=100&bscr=43.006466&scr=43.006466"
+  },
+  {
+   "tytul": "Medical Advisor - Lekarz",
+   "firma": "Grafton",
+   "miejsce": "Katowice",
+   "data": "2026-12-30",
+   "zdalna": false,
+   "url": "https://pl.jooble.org/desc/4696563845525052605?ckey=medical+advisor&rgn=0&pos=7&groupId=55162&elckey=-5361366437918470219&p=1&aq=-5138022617884544350&cid=611&jobAge=22&brelb=100&bscr=38.391266&scr=38.391266"
+  },
   {
    "tytul": "Pipeline Medical Science Liaison",
    "firma": "AbbVie",
+   "miejsce": "Warszawa; Łódź",
+   "data": "2026-12-30",
+   "zdalna": false,
+   "url": "https://pl.jooble.org/desc/4917450935780038849?ckey=clinical+research&rgn=0&pos=153&groupId=47693&elckey=-1694127870098251466&p=4&aq=4858680595873281814&cid=611&jobAge=28&brelb=100&bscr=50.51122&scr=50.51122"
+  },
+  {
+   "tytul": "Regulatory Affairs Specialist",
+   "firma": "Premium Plus Poland",
+   "miejsce": "Wysogotowo, gm. Tarnowo Podgórne, Wielkopolskie",
+   "data": "2026-12-30",
+   "zdalna": false,
+   "url": "https://pl.jooble.org/desc/-7666964484054088474?ckey=regulatory+affairs&rgn=0&pos=50&groupId=47649&elckey=1568798513863364358&p=1&aq=-8014693405309759761&cid=611&jobAge=28&brelb=10&bscr=47.696884&scr=47.696884"
+  },
+  {
+   "tytul": "Clinical Data Coordinator I",
+   "firma": "ICON",
    "miejsce": "Warszawa",
    "data": "2026-12-29",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/4917450935780038849?ckey=clinical+research&rgn=0&pos=166&groupId=47693&elckey=9030239007107677529&p=4&aq=-6211648702965116313&cid=611&jobAge=28&brelb=100&bscr=53.55797&scr=53.55797"
+   "url": "https://pl.jooble.org/desc/8291966999785934436?ckey=clinical+research&rgn=0&pos=138&groupId=47693&elckey=-1694127870098251466&p=3&aq=4001840011592763463&cid=611&jobAge=52&brelb=100&bscr=53.10146&scr=53.10146"
+  },
+  {
+   "tytul": "Clinical Trial Associate",
+   "firma": "ICON",
+   "miejsce": "Warszawa",
+   "data": "2026-12-29",
+   "zdalna": false,
+   "url": "https://pl.jooble.org/desc/-1841491364609440486?ckey=badania+kliniczne&rgn=0&pos=190&groupId=47693&elckey=-7016473456506880501&p=4&aq=2254779913617968458&cid=611&jobAge=52&brelb=100&bscr=65.61495&scr=65.61495"
+  },
+  {
+   "tytul": "Clinical Trial Supply Manager",
+   "firma": "ICON",
+   "miejsce": "Warszawa",
+   "data": "2026-12-29",
+   "zdalna": false,
+   "url": "https://pl.jooble.org/desc/-2262528142853689958?ckey=clinical+trial+manager&rgn=0&pos=15&groupId=-1815082159&elckey=5415214717120382497&p=1&aq=-2620251805287231442&cid=611&jobAge=52&brelb=100&bscr=88.583435&scr=88.583435"
+  },
+  {
+   "tytul": "Project Manager, Feasibility Site Activation (PM / Senior PM)",
+   "firma": "ICON",
+   "miejsce": "Warszawa",
+   "data": "2026-12-29",
+   "zdalna": false,
+   "url": "https://pl.jooble.org/desc/2777503372106124910?ckey=study+start-up&rgn=0&pos=52&groupId=0&elckey=-1749514513871810432&p=2&aq=3803108170297697630&cid=611&jobAge=52&brelb=100&bscr=56.65234&scr=56.65234"
   },
   {
    "tytul": "Quality Specialist - Client Quality Management (pharmacovigilance experience required)",
    "firma": "Ergomed",
+   "miejsce": "Zdalna",
+   "data": "2026-12-29",
+   "zdalna": true,
+   "url": "https://pl.jooble.org/desc/-3553713934345416685?ckey=clinical+trial&rgn=0&pos=247&groupId=47693&elckey=8243091213446151457&p=5&aq=6151928742190745889&cid=611&jobAge=52&brelb=100&bscr=42.4029&scr=42.4029"
+  },
+  {
+   "tytul": "Site Contracts Negotiator",
+   "firma": "ICON",
    "miejsce": "Warszawa",
    "data": "2026-12-29",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-1885194350573766824?ckey=pharmacovigilance&rgn=0&pos=48&groupId=47754&elckey=6450947264681144664&p=1&aq=-8172753670413007178&cid=611&jobAge=28&brelb=100&bscr=41.960857&scr=41.960857"
+   "url": "https://pl.jooble.org/desc/-8443172553576642094?ckey=study+start-up&rgn=0&pos=51&groupId=0&elckey=-1749514513871810432&p=2&aq=3803108170297697630&cid=611&jobAge=52&brelb=100&bscr=56.65234&scr=56.65234"
+  },
+  {
+   "tytul": "Specjalista ds. dokumentacji klinicznej TMF",
+   "firma": "VascoWork",
+   "miejsce": "Polska",
+   "data": "2026-12-29",
+   "zdalna": false,
+   "url": "https://pl.jooble.org/desc/1498150870802291829?ckey=TMF&rgn=0&pos=7&groupId=0&elckey=-5313229315575243542&p=1&aq=-3804075509098334728&cid=611&jobAge=52&brelb=100&bscr=165.61954&scr=165.61954"
+  },
+  {
+   "tytul": "TMF Lead",
+   "firma": "ICON",
+   "miejsce": "Warszawa",
+   "data": "2026-12-29",
+   "zdalna": false,
+   "url": "https://pl.jooble.org/desc/-4289634730073778619?ckey=TMF&rgn=0&pos=2&groupId=0&elckey=-5313229315575243542&p=1&aq=-3804075509098334728&cid=611&jobAge=52&brelb=100&bscr=171.61444&scr=171.61444"
+  },
+  {
+   "tytul": "TMF Specialist I",
+   "firma": "ICON",
+   "miejsce": "Warszawa",
+   "data": "2026-12-29",
+   "zdalna": false,
+   "url": "https://pl.jooble.org/desc/-8321583316681595702?ckey=TMF&rgn=0&pos=6&groupId=0&elckey=-5313229315575243542&p=1&aq=-3804075509098334728&cid=611&jobAge=52&brelb=100&bscr=165.61954&scr=165.61954"
   },
   {
    "tytul": "Associate Director, Clinical Data Management",
@@ -23,7 +119,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-28",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/5895178803434259157?ckey=clinical+trial+manager&rgn=0&pos=67&groupId=-1815082159&elckey=-2307162479383240124&p=2&aq=-4037136290175456446&cid=611&jobAge=52&brelb=100&bscr=19.266525&scr=19.266525"
+   "url": "https://pl.jooble.org/desc/-1946468452518506723?ckey=clinical+trial+manager&rgn=0&pos=79&groupId=-1815082159&elckey=5415214717120382497&p=2&aq=3277712891482742148&cid=611&jobAge=76&brelb=100&bscr=17.422304&scr=17.422304"
   },
   {
    "tytul": "Associate Director, Clinical Study Management",
@@ -31,7 +127,15 @@
    "miejsce": "Łódź; Warszawa",
    "data": "2026-12-28",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/8874956439507877214?ckey=clinical+research&rgn=0&pos=45&groupId=47693&elckey=9030239007107677529&p=1&aq=3366585584620270757&cid=611&jobAge=892&brelb=100&bscr=85.45379&scr=85.45379"
+   "url": "https://pl.jooble.org/desc/8874956439507877214?ckey=clinical+research&rgn=0&pos=40&groupId=47693&elckey=-1694127870098251466&p=1&aq=7396834868545951274&cid=611&jobAge=916&brelb=100&bscr=79.08432&scr=79.08432"
+  },
+  {
+   "tytul": "Associate Director, Pharmacovigilance Clinical Operations",
+   "firma": "Takeda",
+   "miejsce": "Warszawa",
+   "data": "2026-12-28",
+   "zdalna": false,
+   "url": "https://pl.jooble.org/desc/-1740397726025237590?ckey=clinical+operations&rgn=0&pos=3&groupId=62520&elckey=-1972024982463541981&p=1&aq=1825415562193086784&cid=611&jobAge=76&brelb=100&bscr=229.87953&scr=229.87953"
   },
   {
    "tytul": "Associate Director, Quantitative Clinical Pharmacology Lead",
@@ -39,7 +143,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-28",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/6722860759958253020?ckey=clinical+operations&rgn=0&pos=67&groupId=62520&elckey=8752341894742387014&p=2&aq=-646362280701135868&cid=611&jobAge=52&brelb=100&bscr=57.646996&scr=57.646996"
+   "url": "https://pl.jooble.org/desc/3226477862263970956?ckey=clinical+research&rgn=0&pos=111&groupId=47693&elckey=-1694127870098251466&p=3&aq=4001840011592763463&cid=611&jobAge=76&brelb=100&bscr=56.93418&scr=56.93418"
   },
   {
    "tytul": "Clinical Study Manager",
@@ -47,7 +151,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-28",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/939484461787089202?ckey=clinical+research&rgn=0&pos=159&groupId=47693&elckey=9030239007107677529&p=4&aq=-6211648702965116313&cid=611&jobAge=52&brelb=100&bscr=54.842262&scr=54.842262"
+   "url": "https://pl.jooble.org/desc/301535366337312765?ckey=clinical+research&rgn=0&pos=168&groupId=47693&elckey=-1694127870098251466&p=4&aq=4858680595873281814&cid=611&jobAge=76&brelb=100&bscr=47.958206&scr=47.958206"
   },
   {
    "tytul": "Director, Clinical Data Scientist",
@@ -55,7 +159,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-28",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-2579513128809012566?ckey=clinical+research&rgn=0&pos=114&groupId=47693&elckey=9030239007107677529&p=3&aq=-622551835939173152&cid=611&jobAge=52&brelb=100&bscr=62.043842&scr=62.043842"
+   "url": "https://pl.jooble.org/desc/6226955924084762575?ckey=clinical+research&rgn=0&pos=99&groupId=47693&elckey=-1694127870098251466&p=2&aq=-7813467524226856266&cid=611&jobAge=76&brelb=100&bscr=58.7697&scr=58.7697"
   },
   {
    "tytul": "Director, Clinical Data Scientist - Statistics",
@@ -63,7 +167,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-28",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/7314671005681365414?ckey=clinical+research&rgn=0&pos=122&groupId=47693&elckey=9030239007107677529&p=3&aq=-622551835939173152&cid=611&jobAge=52&brelb=100&bscr=60.627995&scr=60.627995"
+   "url": "https://pl.jooble.org/desc/4414854427926128076?ckey=clinical+research&rgn=0&pos=126&groupId=47693&elckey=-1694127870098251466&p=3&aq=4001840011592763463&cid=611&jobAge=76&brelb=100&bscr=54.845364&scr=54.845364"
   },
   {
    "tytul": "Director, Drug Safety Physician, Medical Review",
@@ -71,15 +175,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-28",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-7996003355383478529?ckey=pharmacovigilance&rgn=0&pos=130&groupId=47754&elckey=6450947264681144664&p=3&aq=-3349849666770048794&cid=611&jobAge=52&brelb=100&bscr=27.910378&scr=27.910378"
-  },
-  {
-   "tytul": "Director, Quantitative Clinical Pharmacology Lead",
-   "firma": "Takeda",
-   "miejsce": "Warszawa",
-   "data": "2026-12-28",
-   "zdalna": false,
-   "url": "https://pl.jooble.org/desc/3449635209842230679?ckey=clinical+research&rgn=0&pos=109&groupId=47693&elckey=9030239007107677529&p=3&aq=-622551835939173152&cid=611&jobAge=52&brelb=100&bscr=62.77954&scr=62.77954"
+   "url": "https://pl.jooble.org/desc/801013258605523686?ckey=pharmacovigilance&rgn=0&pos=134&groupId=47754&elckey=-4273419612524784331&p=3&aq=6341644164375640302&cid=611&jobAge=76&brelb=100&bscr=26.219982&scr=26.219982"
   },
   {
    "tytul": "Manager Clinical Study Management",
@@ -87,7 +183,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-28",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/4136687880761523980?ckey=clinical+research&rgn=0&pos=81&groupId=47693&elckey=9030239007107677529&p=2&aq=-8552458707416225152&cid=611&jobAge=460&brelb=100&bscr=72.024826&scr=72.024826"
+   "url": "https://pl.jooble.org/desc/4136687880761523980?ckey=clinical+research&rgn=0&pos=75&groupId=47693&elckey=-1694127870098251466&p=2&aq=-7813467524226856266&cid=611&jobAge=484&brelb=100&bscr=65.737175&scr=65.737175"
   },
   {
    "tytul": "Manager, Clinical Data Scientist",
@@ -95,7 +191,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-28",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-1064043991205171791?ckey=clinical+research&rgn=0&pos=184&groupId=47693&elckey=9030239007107677529&p=4&aq=-6211648702965116313&cid=611&jobAge=52&brelb=100&bscr=51.8616&scr=51.8616"
+   "url": "https://pl.jooble.org/desc/-1200162004453782101?ckey=clinical+research&rgn=0&pos=176&groupId=47693&elckey=-1694127870098251466&p=4&aq=4858680595873281814&cid=611&jobAge=76&brelb=100&bscr=47.29845&scr=47.29845"
   },
   {
    "tytul": "Medical Director - Patient Safety and Pharmacovigilance (PSPV)",
@@ -103,7 +199,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-28",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-8572748330782531376?ckey=clinical+trial+manager&rgn=0&pos=44&groupId=-1815082159&elckey=-2307162479383240124&p=1&aq=-7432950164745037036&cid=611&jobAge=700&brelb=10&bscr=37.736496&scr=37.736496"
+   "url": "https://pl.jooble.org/desc/115483931802275212?ckey=clinical+trial+manager&rgn=0&pos=68&groupId=-1815082159&elckey=5415214717120382497&p=2&aq=3277712891482742148&cid=611&jobAge=76&brelb=100&bscr=18.565271&scr=18.565271"
   },
   {
    "tytul": "Medical Director, Clinical Science, Oncology",
@@ -111,7 +207,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-28",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-1442304161503169841?ckey=clinical+research&rgn=0&pos=87&groupId=47693&elckey=9030239007107677529&p=2&aq=-8552458707416225152&cid=611&jobAge=316&brelb=100&bscr=70.567764&scr=70.567764"
+   "url": "https://pl.jooble.org/desc/-1442304161503169841?ckey=clinical+research&rgn=0&pos=84&groupId=47693&elckey=-1694127870098251466&p=2&aq=-7813467524226856266&cid=611&jobAge=340&brelb=100&bscr=62.51468&scr=62.51468"
   },
   {
    "tytul": "Medical Director, Pharmacovigilance",
@@ -119,7 +215,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-28",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/3325607010132033712?ckey=clinical+trial+manager&rgn=0&pos=39&groupId=-1815082159&elckey=-2307162479383240124&p=1&aq=-7432950164745037036&cid=611&jobAge=1156&brelb=100&bscr=38.505188&scr=38.505188"
+   "url": "https://pl.jooble.org/desc/3325607010132033712?ckey=clinical+trial+manager&rgn=0&pos=37&groupId=-1815082159&elckey=5415214717120382497&p=1&aq=-2620251805287231442&cid=611&jobAge=1180&brelb=100&bscr=37.130543&scr=37.130543"
   },
   {
    "tytul": "Scientific Director, Clinical Scientist",
@@ -127,7 +223,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-28",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-1734200561878549309?ckey=badania+kliniczne&rgn=0&pos=75&groupId=47693&elckey=3707893420699048494&p=2&aq=-3379706826909897826&cid=611&jobAge=316&brelb=100&bscr=90.268036&scr=90.268036"
+   "url": "https://pl.jooble.org/desc/-1734200561878549309?ckey=badania+kliniczne&rgn=0&pos=78&groupId=47693&elckey=-7016473456506880501&p=2&aq=-2388801818052777063&cid=611&jobAge=340&brelb=100&bscr=82.339035&scr=82.339035"
   },
   {
    "tytul": "Senior Clinical Study Associate",
@@ -135,7 +231,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-28",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/7263826398066101?ckey=clinical+research&rgn=0&pos=59&groupId=47693&elckey=9030239007107677529&p=2&aq=-8552458707416225152&cid=611&jobAge=52&brelb=100&bscr=82.1474&scr=82.1474"
+   "url": "https://pl.jooble.org/desc/-2983374308918281166?ckey=clinical+research&rgn=0&pos=44&groupId=47693&elckey=-1694127870098251466&p=1&aq=7396834868545951274&cid=611&jobAge=76&brelb=100&bscr=78.54287&scr=78.54287"
   },
   {
    "tytul": "Senior Director, Clinical Data Science, Poland Lead (R&D Data & Quantitative Sciences)",
@@ -143,7 +239,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-28",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-5442721381727886794?ckey=clinical+trial&rgn=0&pos=146&groupId=47693&elckey=520714016942528836&p=3&aq=-3794542436268275950&cid=611&jobAge=292&brelb=100&bscr=53.910484&scr=53.910484"
+   "url": "https://pl.jooble.org/desc/-5442721381727886794?ckey=clinical+trial&rgn=0&pos=159&groupId=47693&elckey=8243091213446151457&p=4&aq=-8900697661262461880&cid=611&jobAge=316&brelb=100&bscr=47.782417&scr=47.782417"
   },
   {
    "tytul": "Senior Manager, Clinical Data Management",
@@ -151,7 +247,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-28",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/3026924973545140249?ckey=clinical+research&rgn=0&pos=215&groupId=47693&elckey=9030239007107677529&p=5&aq=-6766782131471168311&cid=611&jobAge=52&brelb=100&bscr=48.88481&scr=48.88481"
+   "url": "https://pl.jooble.org/desc/-1964345135437951831?ckey=clinical+research&rgn=0&pos=209&groupId=47693&elckey=-1694127870098251466&p=5&aq=4200700892997620617&cid=611&jobAge=76&brelb=100&bscr=44.490658&scr=44.490658"
   },
   {
    "tytul": "Senior Manager, Pharmacovigilance Clinical Operations",
@@ -159,7 +255,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-28",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/11333845486135302?ckey=clinical+trial&rgn=0&pos=189&groupId=47693&elckey=520714016942528836&p=4&aq=4502367332018908942&cid=611&jobAge=340&brelb=100&bscr=49.60725&scr=49.60725"
+   "url": "https://pl.jooble.org/desc/11333845486135302?ckey=clinical+trial&rgn=0&pos=203&groupId=47693&elckey=8243091213446151457&p=5&aq=6151928742190745889&cid=611&jobAge=364&brelb=100&bscr=44.39618&scr=44.39618"
   },
   {
    "tytul": "Senior Clinical Data Manager (Poland)",
@@ -167,7 +263,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-27",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/2574664222335065576?ckey=clinical+research&rgn=0&pos=246&groupId=47693&elckey=9030239007107677529&p=5&aq=-6766782131471168311&cid=611&jobAge=76&brelb=100&bscr=47.419437&scr=47.419437"
+   "url": "https://pl.jooble.org/desc/2574664222335065576?ckey=clinical+trial+manager&rgn=0&pos=28&groupId=-1815082159&elckey=5415214717120382497&p=1&aq=-2620251805287231442&cid=611&jobAge=100&brelb=100&bscr=50.895004&scr=50.895004"
   },
   {
    "tytul": "Specjalista / Specjalistka ds. Rejestracji Leków",
@@ -175,7 +271,7 @@
    "miejsce": "Gdańsk",
    "data": "2026-12-27",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/8894821374071600480?ckey=pharmacovigilance&rgn=0&pos=140&groupId=47754&elckey=6450947264681144664&p=3&aq=-3349849666770048794&cid=611&jobAge=76&brelb=110&bscr=27.15834&scr=27.15834"
+   "url": "https://pl.jooble.org/desc/8894821374071600480?ckey=pharmacovigilance&rgn=0&pos=135&groupId=47754&elckey=-4273419612524784331&p=3&aq=6341644164375640302&cid=611&jobAge=100&brelb=110&bscr=26.210623&scr=26.210623"
   },
   {
    "tytul": "Clinical Data Manager/ Snr Clinical Data Manager",
@@ -183,7 +279,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-26",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-8236969591173331272?ckey=clinical+trial+manager&rgn=0&pos=12&groupId=-1815082159&elckey=-2307162479383240124&p=1&aq=-7432950164745037036&cid=611&jobAge=1244&brelb=100&bscr=104.364426&scr=104.364426"
+   "url": "https://pl.jooble.org/desc/-8236969591173331272?ckey=clinical+trial+manager&rgn=0&pos=9&groupId=-1815082159&elckey=5415214717120382497&p=1&aq=-2620251805287231442&cid=611&jobAge=1268&brelb=100&bscr=99.11839&scr=99.11839"
   },
   {
    "tytul": "Clinical Research Associate",
@@ -191,7 +287,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-26",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-923586910724455080?ckey=badania+kliniczne&rgn=0&pos=79&groupId=47693&elckey=3707893420699048494&p=2&aq=-3379706826909897826&cid=611&jobAge=100&brelb=100&bscr=89.83171&scr=89.83171"
+   "url": "https://pl.jooble.org/desc/7396696533433292807?ckey=badania+kliniczne&rgn=0&pos=79&groupId=47693&elckey=-7016473456506880501&p=2&aq=-2388801818052777063&cid=611&jobAge=124&brelb=100&bscr=81.951096&scr=81.951096"
   },
   {
    "tytul": "Clinical Research Associate (CRA) Poland",
@@ -199,15 +295,23 @@
    "miejsce": "Warszawa",
    "data": "2026-12-26",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-3748749974962269398?ckey=badania+kliniczne&rgn=0&pos=88&groupId=47693&elckey=3707893420699048494&p=2&aq=-3379706826909897826&cid=611&jobAge=100&brelb=100&bscr=87.54556&scr=87.54556"
+   "url": "https://pl.jooble.org/desc/-2806262824263628676?ckey=badania+kliniczne&rgn=0&pos=93&groupId=47693&elckey=-7016473456506880501&p=2&aq=-2388801818052777063&cid=611&jobAge=124&brelb=100&bscr=80.2224&scr=80.2224"
   },
   {
-   "tytul": "Director, Global Regulatory Affairs",
-   "firma": "Medison Pharma",
+   "tytul": "Regulatory Affairs Specialist, IQVIA Biotech",
+   "firma": "IQVIA",
    "miejsce": "Warszawa",
    "data": "2026-12-26",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/2016046482673255272?ckey=regulatory+affairs&rgn=0&pos=63&groupId=47649&elckey=-6153578682640258263&p=2&aq=-8592377886103285242&cid=611&jobAge=508&brelb=100&bscr=45.4712&scr=45.4712"
+   "url": "https://pl.jooble.org/desc/8265221702824483713?ckey=clinical+operations&rgn=0&pos=49&groupId=62520&elckey=-1972024982463541981&p=1&aq=1825415562193086784&cid=611&jobAge=212&brelb=100&bscr=57.08617&scr=57.08617"
+  },
+  {
+   "tytul": "Senior Study Data Management Quality Leader (Sr DMQL)",
+   "firma": "GSK",
+   "miejsce": "Warszawa",
+   "data": "2026-12-26",
+   "zdalna": false,
+   "url": "https://pl.jooble.org/desc/-5206601448976572682?ckey=clinical+data&rgn=0&pos=55&groupId=62017&elckey=1519939625579551735&p=2&aq=-9042505758475406529&cid=611&jobAge=124&brelb=100&bscr=32.220898&scr=32.220898"
   },
   {
    "tytul": "Assistant CRA FSP - Poland",
@@ -215,7 +319,7 @@
    "miejsce": "Zdalna",
    "data": "2026-12-25",
    "zdalna": true,
-   "url": "https://pl.jooble.org/desc/3961715617239796097?ckey=badania+kliniczne&rgn=0&pos=127&groupId=47693&elckey=3707893420699048494&p=3&aq=4121326678819656887&cid=611&jobAge=124&brelb=100&bscr=80.43273&scr=80.43273"
+   "url": "https://pl.jooble.org/desc/-2684575157279509774?ckey=badania+kliniczne&rgn=0&pos=120&groupId=47693&elckey=-7016473456506880501&p=3&aq=-7697562885302569188&cid=611&jobAge=148&brelb=100&bscr=73.065605&scr=73.065605"
   },
   {
    "tytul": "Regulatory Affairs Specialist",
@@ -223,7 +327,7 @@
    "miejsce": "Zdalna",
    "data": "2026-12-25",
    "zdalna": true,
-   "url": "https://pl.jooble.org/desc/1262668123588840141?ckey=regulatory+affairs&rgn=0&pos=24&groupId=47649&elckey=-6153578682640258263&p=1&aq=-5671801072220530759&cid=611&jobAge=124&brelb=100&bscr=57.548412&scr=57.548412"
+   "url": "https://pl.jooble.org/desc/8491372053454013003?ckey=regulatory+affairs&rgn=0&pos=27&groupId=47649&elckey=1568798513863364358&p=1&aq=-8014693405309759761&cid=611&jobAge=148&brelb=100&bscr=54.75718&scr=54.75718"
   },
   {
    "tytul": "Senior Clinical Research Associate - Poland (Trojmiasto / Koszalin / Poznan / By",
@@ -231,7 +335,15 @@
    "miejsce": "Zdalna",
    "data": "2026-12-25",
    "zdalna": true,
-   "url": "https://pl.jooble.org/desc/-7531615264019494343?ckey=badania+kliniczne&rgn=0&pos=55&groupId=47693&elckey=3707893420699048494&p=2&aq=-3379706826909897826&cid=611&jobAge=124&brelb=100&bscr=92.84293&scr=92.84293"
+   "url": "https://pl.jooble.org/desc/3346352430937977679?ckey=badania+kliniczne&rgn=0&pos=55&groupId=47693&elckey=-7016473456506880501&p=2&aq=-2388801818052777063&cid=611&jobAge=148&brelb=100&bscr=85.709435&scr=85.709435"
+  },
+  {
+   "tytul": "Senior Site Contracts Associate, IQVIA Biotech - Poland",
+   "firma": "IQVIA",
+   "miejsce": "Warszawa",
+   "data": "2026-12-25",
+   "zdalna": false,
+   "url": "https://pl.jooble.org/desc/-3847770703604232973?ckey=study+start-up&rgn=0&pos=54&groupId=0&elckey=-1749514513871810432&p=2&aq=3803108170297697630&cid=611&jobAge=148&brelb=100&bscr=56.3806&scr=56.3806"
   },
   {
    "tytul": "Site Contracts Analyst, RWE, Poland",
@@ -239,7 +351,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-25",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/6569121528823760836?ckey=clinical+research&rgn=0&pos=137&groupId=47693&elckey=9030239007107677529&p=3&aq=-622551835939173152&cid=611&jobAge=124&brelb=100&bscr=58.6712&scr=58.6712"
+   "url": "https://pl.jooble.org/desc/6569121528823760836?ckey=clinical+research&rgn=0&pos=127&groupId=47693&elckey=-1694127870098251466&p=3&aq=4001840011592763463&cid=611&jobAge=148&brelb=100&bscr=54.682674&scr=54.682674"
   },
   {
    "tytul": "Site Contracts Manager, RWE, Poland",
@@ -247,15 +359,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-25",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-5553208846690019427?ckey=clinical+operations&rgn=0&pos=63&groupId=62520&elckey=8752341894742387014&p=2&aq=-646362280701135868&cid=611&jobAge=220&brelb=100&bscr=57.766872&scr=57.766872"
-  },
-  {
-   "tytul": "Associate Director, Senior Patient Safety Scientist",
-   "firma": "AstraZeneca",
-   "miejsce": "Warszawa",
-   "data": "2026-12-24",
-   "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-1868393459985535454?ckey=patient+safety&rgn=0&pos=1&groupId=47701&elckey=6850936933207779099&p=1&aq=-7307927690471128670&cid=611&jobAge=148&brelb=100&bscr=357.93927&scr=357.93927"
+   "url": "https://pl.jooble.org/desc/8494637915556128721?ckey=clinical+operations&rgn=0&pos=61&groupId=62520&elckey=-1972024982463541981&p=2&aq=-5605291473376406360&cid=611&jobAge=220&brelb=100&bscr=55.624172&scr=55.624172"
   },
   {
    "tytul": "Site Contracts Specialist - Europe",
@@ -264,7 +368,15 @@
    "data": "2026-12-24",
    "zdalna": true,
    "inne": true,
-   "url": "https://pl.jooble.org/desc/-6046943224675806617?ckey=site+contracts&rgn=0&pos=50&groupId=47527&elckey=7928043135374611101&p=1&aq=-7910991836375326003&cid=611&jobAge=148&brelb=100&bscr=105.13991&scr=105.13991"
+   "url": "https://pl.jooble.org/desc/-6788838412894981302?ckey=site+contracts&rgn=0&pos=43&groupId=47527&elckey=-2796323741831317894&p=1&aq=6385148019275018977&cid=611&jobAge=172&brelb=100&bscr=104.46317&scr=104.46317"
+  },
+  {
+   "tytul": "Associate Director, Senior Patient Safety Scientist",
+   "firma": "AstraZeneca",
+   "miejsce": "Warszawa",
+   "data": "2026-12-23",
+   "zdalna": false,
+   "url": "https://pl.jooble.org/desc/1277333657324826030?ckey=patient+safety&rgn=0&pos=1&groupId=47701&elckey=-3873429943998149896&p=1&aq=1595696399040545596&cid=611&jobAge=196&brelb=100&bscr=345.4666&scr=345.4666"
   },
   {
    "tytul": "Associate Pharmacovigilance Analyst",
@@ -272,7 +384,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-23",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/325479147820888898?ckey=clinical+research&rgn=0&pos=76&groupId=47693&elckey=9030239007107677529&p=2&aq=-8552458707416225152&cid=611&jobAge=164&brelb=100&bscr=73.73183&scr=73.73183"
+   "url": "https://pl.jooble.org/desc/325479147820888898?ckey=clinical+research&rgn=0&pos=64&groupId=47693&elckey=-1694127870098251466&p=2&aq=-7813467524226856266&cid=611&jobAge=188&brelb=100&bscr=71.152794&scr=71.152794"
   },
   {
    "tytul": "Clinical Research Associate II / Senior Clinical Research Associate",
@@ -280,15 +392,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-23",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/6588918350237469352?ckey=badania+kliniczne&rgn=0&pos=102&groupId=47693&elckey=3707893420699048494&p=3&aq=4121326678819656887&cid=611&jobAge=172&brelb=100&bscr=85.208984&scr=85.208984"
-  },
-  {
-   "tytul": "Clinical Trial Associate",
-   "firma": "ICON",
-   "miejsce": "Warszawa",
-   "data": "2026-12-23",
-   "zdalna": false,
-   "url": "https://pl.jooble.org/desc/4626267304189911927?ckey=clinical+research&rgn=0&pos=95&groupId=47693&elckey=9030239007107677529&p=2&aq=-8552458707416225152&cid=611&jobAge=172&brelb=100&bscr=65.66684&scr=65.66684"
+   "url": "https://pl.jooble.org/desc/1408645596976582140?ckey=badania+kliniczne&rgn=0&pos=86&groupId=47693&elckey=-7016473456506880501&p=2&aq=-2388801818052777063&cid=611&jobAge=196&brelb=100&bscr=81.0885&scr=81.0885"
   },
   {
    "tytul": "Clinical Trial Manager II or Senior - Regional or Global",
@@ -296,7 +400,7 @@
    "miejsce": "Zdalna; Warszawa",
    "data": "2026-12-23",
    "zdalna": true,
-   "url": "https://pl.jooble.org/desc/3756956558130059377?ckey=clinical+research&rgn=0&pos=245&groupId=47693&elckey=9030239007107677529&p=5&aq=-6766782131471168311&cid=611&jobAge=196&brelb=100&bscr=47.427822&scr=47.427822"
+   "url": "https://pl.jooble.org/desc/3975179474148470529?ckey=clinical+trial+manager&rgn=0&pos=2&groupId=-1815082159&elckey=5415214717120382497&p=1&aq=-2620251805287231442&cid=611&jobAge=220&brelb=100&bscr=144.53271&scr=144.53271"
   },
   {
    "tytul": "Regulatory Affairs Specialist",
@@ -304,7 +408,7 @@
    "miejsce": "Szczecin",
    "data": "2026-12-23",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-3658238576405486907?ckey=regulatory+affairs&rgn=0&pos=29&groupId=47649&elckey=-6153578682640258263&p=1&aq=-5671801072220530759&cid=611&jobAge=172&brelb=100&bscr=56.01174&scr=56.01174"
+   "url": "https://pl.jooble.org/desc/-3658238576405486907?ckey=regulatory+affairs&rgn=0&pos=33&groupId=47649&elckey=1568798513863364358&p=1&aq=-8014693405309759761&cid=611&jobAge=196&brelb=100&bscr=52.897675&scr=52.897675"
   },
   {
    "tytul": "Senior Clinical Trials Regulatory Manager",
@@ -312,15 +416,15 @@
    "miejsce": "Warszawa",
    "data": "2026-12-23",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/8120521453801531991?ckey=clinical+trial+manager&rgn=0&pos=17&groupId=-1815082159&elckey=-2307162479383240124&p=1&aq=-7432950164745037036&cid=611&jobAge=196&brelb=100&bscr=88.52342&scr=88.52342"
+   "url": "https://pl.jooble.org/desc/7160201196671662555?ckey=clinical+trial+manager&rgn=0&pos=16&groupId=-1815082159&elckey=5415214717120382497&p=1&aq=-2620251805287231442&cid=611&jobAge=188&brelb=100&bscr=78.276535&scr=78.276535"
   },
   {
    "tytul": "Senior Product Manager - Data & AI in Clinical Trials",
    "firma": "EPAM Systems",
-   "miejsce": "Łódź; Poznań; Warszawa",
+   "miejsce": "Łódź; Poznań; Kraków",
    "data": "2026-12-23",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-406780553641073281?ckey=clinical+trial+manager&rgn=0&pos=37&groupId=-1815082159&elckey=-2307162479383240124&p=1&aq=-7432950164745037036&cid=611&jobAge=172&brelb=100&bscr=40.961456&scr=40.961456"
+   "url": "https://pl.jooble.org/desc/-5789867892702110699?ckey=clinical+trial+manager&rgn=0&pos=35&groupId=-1815082159&elckey=5415214717120382497&p=1&aq=-2620251805287231442&cid=611&jobAge=196&brelb=100&bscr=38.713806&scr=38.713806"
   },
   {
    "tytul": "Senior Statistical Programmer - FSP",
@@ -328,7 +432,7 @@
    "miejsce": "Zdalna",
    "data": "2026-12-23",
    "zdalna": true,
-   "url": "https://pl.jooble.org/desc/8184692352695869660?ckey=clinical+trial&rgn=0&pos=62&groupId=47693&elckey=520714016942528836&p=2&aq=590846170081703476&cid=611&jobAge=172&brelb=100&bscr=70.148125&scr=70.148125"
+   "url": "https://pl.jooble.org/desc/-595552568860768492?ckey=clinical+trial&rgn=0&pos=59&groupId=47693&elckey=8243091213446151457&p=2&aq=8356475758993286948&cid=611&jobAge=196&brelb=100&bscr=65.97454&scr=65.97454"
   },
   {
    "tytul": "Starszy Specjalista / Starsza Specjalistka ds. kontaktów klinicznych",
@@ -336,7 +440,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-23",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-4133132112714910809?ckey=badania+kliniczne&rgn=0&pos=8&groupId=47693&elckey=3707893420699048494&p=1&aq=-6362600945512552890&cid=611&jobAge=172&brelb=10&bscr=115.42886&scr=115.42886"
+   "url": "https://pl.jooble.org/desc/-4133132112714910809?ckey=badania+kliniczne&rgn=0&pos=9&groupId=47693&elckey=-7016473456506880501&p=1&aq=-6525745753725763118&cid=611&jobAge=196&brelb=10&bscr=110.12106&scr=110.12106"
   },
   {
    "tytul": "Clinical Payment Specialist Team Lead",
@@ -344,7 +448,7 @@
    "miejsce": "Kraków",
    "data": "2026-12-22",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/1747910898833505041?ckey=clinical+trial&rgn=0&pos=108&groupId=47693&elckey=520714016942528836&p=3&aq=-3794542436268275950&cid=611&jobAge=196&brelb=10&bscr=59.76574&scr=59.76574"
+   "url": "https://pl.jooble.org/desc/1747910898833505041?ckey=clinical+trial&rgn=0&pos=122&groupId=47693&elckey=8243091213446151457&p=3&aq=-8684950074894882369&cid=611&jobAge=220&brelb=10&bscr=52.2722&scr=52.2722"
   },
   {
    "tytul": "Clinical Supply Associate (12 months fixed term/secondment)",
@@ -352,7 +456,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-22",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/6329403725329658970?ckey=pharmacovigilance&rgn=0&pos=92&groupId=47754&elckey=6450947264681144664&p=2&aq=8134138251667492616&cid=611&jobAge=196&brelb=100&bscr=32.330944&scr=32.330944"
+   "url": "https://pl.jooble.org/desc/6220520716914355852?ckey=pharmacovigilance&rgn=0&pos=90&groupId=47754&elckey=-4273419612524784331&p=2&aq=-6044127636454260794&cid=611&jobAge=220&brelb=100&bscr=31.504967&scr=31.504967"
   },
   {
    "tytul": "Clinical Supply Chain Planner",
@@ -360,15 +464,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-22",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-7651131115806686534?ckey=clinical+supply&rgn=0&pos=4&groupId=62520&elckey=3506769339975141865&p=1&aq=1560350604140491128&cid=611&jobAge=196&brelb=100&bscr=217.31244&scr=217.31244"
-  },
-  {
-   "tytul": "Clinical Trial Manager",
-   "firma": "Linical",
-   "miejsce": "Warszawa",
-   "data": "2026-12-22",
-   "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-3675754013156397493?ckey=clinical+trial&rgn=0&pos=86&groupId=47693&elckey=520714016942528836&p=2&aq=590846170081703476&cid=611&jobAge=179&brelb=100&bscr=63.404205&scr=63.404205"
+   "url": "https://pl.jooble.org/desc/1308584710983572264?ckey=clinical+supply&rgn=0&pos=6&groupId=62520&elckey=-7217597537230787130&p=1&aq=4177521377090404800&cid=611&jobAge=220&brelb=100&bscr=208.04878&scr=208.04878"
   },
   {
    "tytul": "Clinical Trial Manager II or Senior - Regional or Global - Poland",
@@ -376,15 +472,7 @@
    "miejsce": "Polska",
    "data": "2026-12-22",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-4377041919508774177?ckey=clinical+research&rgn=0&pos=199&groupId=47693&elckey=9030239007107677529&p=4&aq=-6211648702965116313&cid=611&jobAge=196&brelb=100&bscr=50.113884&scr=50.113884"
-  },
-  {
-   "tytul": "Consultant CMC & Regulatory Affairs",
-   "firma": "QbD Group",
-   "miejsce": "Warszawa",
-   "data": "2026-12-22",
-   "zdalna": false,
-   "url": "https://pl.jooble.org/desc/7956572394897623271?ckey=pharmacovigilance&rgn=0&pos=72&groupId=47754&elckey=6450947264681144664&p=2&aq=8134138251667492616&cid=611&jobAge=179&brelb=100&bscr=36.00982&scr=36.00982"
+   "url": "https://pl.jooble.org/desc/-4377041919508774177?ckey=clinical+research&rgn=0&pos=195&groupId=47693&elckey=-1694127870098251466&p=4&aq=4858680595873281814&cid=611&jobAge=220&brelb=100&bscr=45.67973&scr=45.67973"
   },
   {
    "tytul": "Deputy Country Medical Director",
@@ -392,7 +480,15 @@
    "miejsce": "Kraków",
    "data": "2026-12-22",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/6621258917786755634?ckey=clinical+trial+manager&rgn=0&pos=49&groupId=-1815082159&elckey=-2307162479383240124&p=1&aq=-7432950164745037036&cid=611&jobAge=196&brelb=100&bscr=32.407684&scr=32.407684"
+   "url": "https://pl.jooble.org/desc/6621258917786755634?ckey=clinical+trial+manager&rgn=0&pos=47&groupId=-1815082159&elckey=5415214717120382497&p=1&aq=-2620251805287231442&cid=611&jobAge=220&brelb=100&bscr=29.944378&scr=29.944378"
+  },
+  {
+   "tytul": "Immunology Medical Head CSE MCO",
+   "firma": "Sanofi",
+   "miejsce": "Warszawa",
+   "data": "2026-12-22",
+   "zdalna": false,
+   "url": "https://pl.jooble.org/desc/-1541551433427130666?ckey=clinical+trial+manager&rgn=0&pos=74&groupId=-1815082159&elckey=5415214717120382497&p=2&aq=3277712891482742148&cid=611&jobAge=220&brelb=100&bscr=18.040806&scr=18.040806"
   },
   {
    "tytul": "Medical Advisor - North Poland",
@@ -400,7 +496,7 @@
    "miejsce": "Polska",
    "data": "2026-12-22",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/4469986704302567808?ckey=medical+advisor&rgn=0&pos=2&groupId=55162&elckey=5363000439287458776&p=1&aq=9187498660406690229&cid=611&jobAge=196&brelb=100&bscr=55.075657&scr=55.075657"
+   "url": "https://pl.jooble.org/desc/4469986704302567808?ckey=medical+advisor&rgn=0&pos=2&groupId=55162&elckey=-5361366437918470219&p=1&aq=-5138022617884544350&cid=611&jobAge=220&brelb=100&bscr=61.80207&scr=61.80207"
   },
   {
    "tytul": "Medical Science Liaison & Medical Training Specialist",
@@ -408,7 +504,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-22",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/6675278655132972008?ckey=badania+kliniczne&rgn=0&pos=173&groupId=47693&elckey=3707893420699048494&p=4&aq=-3167888458893927826&cid=611&jobAge=196&brelb=10&bscr=74.00014&scr=74.00014"
+   "url": "https://pl.jooble.org/desc/6675278655132972008?ckey=badania+kliniczne&rgn=0&pos=164&groupId=47693&elckey=-7016473456506880501&p=4&aq=2254779913617968458&cid=611&jobAge=220&brelb=10&bscr=68.04417&scr=68.04417"
   },
   {
    "tytul": "Regulatory Affairs Specialist - CEE",
@@ -417,23 +513,7 @@
    "data": "2026-12-22",
    "zdalna": false,
    "inne": true,
-   "url": "https://pl.jooble.org/desc/-846406997170898178?ckey=regulatory+affairs&rgn=0&pos=33&groupId=47649&elckey=-6153578682640258263&p=1&aq=-5671801072220530759&cid=611&jobAge=196&brelb=10&bscr=54.460342&scr=54.460342"
-  },
-  {
-   "tytul": "Regulatory Affairs Specialist, IQVIA Biotech",
-   "firma": "IQVIA",
-   "miejsce": "Warszawa",
-   "data": "2026-12-22",
-   "zdalna": false,
-   "url": "https://pl.jooble.org/desc/8265221702824483713?ckey=clinical+operations&rgn=0&pos=41&groupId=62520&elckey=8752341894742387014&p=1&aq=926274945569946656&cid=611&jobAge=188&brelb=100&bscr=59.69973&scr=59.69973"
-  },
-  {
-   "tytul": "Senior Study Data Management Quality Leader (Sr DMQL)",
-   "firma": "GSK",
-   "miejsce": "Warszawa",
-   "data": "2026-12-22",
-   "zdalna": false,
-   "url": "https://pl.jooble.org/desc/3593472109742295303?ckey=clinical+data&rgn=0&pos=59&groupId=62017&elckey=-6202437570924070886&p=2&aq=4641532469060022297&cid=611&jobAge=196&brelb=100&bscr=33.159454&scr=33.159454"
+   "url": "https://pl.jooble.org/desc/-846406997170898178?ckey=regulatory+affairs&rgn=0&pos=34&groupId=47649&elckey=1568798513863364358&p=1&aq=-8014693405309759761&cid=611&jobAge=220&brelb=10&bscr=52.89181&scr=52.89181"
   },
   {
    "tytul": "Solution Engineer - Medical Affairs",
@@ -441,7 +521,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-22",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/1650754149132907817?ckey=medical+science+liaison&rgn=0&pos=19&groupId=50774&elckey=-5181874983994060640&p=1&aq=-540994502771440146&cid=611&jobAge=196&brelb=100&bscr=180.6043&scr=180.6043"
+   "url": "https://pl.jooble.org/desc/8648855956950749785?ckey=medical+science+liaison&rgn=0&pos=21&groupId=50774&elckey=2540502212509561981&p=1&aq=1793876456437763203&cid=611&jobAge=220&brelb=100&bscr=170.53337&scr=170.53337"
   },
   {
    "tytul": "Specjalista - Asystent Koordynatora Badań Klinicznych w Uniwersyteckim Centrum Wsparcia Badań Klinicznych (nr 2132)",
@@ -449,7 +529,7 @@
    "miejsce": "Bydgoszcz",
    "data": "2026-12-22",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/2705896334304680758?ckey=badania+kliniczne&rgn=0&pos=19&groupId=47693&elckey=3707893420699048494&p=1&aq=-6362600945512552890&cid=611&jobAge=196&brelb=100&bscr=101.824615&scr=101.824615"
+   "url": "https://pl.jooble.org/desc/1494630978123580479?ckey=badania+kliniczne&rgn=0&pos=19&groupId=47693&elckey=-7016473456506880501&p=1&aq=-6525745753725763118&cid=611&jobAge=220&brelb=100&bscr=92.26431&scr=92.26431"
   },
   {
    "tytul": "Sr Clinical Research Associate Poland Career Guide",
@@ -457,7 +537,7 @@
    "miejsce": "Zdalna",
    "data": "2026-12-22",
    "zdalna": true,
-   "url": "https://pl.jooble.org/desc/2734626876091243836?ckey=badania+kliniczne&rgn=0&pos=152&groupId=47693&elckey=3707893420699048494&p=4&aq=-3167888458893927826&cid=611&jobAge=196&brelb=100&bscr=76.70595&scr=76.70595"
+   "url": "https://pl.jooble.org/desc/-7542142725107550110?ckey=badania+kliniczne&rgn=0&pos=131&groupId=47693&elckey=-7016473456506880501&p=3&aq=-7697562885302569188&cid=611&jobAge=220&brelb=100&bscr=71.990234&scr=71.990234"
   },
   {
    "tytul": "Sr. Clinical Research Associate (Poland)",
@@ -465,7 +545,7 @@
    "miejsce": "Zdalna",
    "data": "2026-12-22",
    "zdalna": true,
-   "url": "https://pl.jooble.org/desc/-436391778616626801?ckey=badania+kliniczne&rgn=0&pos=110&groupId=47693&elckey=3707893420699048494&p=3&aq=4121326678819656887&cid=611&jobAge=196&brelb=100&bscr=82.73506&scr=82.73506"
+   "url": "https://pl.jooble.org/desc/-6435315585758872965?ckey=badania+kliniczne&rgn=0&pos=103&groupId=47693&elckey=-7016473456506880501&p=3&aq=-7697562885302569188&cid=611&jobAge=220&brelb=100&bscr=77.860306&scr=77.860306"
   },
   {
    "tytul": "Stażysta / Stażystka ds. wsparcia badań klinicznych (GMASE - Clinical Trial Team Support)",
@@ -473,7 +553,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-22",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-8651726021879154792?ckey=badania+kliniczne&rgn=0&pos=240&groupId=47693&elckey=3707893420699048494&p=5&aq=-2112357921329738422&cid=611&jobAge=196&brelb=110&bscr=67.91304&scr=67.91304"
+   "url": "https://pl.jooble.org/desc/-8651726021879154792?ckey=badania+kliniczne&rgn=0&pos=206&groupId=47693&elckey=-7016473456506880501&p=5&aq=4428383272541735065&cid=611&jobAge=220&brelb=110&bscr=64.38428&scr=64.38428"
   },
   {
    "tytul": "Stażysta / Stażystka ds. wsparcia badań klinicznych (GMASE Poland - Clinical Trial Team Support)",
@@ -481,7 +561,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-22",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/4791667246844278064?ckey=badania+kliniczne&rgn=0&pos=6&groupId=47693&elckey=3707893420699048494&p=1&aq=-6362600945512552890&cid=611&jobAge=196&brelb=100&bscr=136.2665&scr=136.2665"
+   "url": "https://pl.jooble.org/desc/3567151032487440464?ckey=badania+kliniczne&rgn=0&pos=6&groupId=47693&elckey=-7016473456506880501&p=1&aq=-6525745753725763118&cid=611&jobAge=220&brelb=100&bscr=131.00714&scr=131.00714"
   },
   {
    "tytul": "Clinical Research Associate",
@@ -489,7 +569,7 @@
    "miejsce": "Zdalna",
    "data": "2026-12-21",
    "zdalna": true,
-   "url": "https://pl.jooble.org/desc/716133352509913420?ckey=badania+kliniczne&rgn=0&pos=86&groupId=47693&elckey=3707893420699048494&p=2&aq=-3379706826909897826&cid=611&jobAge=220&brelb=100&bscr=88.35244&scr=88.35244"
+   "url": "https://pl.jooble.org/desc/-1234745462470201842?ckey=badania+kliniczne&rgn=0&pos=92&groupId=47693&elckey=-7016473456506880501&p=2&aq=-2388801818052777063&cid=611&jobAge=244&brelb=100&bscr=80.2224&scr=80.2224"
   },
   {
    "tytul": "Clinical Suply Planning Coordinator (secondment / 24 months fixed term)",
@@ -497,7 +577,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-21",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-8171550369045290644?ckey=clinical+operations&rgn=0&pos=42&groupId=62520&elckey=8752341894742387014&p=1&aq=926274945569946656&cid=611&jobAge=220&brelb=100&bscr=59.69973&scr=59.69973"
+   "url": "https://pl.jooble.org/desc/-4611450663567989034?ckey=clinical+operations&rgn=0&pos=48&groupId=62520&elckey=-1972024982463541981&p=1&aq=1825415562193086784&cid=611&jobAge=244&brelb=100&bscr=57.207428&scr=57.207428"
   },
   {
    "tytul": "Director, Business and Process Optimization (Pharmacovigilance)",
@@ -505,15 +585,7 @@
    "miejsce": "Zdalna",
    "data": "2026-12-21",
    "zdalna": true,
-   "url": "https://pl.jooble.org/desc/7327395253452285662?ckey=clinical+operations&rgn=0&pos=53&groupId=62520&elckey=8752341894742387014&p=2&aq=-646362280701135868&cid=611&jobAge=220&brelb=100&bscr=58.644238&scr=58.644238"
-  },
-  {
-   "tytul": "Immunology Medical Head CSE MCO",
-   "firma": "Sanofi",
-   "miejsce": "Warszawa",
-   "data": "2026-12-21",
-   "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-912207456086898802?ckey=clinical+trial+manager&rgn=0&pos=75&groupId=-1815082159&elckey=-2307162479383240124&p=2&aq=-4037136290175456446&cid=611&jobAge=220&brelb=100&bscr=19.076109&scr=19.076109"
+   "url": "https://pl.jooble.org/desc/4387314927535992661?ckey=clinical+operations&rgn=0&pos=52&groupId=62520&elckey=-1972024982463541981&p=2&aq=-5605291473376406360&cid=611&jobAge=244&brelb=100&bscr=56.07843&scr=56.07843"
   },
   {
    "tytul": "Regulatory Affairs Manager (Pharma)",
@@ -521,7 +593,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-21",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/8095896697843241820?ckey=regulatory+affairs&rgn=0&pos=48&groupId=47649&elckey=-6153578682640258263&p=1&aq=-5671801072220530759&cid=611&jobAge=220&brelb=100&bscr=49.34443&scr=49.34443"
+   "url": "https://pl.jooble.org/desc/928170915515238293?ckey=regulatory+affairs&rgn=0&pos=54&groupId=47649&elckey=1568798513863364358&p=2&aq=3168942216313334078&cid=611&jobAge=244&brelb=100&bscr=46.561394&scr=46.561394"
   },
   {
    "tytul": "Risk Manager (Clinical Research)-Poland",
@@ -529,7 +601,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-21",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-9071266138968007663?ckey=clinical+trial&rgn=0&pos=245&groupId=47693&elckey=520714016942528836&p=5&aq=-975453326366828287&cid=611&jobAge=724&brelb=100&bscr=46.440796&scr=46.440796"
+   "url": "https://pl.jooble.org/desc/-4994152725909156795?ckey=clinical+trial+manager&rgn=0&pos=30&groupId=-1815082159&elckey=5415214717120382497&p=1&aq=-2620251805287231442&cid=611&jobAge=244&brelb=100&bscr=49.402794&scr=49.402794"
   },
   {
    "tytul": "Senior Clinical Trial Administrator",
@@ -537,7 +609,7 @@
    "miejsce": "Zdalna",
    "data": "2026-12-21",
    "zdalna": true,
-   "url": "https://pl.jooble.org/desc/-2602687204058909093?ckey=badania+kliniczne&rgn=0&pos=106&groupId=47693&elckey=3707893420699048494&p=3&aq=4121326678819656887&cid=611&jobAge=220&brelb=100&bscr=83.418335&scr=83.418335"
+   "url": "https://pl.jooble.org/desc/3498519802546553698?ckey=badania+kliniczne&rgn=0&pos=88&groupId=47693&elckey=-7016473456506880501&p=2&aq=-2388801818052777063&cid=611&jobAge=244&brelb=100&bscr=80.62255&scr=80.62255"
   },
   {
    "tytul": "Site Payment Lead - Clinical Research",
@@ -545,7 +617,7 @@
    "miejsce": "Zdalna",
    "data": "2026-12-21",
    "zdalna": true,
-   "url": "https://pl.jooble.org/desc/-8297447900789383244?ckey=clinical+research&rgn=0&pos=19&groupId=47693&elckey=9030239007107677529&p=1&aq=3366585584620270757&cid=611&jobAge=220&brelb=100&bscr=95.52678&scr=95.52678"
+   "url": "https://pl.jooble.org/desc/1807911008627819874?ckey=clinical+research&rgn=0&pos=19&groupId=47693&elckey=-1694127870098251466&p=1&aq=7396834868545951274&cid=611&jobAge=244&brelb=100&bscr=89.16849&scr=89.16849"
   },
   {
    "tytul": "Manager, Start Up Leads",
@@ -553,7 +625,7 @@
    "miejsce": "Zdalna",
    "data": "2026-12-20",
    "zdalna": true,
-   "url": "https://pl.jooble.org/desc/-5233998170163208545?ckey=clinical+operations&rgn=0&pos=66&groupId=62520&elckey=8752341894742387014&p=2&aq=-646362280701135868&cid=611&jobAge=244&brelb=100&bscr=57.646996&scr=57.646996"
+   "url": "https://pl.jooble.org/desc/-4932206704721202087?ckey=clinical+operations&rgn=0&pos=59&groupId=62520&elckey=-1972024982463541981&p=2&aq=-5605291473376406360&cid=611&jobAge=268&brelb=100&bscr=56.043922&scr=56.043922"
   },
   {
    "tytul": "Pharmacovigilance Project Manager",
@@ -561,7 +633,7 @@
    "miejsce": "Zdalna",
    "data": "2026-12-20",
    "zdalna": true,
-   "url": "https://pl.jooble.org/desc/1218590948150692461?ckey=pharmacovigilance&rgn=0&pos=20&groupId=47754&elckey=6450947264681144664&p=1&aq=-8172753670413007178&cid=611&jobAge=244&brelb=100&bscr=65.05745&scr=65.05745"
+   "url": "https://pl.jooble.org/desc/4512147103136453275?ckey=pharmacovigilance&rgn=0&pos=20&groupId=47754&elckey=-4273419612524784331&p=1&aq=-2580920966419325231&cid=611&jobAge=268&brelb=100&bscr=61.41504&scr=61.41504"
   },
   {
    "tytul": "Study Start Up and Regulatory Affairs Specialist/Senior SSU & RA Specialist role",
@@ -569,7 +641,7 @@
    "miejsce": "Zdalna",
    "data": "2026-12-20",
    "zdalna": true,
-   "url": "https://pl.jooble.org/desc/-2794655076413977444?ckey=regulatory+affairs&rgn=0&pos=51&groupId=47649&elckey=-6153578682640258263&p=2&aq=-8592377886103285242&cid=611&jobAge=244&brelb=100&bscr=49.001595&scr=49.001595"
+   "url": "https://pl.jooble.org/desc/-4942011970474442300?ckey=regulatory+affairs&rgn=0&pos=56&groupId=47649&elckey=1568798513863364358&p=2&aq=3168942216313334078&cid=611&jobAge=268&brelb=100&bscr=45.962822&scr=45.962822"
   },
   {
    "tytul": "Associate Director Senior Study Lead - Single Sponsor Dedicated (home-based)",
@@ -577,7 +649,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-19",
    "zdalna": true,
-   "url": "https://pl.jooble.org/desc/-3890091256387988397?ckey=clinical+research&rgn=0&pos=62&groupId=47693&elckey=9030239007107677529&p=2&aq=-8552458707416225152&cid=611&jobAge=268&brelb=100&bscr=80.59153&scr=80.59153"
+   "url": "https://pl.jooble.org/desc/-3890091256387988397?ckey=clinical+research&rgn=0&pos=55&groupId=47693&elckey=-1694127870098251466&p=2&aq=-7813467524226856266&cid=611&jobAge=292&brelb=100&bscr=75.865234&scr=75.865234"
   },
   {
    "tytul": "Clinical Research Associate",
@@ -585,7 +657,7 @@
    "miejsce": "Zdalna",
    "data": "2026-12-19",
    "zdalna": true,
-   "url": "https://pl.jooble.org/desc/6411982632091982844?ckey=badania+kliniczne&rgn=0&pos=100&groupId=47693&elckey=3707893420699048494&p=2&aq=-3379706826909897826&cid=611&jobAge=268&brelb=100&bscr=85.37375&scr=85.37375"
+   "url": "https://pl.jooble.org/desc/-8289024080914772502?ckey=badania+kliniczne&rgn=0&pos=97&groupId=47693&elckey=-7016473456506880501&p=2&aq=-2388801818052777063&cid=611&jobAge=292&brelb=100&bscr=78.89198&scr=78.89198"
   },
   {
    "tytul": "Medical Science Liaison",
@@ -593,7 +665,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-19",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-5941427893236342788?ckey=badania+kliniczne&rgn=0&pos=231&groupId=47693&elckey=3707893420699048494&p=5&aq=-2112357921329738422&cid=611&jobAge=268&brelb=100&bscr=68.95918&scr=68.95918"
+   "url": "https://pl.jooble.org/desc/-6587889586454833383?ckey=badania+kliniczne&rgn=0&pos=216&groupId=47693&elckey=-7016473456506880501&p=5&aq=4428383272541735065&cid=611&jobAge=292&brelb=100&bscr=63.64581&scr=63.64581"
   },
   {
    "tytul": "Regulatory Affairs Manager (Pharma)",
@@ -601,15 +673,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-19",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-5938098189002272629?ckey=regulatory+affairs&rgn=0&pos=56&groupId=47649&elckey=-6153578682640258263&p=2&aq=-8592377886103285242&cid=611&jobAge=268&brelb=100&bscr=46.88726&scr=46.88726"
-  },
-  {
-   "tytul": "Clinical Data Coordinator I",
-   "firma": "ICON",
-   "miejsce": "Warszawa",
-   "data": "2026-12-18",
-   "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-5354143006146843786?ckey=koordynator+bada%c5%84+klinicznych&rgn=0&pos=34&groupId=43861&elckey=5333498716082803014&p=1&aq=-3104500097556645518&cid=611&jobAge=292&brelb=100&bscr=37.488342&scr=37.488342"
+   "url": "https://pl.jooble.org/desc/-5938098189002272629?ckey=regulatory+affairs&rgn=0&pos=58&groupId=47649&elckey=1568798513863364358&p=2&aq=3168942216313334078&cid=611&jobAge=292&brelb=100&bscr=45.548172&scr=45.548172"
   },
   {
    "tytul": "Koordynator/ka Badań Klinicznych (Site Coordinator)",
@@ -617,15 +681,7 @@
    "miejsce": "Prabuty, Pomorskie",
    "data": "2026-12-18",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/811870836677743120?ckey=badania+kliniczne&rgn=0&pos=61&groupId=47693&elckey=3707893420699048494&p=2&aq=-3379706826909897826&cid=611&jobAge=292&brelb=100&bscr=92.253555&scr=92.253555"
-  },
-  {
-   "tytul": "Medical Advisor - Lekarz",
-   "firma": "Grafton",
-   "miejsce": "Katowice",
-   "data": "2026-12-18",
-   "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-5404669707486531146?ckey=medical+advisor&rgn=0&pos=10&groupId=55162&elckey=5363000439287458776&p=1&aq=9187498660406690229&cid=611&jobAge=292&brelb=10&bscr=34.344273&scr=34.344273"
+   "url": "https://pl.jooble.org/desc/811870836677743120?ckey=badania+kliniczne&rgn=0&pos=54&groupId=47693&elckey=-7016473456506880501&p=2&aq=-2388801818052777063&cid=611&jobAge=316&brelb=100&bscr=85.72102&scr=85.72102"
   },
   {
    "tytul": "Medical Science Liaison",
@@ -633,7 +689,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-18",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/1852959746691139635?ckey=clinical+data&rgn=0&pos=20&groupId=62017&elckey=-6202437570924070886&p=1&aq=-3045695719808781133&cid=611&jobAge=284&brelb=100&bscr=47.044724&scr=47.044724"
+   "url": "https://pl.jooble.org/desc/1852959746691139635?ckey=clinical+data&rgn=0&pos=20&groupId=62017&elckey=1519939625579551735&p=1&aq=-4982062171747917556&cid=611&jobAge=308&brelb=100&bscr=45.227432&scr=45.227432"
   },
   {
    "tytul": "Regulatory Affairs Consultant - Regulatory Compliance (Home based)",
@@ -641,7 +697,7 @@
    "miejsce": "Zdalna",
    "data": "2026-12-18",
    "zdalna": true,
-   "url": "https://pl.jooble.org/desc/-571414235061331391?ckey=regulatory+affairs&rgn=0&pos=80&groupId=47649&elckey=-6153578682640258263&p=2&aq=-8592377886103285242&cid=611&jobAge=292&brelb=100&bscr=42.959656&scr=42.959656"
+   "url": "https://pl.jooble.org/desc/1298476702083172111?ckey=regulatory+affairs&rgn=0&pos=75&groupId=47649&elckey=1568798513863364358&p=2&aq=3168942216313334078&cid=611&jobAge=316&brelb=100&bscr=41.263813&scr=41.263813"
   },
   {
    "tytul": "Regulatory Coordinator",
@@ -649,7 +705,7 @@
    "miejsce": "Warszawa; Polska",
    "data": "2026-12-18",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/508466458714361293?ckey=clinical+trial&rgn=0&pos=20&groupId=47693&elckey=520714016942528836&p=1&aq=2955259543238835029&cid=611&jobAge=1036&brelb=100&bscr=92.10748&scr=92.10748"
+   "url": "https://pl.jooble.org/desc/4068477015062191811?ckey=clinical+research&rgn=0&pos=223&groupId=47693&elckey=-1694127870098251466&p=5&aq=4200700892997620617&cid=611&jobAge=1060&brelb=100&bscr=43.566277&scr=43.566277"
   },
   {
    "tytul": "Senior Manager, Commercial & Medical Affairs Business Partner",
@@ -657,7 +713,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-18",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/8617532466955873806?ckey=medical+science+liaison&rgn=0&pos=27&groupId=50774&elckey=-5181874983994060640&p=1&aq=-540994502771440146&cid=611&jobAge=284&brelb=100&bscr=146.47356&scr=146.47356"
+   "url": "https://pl.jooble.org/desc/8617532466955873806?ckey=medical+science+liaison&rgn=0&pos=28&groupId=50774&elckey=2540502212509561981&p=1&aq=1793876456437763203&cid=611&jobAge=308&brelb=100&bscr=141.26671&scr=141.26671"
   },
   {
    "tytul": "Study Start Up and Regulatory Affairs Specialist/Senior SSU & RA Specialist role- Europe",
@@ -666,15 +722,7 @@
    "data": "2026-12-18",
    "zdalna": true,
    "inne": true,
-   "url": "https://pl.jooble.org/desc/7432190676125878651?ckey=regulatory+affairs&rgn=0&pos=74&groupId=47649&elckey=-6153578682640258263&p=2&aq=-8592377886103285242&cid=611&jobAge=292&brelb=100&bscr=44.070175&scr=44.070175"
-  },
-  {
-   "tytul": "Associate Director, Pharmacovigilance Clinical Operations",
-   "firma": "Takeda",
-   "miejsce": "Warszawa",
-   "data": "2026-12-17",
-   "zdalna": false,
-   "url": "https://pl.jooble.org/desc/2163202782858982213?ckey=clinical+operations&rgn=0&pos=2&groupId=62520&elckey=8752341894742387014&p=1&aq=926274945569946656&cid=611&jobAge=340&brelb=100&bscr=238.60033&scr=238.60033"
+   "url": "https://pl.jooble.org/desc/7432190676125878651?ckey=regulatory+affairs&rgn=0&pos=72&groupId=47649&elckey=1568798513863364358&p=2&aq=3168942216313334078&cid=611&jobAge=316&brelb=100&bscr=41.636333&scr=41.636333"
   },
   {
    "tytul": "Clinical Supply Chain Manager (FSP, Poland)",
@@ -682,15 +730,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-17",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-5249218453640306035?ckey=clinical+supply&rgn=0&pos=13&groupId=62520&elckey=3506769339975141865&p=1&aq=1560350604140491128&cid=611&jobAge=316&brelb=100&bscr=175.76332&scr=175.76332"
-  },
-  {
-   "tytul": "Clinical Trial Supply Manager",
-   "firma": "ICON",
-   "miejsce": "Warszawa",
-   "data": "2026-12-17",
-   "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-4630622711441837522?ckey=clinical+supply&rgn=0&pos=5&groupId=62520&elckey=3506769339975141865&p=1&aq=1560350604140491128&cid=611&jobAge=316&brelb=100&bscr=217.31244&scr=217.31244"
+   "url": "https://pl.jooble.org/desc/-5249218453640306035?ckey=clinical+supply&rgn=0&pos=13&groupId=62520&elckey=-7217597537230787130&p=1&aq=4177521377090404800&cid=611&jobAge=340&brelb=100&bscr=168.44955&scr=168.44955"
   },
   {
    "tytul": "Dermatolog (badacz lub współbadacz)",
@@ -698,7 +738,7 @@
    "miejsce": "Olkusz, Małopolskie; Bydgoszcz; Katowice",
    "data": "2026-12-17",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/1732564857180644893?ckey=badania+kliniczne&rgn=0&pos=168&groupId=47693&elckey=3707893420699048494&p=4&aq=-3167888458893927826&cid=611&jobAge=316&brelb=100&bscr=74.37252&scr=74.37252"
+   "url": "https://pl.jooble.org/desc/1732564857180644893?ckey=badania+kliniczne&rgn=0&pos=183&groupId=47693&elckey=-7016473456506880501&p=4&aq=2254779913617968458&cid=611&jobAge=340&brelb=100&bscr=66.19769&scr=66.19769"
   },
   {
    "tytul": "Diabetolog (badacz lub współbadacz)",
@@ -706,15 +746,23 @@
    "miejsce": "Poznań",
    "data": "2026-12-17",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-3283383257929604752?ckey=medical+advisor&rgn=0&pos=30&groupId=55162&elckey=5363000439287458776&p=1&aq=9187498660406690229&cid=611&jobAge=316&brelb=100&bscr=23.569674&scr=23.569674"
+   "url": "https://pl.jooble.org/desc/-3283383257929604752?ckey=medical+advisor&rgn=0&pos=31&groupId=55162&elckey=-5361366437918470219&p=1&aq=-5138022617884544350&cid=611&jobAge=340&brelb=100&bscr=22.63287&scr=22.63287"
+  },
+  {
+   "tytul": "Director Clinical Supply Programme Lead",
+   "firma": "AstraZeneca",
+   "miejsce": "Warszawa",
+   "data": "2026-12-17",
+   "zdalna": false,
+   "url": "https://pl.jooble.org/desc/808767858927894363?ckey=clinical+research&rgn=0&pos=181&groupId=47693&elckey=-1694127870098251466&p=4&aq=4858680595873281814&cid=611&jobAge=364&brelb=100&bscr=46.89707&scr=46.89707"
   },
   {
    "tytul": "Gastrolog (badacz lub współbadacz)",
    "firma": "VB Idea",
-   "miejsce": "Świecie, Kujawsko-Pomorskie; Warszawa",
+   "miejsce": "Świecie, Kujawsko-Pomorskie; Poznań; Warszawa",
    "data": "2026-12-17",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/745621678278651810?ckey=medical+advisor&rgn=0&pos=29&groupId=55162&elckey=5363000439287458776&p=1&aq=9187498660406690229&cid=611&jobAge=316&brelb=100&bscr=23.914597&scr=23.914597"
+   "url": "https://pl.jooble.org/desc/745621678278651810?ckey=medical+advisor&rgn=0&pos=32&groupId=55162&elckey=-5361366437918470219&p=1&aq=-5138022617884544350&cid=611&jobAge=340&brelb=100&bscr=22.19618&scr=22.19618"
   },
   {
    "tytul": "Ginekolog (badacz lub współbadacz)",
@@ -722,7 +770,15 @@
    "miejsce": "Bydgoszcz",
    "data": "2026-12-17",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/1959572107245634398?ckey=badania+kliniczne&rgn=0&pos=243&groupId=47693&elckey=3707893420699048494&p=5&aq=-2112357921329738422&cid=611&jobAge=316&brelb=100&bscr=67.65451&scr=67.65451"
+   "url": "https://pl.jooble.org/desc/1959572107245634398?ckey=wsp%c3%b3%c5%82badacz&rgn=0&pos=10&groupId=0&elckey=-8097671607167426407&p=1&aq=5318852456207080841&cid=611&jobAge=340&brelb=100&bscr=19.200424&scr=19.200424"
+  },
+  {
+   "tytul": "Global Clinical Project Manager - Vendor Management Expert (home-based in Poland)",
+   "firma": "IQVIA",
+   "miejsce": "Warszawa",
+   "data": "2026-12-17",
+   "zdalna": true,
+   "url": "https://pl.jooble.org/desc/-4865228049177336191?ckey=clinical+trial+manager&rgn=0&pos=8&groupId=-1815082159&elckey=5415214717120382497&p=1&aq=-2620251805287231442&cid=611&jobAge=340&brelb=100&bscr=110.31554&scr=110.31554"
   },
   {
    "tytul": "Kardiolog (badacz lub współbadacz)",
@@ -730,15 +786,15 @@
    "miejsce": "Katowice; Świecie, Kujawsko-Pomorskie; Bydgoszcz",
    "data": "2026-12-17",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-7541569335664602641?ckey=badania+kliniczne&rgn=0&pos=145&groupId=47693&elckey=3707893420699048494&p=3&aq=4121326678819656887&cid=611&jobAge=316&brelb=100&bscr=77.938354&scr=77.938354"
+   "url": "https://pl.jooble.org/desc/-7541569335664602641?ckey=badania+kliniczne&rgn=0&pos=126&groupId=47693&elckey=-7016473456506880501&p=3&aq=-7697562885302569188&cid=611&jobAge=340&brelb=100&bscr=72.30675&scr=72.30675"
   },
   {
    "tytul": "Neurolog (badacz lub współbadacz)",
    "firma": "VB Idea",
-   "miejsce": "Olkusz, Małopolskie; Wrocław; Bydgoszcz; Katowice",
+   "miejsce": "Olkusz, Małopolskie; Katowice; Bydgoszcz",
    "data": "2026-12-17",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/6860607601956168882?ckey=wsp%c3%b3%c5%82badacz&rgn=0&pos=2&groupId=0&elckey=-7539459855790784220&p=1&aq=905679276008662913&cid=611&jobAge=316&brelb=100&bscr=23.186106&scr=23.186106"
+   "url": "https://pl.jooble.org/desc/6860607601956168882?ckey=wsp%c3%b3%c5%82badacz&rgn=0&pos=2&groupId=0&elckey=-8097671607167426407&p=1&aq=5318852456207080841&cid=611&jobAge=340&brelb=100&bscr=22.535427&scr=22.535427"
   },
   {
    "tytul": "Ortopeda (badacz lub współbadacz)",
@@ -746,7 +802,7 @@
    "miejsce": "Bydgoszcz",
    "data": "2026-12-17",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/359411244041711937?ckey=wsp%c3%b3%c5%82badacz&rgn=0&pos=3&groupId=0&elckey=-7539459855790784220&p=1&aq=905679276008662913&cid=611&jobAge=316&brelb=100&bscr=20.507044&scr=20.507044"
+   "url": "https://pl.jooble.org/desc/359411244041711937?ckey=wsp%c3%b3%c5%82badacz&rgn=0&pos=5&groupId=0&elckey=-8097671607167426407&p=1&aq=5318852456207080841&cid=611&jobAge=340&brelb=100&bscr=19.59135&scr=19.59135"
   },
   {
    "tytul": "Pharmacovigilance Project Manager",
@@ -754,7 +810,15 @@
    "miejsce": "Warszawa",
    "data": "2026-12-17",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/3546643848541070112?ckey=pharmacovigilance&rgn=0&pos=43&groupId=47754&elckey=6450947264681144664&p=1&aq=-8172753670413007178&cid=611&jobAge=316&brelb=100&bscr=44.6518&scr=44.6518"
+   "url": "https://pl.jooble.org/desc/3546643848541070112?ckey=pharmacovigilance&rgn=0&pos=41&groupId=47754&elckey=-4273419612524784331&p=1&aq=-2580920966419325231&cid=611&jobAge=340&brelb=100&bscr=43.794518&scr=43.794518"
+  },
+  {
+   "tytul": "Principal Biostatistician Consultant",
+   "firma": "ClinChoice",
+   "miejsce": "Zdalna",
+   "data": "2026-12-17",
+   "zdalna": true,
+   "url": "https://pl.jooble.org/desc/445663608219492813?ckey=clinical+data&rgn=0&pos=15&groupId=62017&elckey=1519939625579551735&p=1&aq=-4982062171747917556&cid=611&jobAge=340&brelb=100&bscr=47.116203&scr=47.116203"
   },
   {
    "tytul": "Principal Medical Writer - Sponsor-dedicated (FRANCE, SPAIN, UNITED KINGDOM, GERMANY, ITALY, POLAND, BULGARIA, ROMANIA, CZECH REPUBLIC, SERBIA)",
@@ -763,15 +827,15 @@
    "data": "2026-12-17",
    "zdalna": false,
    "inne": true,
-   "url": "https://pl.jooble.org/desc/-7862159046585247785?ckey=biostatistics&rgn=0&pos=5&groupId=0&elckey=-3352792909490908256&p=1&aq=-2236588879368537381&cid=611&jobAge=316&brelb=100&bscr=21.643923&scr=21.643923"
+   "url": "https://pl.jooble.org/desc/-7862159046585247785?ckey=biostatistics&rgn=0&pos=11&groupId=0&elckey=-3911004660867550443&p=1&aq=5409520676420562241&cid=611&jobAge=340&brelb=100&bscr=21.148624&scr=21.148624"
   },
   {
    "tytul": "Psychiatra (badacz lub współbadacz)",
    "firma": "VB Idea",
-   "miejsce": "Katowice; Poznań; Świecie, Kujawsko-Pomorskie",
+   "miejsce": "Poznań; Świecie, Kujawsko-Pomorskie",
    "data": "2026-12-17",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-7568573190175279756?ckey=wsp%c3%b3%c5%82badacz&rgn=0&pos=5&groupId=0&elckey=-7539459855790784220&p=1&aq=905679276008662913&cid=611&jobAge=316&brelb=100&bscr=20.507044&scr=20.507044"
+   "url": "https://pl.jooble.org/desc/-8332385309862296810?ckey=wsp%c3%b3%c5%82badacz&rgn=0&pos=7&groupId=0&elckey=-8097671607167426407&p=1&aq=5318852456207080841&cid=611&jobAge=340&brelb=100&bscr=19.32276&scr=19.32276"
   },
   {
    "tytul": "Pulmonolog (badacz lub współbadacz)",
@@ -779,15 +843,15 @@
    "miejsce": "Poznań; Wrocław",
    "data": "2026-12-17",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-6429355838298961959?ckey=medical+advisor&rgn=0&pos=28&groupId=55162&elckey=5363000439287458776&p=1&aq=9187498660406690229&cid=611&jobAge=316&brelb=100&bscr=24.286747&scr=24.286747"
+   "url": "https://pl.jooble.org/desc/-6429355838298961959?ckey=medical+advisor&rgn=0&pos=27&groupId=55162&elckey=-5361366437918470219&p=1&aq=-5138022617884544350&cid=611&jobAge=340&brelb=100&bscr=23.114923&scr=23.114923"
   },
   {
    "tytul": "Reumatolog (badacz lub współbadacz)",
    "firma": "VB Idea",
-   "miejsce": "Bydgoszcz; Katowice; Świecie, Kujawsko-Pomorskie",
+   "miejsce": "Bydgoszcz; Katowice; Świecie, Kujawsko-Pomorskie; Wrocław",
    "data": "2026-12-17",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/569980268514384532?ckey=medical+advisor&rgn=0&pos=27&groupId=55162&elckey=5363000439287458776&p=1&aq=9187498660406690229&cid=611&jobAge=316&brelb=100&bscr=24.372791&scr=24.372791"
+   "url": "https://pl.jooble.org/desc/569980268514384532?ckey=medical+advisor&rgn=0&pos=30&groupId=55162&elckey=-5361366437918470219&p=1&aq=-5138022617884544350&cid=611&jobAge=340&brelb=100&bscr=23.046568&scr=23.046568"
   },
   {
    "tytul": "Site Contract Specialist",
@@ -795,7 +859,7 @@
    "miejsce": "Zdalna",
    "data": "2026-12-17",
    "zdalna": true,
-   "url": "https://pl.jooble.org/desc/1512871036891616578?ckey=site+contracts&rgn=0&pos=35&groupId=47527&elckey=7928043135374611101&p=1&aq=-7910991836375326003&cid=611&jobAge=316&brelb=100&bscr=115.74768&scr=115.74768"
+   "url": "https://pl.jooble.org/desc/-3779570520851395762?ckey=site+contracts&rgn=0&pos=31&groupId=47527&elckey=-2796323741831317894&p=1&aq=6385148019275018977&cid=611&jobAge=340&brelb=100&bscr=115.30097&scr=115.30097"
   },
   {
    "tytul": "Clinical Data Manager - Sponsor-dedicated",
@@ -803,7 +867,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-16",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/7182726876391602537?ckey=clinical+trial&rgn=0&pos=176&groupId=47693&elckey=520714016942528836&p=4&aq=4502367332018908942&cid=611&jobAge=340&brelb=100&bscr=50.941006&scr=50.941006"
+   "url": "https://pl.jooble.org/desc/7182726876391602537?ckey=clinical+trial&rgn=0&pos=191&groupId=47693&elckey=8243091213446151457&p=4&aq=-8900697661262461880&cid=611&jobAge=364&brelb=100&bscr=45.109856&scr=45.109856"
   },
   {
    "tytul": "Clinical Operations Process Manager",
@@ -811,15 +875,7 @@
    "miejsce": "Gdańsk",
    "data": "2026-12-16",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-7942175329526105981?ckey=clinical+trial+manager&rgn=0&pos=35&groupId=-1815082159&elckey=-2307162479383240124&p=1&aq=-7432950164745037036&cid=611&jobAge=340&brelb=100&bscr=48.53454&scr=48.53454"
-  },
-  {
-   "tytul": "Director Clinical Supply Programme Lead",
-   "firma": "AstraZeneca",
-   "miejsce": "Warszawa",
-   "data": "2026-12-16",
-   "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-2316350626234758503?ckey=clinical+research&rgn=0&pos=173&groupId=47693&elckey=9030239007107677529&p=4&aq=-6211648702965116313&cid=611&jobAge=340&brelb=100&bscr=53.26313&scr=53.26313"
+   "url": "https://pl.jooble.org/desc/-5854479454536872396?ckey=clinical+trial+manager&rgn=0&pos=33&groupId=-1815082159&elckey=5415214717120382497&p=1&aq=-2620251805287231442&cid=611&jobAge=364&brelb=100&bscr=44.86058&scr=44.86058"
   },
   {
    "tytul": "Global Clinical Trial Manager II or Senior, Home based Poland",
@@ -827,7 +883,7 @@
    "miejsce": "Zdalna",
    "data": "2026-12-16",
    "zdalna": true,
-   "url": "https://pl.jooble.org/desc/8594850460285615792?ckey=clinical+trial+manager&rgn=0&pos=1&groupId=-1815082159&elckey=-2307162479383240124&p=1&aq=-7432950164745037036&cid=611&jobAge=340&brelb=100&bscr=154.02075&scr=154.02075"
+   "url": "https://pl.jooble.org/desc/1028892682726273820?ckey=clinical+trial+manager&rgn=0&pos=3&groupId=-1815082159&elckey=5415214717120382497&p=1&aq=-2620251805287231442&cid=611&jobAge=364&brelb=100&bscr=143.82384&scr=143.82384"
   },
   {
    "tytul": "Medical Science Liaison, Rare Disease, Poland",
@@ -835,15 +891,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-16",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/726596689344213780?ckey=clinical+research&rgn=0&pos=98&groupId=47693&elckey=9030239007107677529&p=2&aq=-8552458707416225152&cid=611&jobAge=364&brelb=100&bscr=64.29168&scr=64.29168"
-  },
-  {
-   "tytul": "Regulatory Affairs Specialist",
-   "firma": "AstraZeneca",
-   "miejsce": "Warszawa",
-   "data": "2026-12-16",
-   "zdalna": false,
-   "url": "https://pl.jooble.org/desc/6257618692572441994?ckey=regulatory+affairs&rgn=0&pos=26&groupId=47649&elckey=-6153578682640258263&p=1&aq=-5671801072220530759&cid=611&jobAge=340&brelb=100&bscr=57.048912&scr=57.048912"
+   "url": "https://pl.jooble.org/desc/6441408382863433044?ckey=clinical+research&rgn=0&pos=101&groupId=47693&elckey=-1694127870098251466&p=3&aq=4001840011592763463&cid=611&jobAge=388&brelb=100&bscr=58.303665&scr=58.303665"
   },
   {
    "tytul": "Regulatory Affairs Specialist z językiem niemiecki",
@@ -851,7 +899,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-16",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/3654491365753066195?ckey=regulatory+affairs&rgn=0&pos=47&groupId=47649&elckey=-6153578682640258263&p=1&aq=-5671801072220530759&cid=611&jobAge=340&brelb=10&bscr=49.39215&scr=49.39215"
+   "url": "https://pl.jooble.org/desc/3654491365753066195?ckey=regulatory+affairs&rgn=0&pos=47&groupId=47649&elckey=1568798513863364358&p=1&aq=-8014693405309759761&cid=611&jobAge=364&brelb=10&bscr=48.01834&scr=48.01834"
   },
   {
    "tytul": "Senior Clinical Supply Chain Planner (12 months secondment/fixed term)",
@@ -859,15 +907,15 @@
    "miejsce": "Warszawa",
    "data": "2026-12-16",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-3753667447557413240?ckey=clinical+supply&rgn=0&pos=6&groupId=62520&elckey=3506769339975141865&p=1&aq=1560350604140491128&cid=611&jobAge=340&brelb=100&bscr=216.24677&scr=216.24677"
+   "url": "https://pl.jooble.org/desc/-7229114586942271650?ckey=clinical+supply&rgn=0&pos=5&groupId=62520&elckey=-7217597537230787130&p=1&aq=4177521377090404800&cid=611&jobAge=364&brelb=100&bscr=209.06778&scr=209.06778"
   },
   {
-   "tytul": "Site Contracts Negotiator I (German Speaker)",
-   "firma": "ICON",
-   "miejsce": "Warszawa",
+   "tytul": "Site Contract Specialist",
+   "firma": "Alimentiv",
+   "miejsce": "Zdalna",
    "data": "2026-12-16",
-   "zdalna": false,
-   "url": "https://pl.jooble.org/desc/44213427699193050?ckey=study+start-up&rgn=0&pos=85&groupId=0&elckey=8974852363334118563&p=2&aq=3385259406158846806&cid=611&jobAge=340&brelb=100&bscr=55.748474&scr=55.748474"
+   "zdalna": true,
+   "url": "https://pl.jooble.org/desc/-8959901589050604503?ckey=site+contracts&rgn=0&pos=49&groupId=47527&elckey=-2796323741831317894&p=1&aq=6385148019275018977&cid=611&jobAge=364&brelb=100&bscr=103.299034&scr=103.299034"
   },
   {
    "tytul": "Assoc. Medical Data Review Mgr",
@@ -875,7 +923,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-15",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-8360075018967879190?ckey=clinical+research&rgn=0&pos=16&groupId=47693&elckey=9030239007107677529&p=1&aq=3366585584620270757&cid=611&jobAge=364&brelb=100&bscr=106.29451&scr=106.29451"
+   "url": "https://pl.jooble.org/desc/-8360075018967879190?ckey=clinical+research&rgn=0&pos=15&groupId=47693&elckey=-1694127870098251466&p=1&aq=7396834868545951274&cid=611&jobAge=388&brelb=100&bscr=101.27754&scr=101.27754"
   },
   {
    "tytul": "Biostatistics Intern",
@@ -883,7 +931,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-15",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/2592433066918998057?ckey=clinical+research+associate&rgn=0&pos=97&groupId=44867&elckey=8107215034088901191&p=2&aq=7405904866568861144&cid=611&jobAge=364&brelb=110&bscr=33.91394&scr=33.91394"
+   "url": "https://pl.jooble.org/desc/2592433066918998057?ckey=clinical+research+associate&rgn=0&pos=96&groupId=44867&elckey=-2617151843117027804&p=2&aq=-1976377120820976405&cid=611&jobAge=388&brelb=110&bscr=31.632889&scr=31.632889"
   },
   {
    "tytul": "Biostatistics Intern (MSc)",
@@ -891,15 +939,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-15",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-1569535420145821534?ckey=biostatistics&rgn=0&pos=4&groupId=0&elckey=-3352792909490908256&p=1&aq=-2236588879368537381&cid=611&jobAge=364&brelb=110&bscr=43.633236&scr=43.633236"
-  },
-  {
-   "tytul": "Clinical Research Coordinator",
-   "firma": "Symphony Clinical Research",
-   "miejsce": "Warszawa",
-   "data": "2026-12-15",
-   "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-6397666958165394831?ckey=clinical+research&rgn=0&pos=165&groupId=47693&elckey=9030239007107677529&p=4&aq=-6211648702965116313&cid=611&jobAge=364&brelb=100&bscr=53.890587&scr=53.890587"
+   "url": "https://pl.jooble.org/desc/-1569535420145821534?ckey=badania+kliniczne&rgn=0&pos=249&groupId=47693&elckey=-7016473456506880501&p=5&aq=4428383272541735065&cid=611&jobAge=388&brelb=110&bscr=61.288723&scr=61.288723"
   },
   {
    "tytul": "Główny specjalista / główna specjalistka ds. badań klinicznych i projektów strategicznych",
@@ -907,7 +947,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-15",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-7445332775411629468?ckey=badania+kliniczne&rgn=0&pos=4&groupId=47693&elckey=3707893420699048494&p=1&aq=-6362600945512552890&cid=611&jobAge=364&brelb=10&bscr=142.02164&scr=142.02164"
+   "url": "https://pl.jooble.org/desc/-7445332775411629468?ckey=badania+kliniczne&rgn=0&pos=5&groupId=47693&elckey=-7016473456506880501&p=1&aq=-6525745753725763118&cid=611&jobAge=388&brelb=10&bscr=131.22818&scr=131.22818"
   },
   {
    "tytul": "Medical Monitor, Dermatology, Europe",
@@ -916,7 +956,7 @@
    "data": "2026-12-15",
    "zdalna": false,
    "inne": true,
-   "url": "https://pl.jooble.org/desc/4305304458973643911?ckey=medical+science+liaison&rgn=0&pos=55&groupId=50774&elckey=-5181874983994060640&p=2&aq=8673335977578610808&cid=611&jobAge=364&brelb=100&bscr=100.147766&scr=100.147766"
+   "url": "https://pl.jooble.org/desc/4305304458973643911?ckey=medical+science+liaison&rgn=0&pos=60&groupId=50774&elckey=2540502212509561981&p=2&aq=6243515144570763894&cid=611&jobAge=388&brelb=100&bscr=95.68785&scr=95.68785"
   },
   {
    "tytul": "Pharmacovigilance PV Officer",
@@ -924,7 +964,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-15",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/7266327494348483164?ckey=pharmacovigilance&rgn=0&pos=2&groupId=47754&elckey=6450947264681144664&p=1&aq=-8172753670413007178&cid=611&jobAge=347&brelb=100&bscr=99.12819&scr=99.12819"
+   "url": "https://pl.jooble.org/desc/7266327494348483164?ckey=pharmacovigilance&rgn=0&pos=2&groupId=47754&elckey=-4273419612524784331&p=1&aq=-2580920966419325231&cid=611&jobAge=371&brelb=100&bscr=95.2567&scr=95.2567"
   },
   {
    "tytul": "Project Manager Consultant - Clinical Data Services",
@@ -932,7 +972,7 @@
    "miejsce": "Zdalna",
    "data": "2026-12-15",
    "zdalna": true,
-   "url": "https://pl.jooble.org/desc/-6250093640791422038?ckey=clinical+project+manager&rgn=0&pos=18&groupId=-1231670233&elckey=-1614860667739068301&p=1&aq=8880954202391400114&cid=611&jobAge=363&brelb=100&bscr=61.22402&scr=61.22402"
+   "url": "https://pl.jooble.org/desc/-6250093640791422038?ckey=clinical+project+manager&rgn=0&pos=18&groupId=-1231670233&elckey=6107516528764554320&p=1&aq=-3077531703844526&cid=611&jobAge=387&brelb=100&bscr=57.745064&scr=57.745064"
   },
   {
    "tytul": "Regulatory and Start Up Admin",
@@ -940,7 +980,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-15",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-3563913154426780073?ckey=clinical+research&rgn=0&pos=60&groupId=47693&elckey=9030239007107677529&p=2&aq=-8552458707416225152&cid=611&jobAge=349&brelb=100&bscr=81.7224&scr=81.7224"
+   "url": "https://pl.jooble.org/desc/-3563913154426780073?ckey=clinical+research&rgn=0&pos=47&groupId=47693&elckey=-1694127870098251466&p=1&aq=7396834868545951274&cid=611&jobAge=373&brelb=100&bscr=78.03537&scr=78.03537"
   },
   {
    "tytul": "Senior Associate, Regulatory & PV Network",
@@ -948,15 +988,7 @@
    "miejsce": "Zdalna",
    "data": "2026-12-15",
    "zdalna": true,
-   "url": "https://pl.jooble.org/desc/-4489498601582745601?ckey=pharmacovigilance&rgn=0&pos=8&groupId=47754&elckey=6450947264681144664&p=1&aq=-8172753670413007178&cid=611&jobAge=364&brelb=100&bscr=90.35428&scr=90.35428"
-  },
-  {
-   "tytul": "Site Contracts Negotiator",
-   "firma": "ICON",
-   "miejsce": "Warszawa",
-   "data": "2026-12-15",
-   "zdalna": false,
-   "url": "https://pl.jooble.org/desc/5921220825024657039?ckey=study+start-up&rgn=0&pos=74&groupId=0&elckey=8974852363334118563&p=2&aq=3385259406158846806&cid=611&jobAge=364&brelb=100&bscr=56.430016&scr=56.430016"
+   "url": "https://pl.jooble.org/desc/-4489498601582745601?ckey=pharmacovigilance&rgn=0&pos=7&groupId=47754&elckey=-4273419612524784331&p=1&aq=-2580920966419325231&cid=611&jobAge=388&brelb=100&bscr=85.96866&scr=85.96866"
   },
   {
    "tytul": "Biostatistics Intern (PhD)",
@@ -964,7 +996,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-14",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-5367776398837652351?ckey=clinical+research&rgn=0&pos=192&groupId=47693&elckey=9030239007107677529&p=4&aq=-6211648702965116313&cid=611&jobAge=388&brelb=10&bscr=51.110115&scr=51.110115"
+   "url": "https://pl.jooble.org/desc/-5367776398837652351?ckey=clinical+research&rgn=0&pos=178&groupId=47693&elckey=-1694127870098251466&p=4&aq=4858680595873281814&cid=611&jobAge=412&brelb=10&bscr=47.033863&scr=47.033863"
   },
   {
    "tytul": "CRA - Future Roles (Poland)",
@@ -972,7 +1004,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-14",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-1284059682733269666?ckey=badania+kliniczne&rgn=0&pos=91&groupId=47693&elckey=3707893420699048494&p=2&aq=-3379706826909897826&cid=611&jobAge=388&brelb=100&bscr=87.33714&scr=87.33714"
+   "url": "https://pl.jooble.org/desc/-1284059682733269666?ckey=badania+kliniczne&rgn=0&pos=85&groupId=47693&elckey=-7016473456506880501&p=2&aq=-2388801818052777063&cid=611&jobAge=412&brelb=100&bscr=81.15996&scr=81.15996"
   },
   {
    "tytul": "Medical Writer - Future roles (Poland)",
@@ -980,7 +1012,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-14",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/2423059366887577023?ckey=medical+writer&rgn=0&pos=1&groupId=1249&elckey=6127822308753723129&p=1&aq=1256934985528623767&cid=611&jobAge=388&brelb=100&bscr=355.8279&scr=355.8279"
+   "url": "https://pl.jooble.org/desc/2423059366887577023?ckey=medical+writer&rgn=0&pos=2&groupId=1249&elckey=-4596544568452205866&p=1&aq=-1445330859679956910&cid=611&jobAge=412&brelb=100&bscr=338.2711&scr=338.2711"
   },
   {
    "tytul": "Principal Biostatistician - Future Roles (Poland)",
@@ -988,15 +1020,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-14",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-4935106845906510208?ckey=biostatistics&rgn=0&pos=14&groupId=0&elckey=-3352792909490908256&p=1&aq=-2236588879368537381&cid=611&jobAge=388&brelb=100&bscr=20.964718&scr=20.964718"
-  },
-  {
-   "tytul": "Project Manager, Feasibility Site Activation (PM / Senior PM)",
-   "firma": "ICON",
-   "miejsce": "Warszawa",
-   "data": "2026-12-14",
-   "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-4688845885573945613?ckey=study+start-up&rgn=0&pos=52&groupId=0&elckey=8974852363334118563&p=2&aq=3385259406158846806&cid=611&jobAge=388&brelb=100&bscr=56.65638&scr=56.65638"
+   "url": "https://pl.jooble.org/desc/-4935106845906510208?ckey=biostatistics&rgn=0&pos=25&groupId=0&elckey=-3911004660867550443&p=1&aq=5409520676420562241&cid=611&jobAge=412&brelb=100&bscr=20.313692&scr=20.313692"
   },
   {
    "tytul": "Site Contract Specialist - Future Roles (Poland)",
@@ -1004,7 +1028,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-14",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/3312835708809533025?ckey=TMF&rgn=0&pos=36&groupId=0&elckey=-4755017564198601355&p=1&aq=-7305117565017624868&cid=611&jobAge=388&brelb=100&bscr=19.138622&scr=19.138622"
+   "url": "https://pl.jooble.org/desc/3312835708809533025?ckey=site+contracts&rgn=0&pos=48&groupId=47527&elckey=-2796323741831317894&p=1&aq=6385148019275018977&cid=611&jobAge=412&brelb=100&bscr=103.299034&scr=103.299034"
   },
   {
    "tytul": "Sr. TMF Associate ( 18 months)",
@@ -1012,7 +1036,7 @@
    "miejsce": "Warszawa; Polska",
    "data": "2026-12-14",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-1298232750475491136?ckey=clinical+operations&rgn=0&pos=43&groupId=62520&elckey=8752341894742387014&p=1&aq=926274945569946656&cid=611&jobAge=460&brelb=100&bscr=59.69973&scr=59.69973"
+   "url": "https://pl.jooble.org/desc/-6445973833013187189?ckey=clinical+operations&rgn=0&pos=45&groupId=62520&elckey=-1972024982463541981&p=1&aq=1825415562193086784&cid=611&jobAge=484&brelb=100&bscr=57.89455&scr=57.89455"
   },
   {
    "tytul": "Statistical Programming Intern",
@@ -1020,7 +1044,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-14",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/6150941394596892646?ckey=clinical+data&rgn=0&pos=2&groupId=62017&elckey=-6202437570924070886&p=1&aq=-3045695719808781133&cid=611&jobAge=388&brelb=15&bscr=121.95899&scr=121.95899"
+   "url": "https://pl.jooble.org/away/6150941394596892646?p=1&pos=2&rgn=0&cid=611&ckey=clinical+data&jobAge=412&brelb=15&scr=119.385284&bscr=119.385284&aq=-4982062171747917556&elckey=1519939625579551735"
   },
   {
    "tytul": "Study Start Up Lead",
@@ -1028,7 +1052,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-12",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-6902081125798166966?ckey=koordynator+bada%c5%84+klinicznych&rgn=0&pos=28&groupId=43861&elckey=5333498716082803014&p=1&aq=-3104500097556645518&cid=611&jobAge=436&brelb=100&bscr=38.927258&scr=38.927258"
+   "url": "https://pl.jooble.org/desc/8653782640000983980?ckey=badania+kliniczne&rgn=0&pos=235&groupId=47693&elckey=-7016473456506880501&p=5&aq=4428383272541735065&cid=611&jobAge=460&brelb=100&bscr=62.116894&scr=62.116894"
   },
   {
    "tytul": "Label Specialist, Clinical Supply Chain - FSP Poland (12-month Fixed-Term Contract)",
@@ -1036,15 +1060,15 @@
    "miejsce": "Warszawa",
    "data": "2026-12-11",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/1341338609141523673?ckey=clinical+research&rgn=0&pos=79&groupId=47693&elckey=9030239007107677529&p=2&aq=-8552458707416225152&cid=611&jobAge=460&brelb=100&bscr=72.70543&scr=72.70543"
+   "url": "https://pl.jooble.org/desc/1341338609141523673?ckey=clinical+research&rgn=0&pos=71&groupId=47693&elckey=-1694127870098251466&p=2&aq=-7813467524226856266&cid=611&jobAge=484&brelb=100&bscr=66.57478&scr=66.57478"
   },
   {
    "tytul": "RBS Junior Clinical Data Operator",
    "firma": "SGS",
-   "miejsce": "Katowice; Warszawa",
+   "miejsce": "Bielsko-Biała; Katowice",
    "data": "2026-12-11",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/8324688155053900089?ckey=clinical+research+associate&rgn=0&pos=143&groupId=44867&elckey=8107215034088901191&p=3&aq=3031964737841013339&cid=611&jobAge=460&brelb=10&bscr=30.096169&scr=30.096169"
+   "url": "https://pl.jooble.org/desc/-5170266206167879303?ckey=clinical+research+associate&rgn=0&pos=113&groupId=44867&elckey=-2617151843117027804&p=3&aq=-5634939137227960152&cid=611&jobAge=484&brelb=10&bscr=30.342014&scr=30.342014"
   },
   {
    "tytul": "Regulatory Manager, Delivery - CMC RA Excellence, New Registration",
@@ -1052,7 +1076,7 @@
    "miejsce": "Poznań",
    "data": "2026-12-11",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/1964264598721448198?ckey=clinical+operations&rgn=0&pos=23&groupId=62520&elckey=8752341894742387014&p=1&aq=926274945569946656&cid=611&jobAge=460&brelb=100&bscr=65.34267&scr=65.34267"
+   "url": "https://pl.jooble.org/desc/4651016508800726353?ckey=clinical+operations&rgn=0&pos=20&groupId=62520&elckey=-1972024982463541981&p=1&aq=1825415562193086784&cid=611&jobAge=484&brelb=100&bscr=64.26039&scr=64.26039"
   },
   {
    "tytul": "Senior Statistical Programmer - FSP",
@@ -1060,7 +1084,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-11",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/671982220055935418?ckey=clinical+research&rgn=0&pos=153&groupId=47693&elckey=9030239007107677529&p=4&aq=-6211648702965116313&cid=611&jobAge=460&brelb=100&bscr=55.78829&scr=55.78829"
+   "url": "https://pl.jooble.org/desc/671982220055935418?ckey=clinical+research&rgn=0&pos=121&groupId=47693&elckey=-1694127870098251466&p=3&aq=4001840011592763463&cid=611&jobAge=484&brelb=100&bscr=55.286743&scr=55.286743"
   },
   {
    "tytul": "Statistical Programming Opportunities | Programmer II, Senior & Principal Levels",
@@ -1068,7 +1092,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-11",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-5630693644747045016?ckey=clinical+data&rgn=0&pos=58&groupId=62017&elckey=-6202437570924070886&p=2&aq=4641532469060022297&cid=611&jobAge=460&brelb=100&bscr=33.435116&scr=33.435116"
+   "url": "https://pl.jooble.org/desc/-5630693644747045016?ckey=clinical+data&rgn=0&pos=59&groupId=62017&elckey=1519939625579551735&p=2&aq=-9042505758475406529&cid=611&jobAge=484&brelb=100&bscr=32.14367&scr=32.14367"
   },
   {
    "tytul": "Associate Manager Clinical Site Payments",
@@ -1076,7 +1100,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-10",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-5080864568448184289?ckey=clinical+research&rgn=0&pos=125&groupId=47693&elckey=9030239007107677529&p=3&aq=-622551835939173152&cid=611&jobAge=484&brelb=100&bscr=60.148647&scr=60.148647"
+   "url": "https://pl.jooble.org/desc/-5080864568448184289?ckey=clinical+research&rgn=0&pos=132&groupId=47693&elckey=-1694127870098251466&p=3&aq=4001840011592763463&cid=611&jobAge=508&brelb=100&bscr=53.8479&scr=53.8479"
   },
   {
    "tytul": "Experienced Clinical Research Associate (CRA), Site Management Poland",
@@ -1084,7 +1108,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-10",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-8529848225150303476?ckey=badania+kliniczne&rgn=0&pos=118&groupId=47693&elckey=3707893420699048494&p=3&aq=4121326678819656887&cid=611&jobAge=508&brelb=100&bscr=81.39777&scr=81.39777"
+   "url": "https://pl.jooble.org/desc/-3612802490426529179?ckey=badania+kliniczne&rgn=0&pos=112&groupId=47693&elckey=-7016473456506880501&p=3&aq=-7697562885302569188&cid=611&jobAge=500&brelb=100&bscr=75.431046&scr=75.431046"
   },
   {
    "tytul": "IT Business Analyst - Clinical Trials",
@@ -1092,23 +1116,15 @@
    "miejsce": "Warszawa",
    "data": "2026-12-10",
    "zdalna": false,
-   "url": "https://pl.jooble.org/away/3026328166415260441?p=5&pos=219&rgn=0&cid=611&ckey=badania+kliniczne&jobAge=468&brelb=15&scr=70.12324&bscr=70.12324&aq=-2112357921329738422&elckey=3707893420699048494"
+   "url": "https://pl.jooble.org/away/3026328166415260441?p=4&pos=181&rgn=0&cid=611&ckey=badania+kliniczne&jobAge=491&brelb=15&scr=66.37532&bscr=66.37532&aq=2254779913617968458&elckey=-7016473456506880501"
   },
   {
    "tytul": "Manager Study Start Up and Regulatory Affairs",
    "firma": "Ergomed",
-   "miejsce": "Zdalna",
+   "miejsce": "Zdalna; Kraków",
    "data": "2026-12-10",
    "zdalna": true,
-   "url": "https://pl.jooble.org/desc/-2410455599692255414?ckey=clinical+research&rgn=0&pos=86&groupId=47693&elckey=9030239007107677529&p=2&aq=-8552458707416225152&cid=611&jobAge=484&brelb=100&bscr=70.65985&scr=70.65985"
-  },
-  {
-   "tytul": "Senior Biostatistician",
-   "firma": "ICON",
-   "miejsce": "Warszawa",
-   "data": "2026-12-10",
-   "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-5792650710642131108?ckey=biostatistics&rgn=0&pos=26&groupId=0&elckey=-3352792909490908256&p=1&aq=-2236588879368537381&cid=611&jobAge=484&brelb=100&bscr=20.218552&scr=20.218552"
+   "url": "https://pl.jooble.org/desc/-2410455599692255414?ckey=clinical+research&rgn=0&pos=76&groupId=47693&elckey=-1694127870098251466&p=2&aq=-7813467524226856266&cid=611&jobAge=508&brelb=100&bscr=65.10609&scr=65.10609"
   },
   {
    "tytul": "Senior Clinical Research Associate, Sponsor dedicated in Poland",
@@ -1116,40 +1132,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-10",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-1467031672436862774?ckey=badania+kliniczne&rgn=0&pos=98&groupId=47693&elckey=3707893420699048494&p=2&aq=-3379706826909897826&cid=611&jobAge=1244&brelb=100&bscr=85.46608&scr=85.46608"
-  },
-  {
-   "tytul": "Study Start Up Associate II (Italian Speaker)",
-   "firma": "ICON",
-   "miejsce": "Warszawa",
-   "data": "2026-12-10",
-   "zdalna": false,
-   "url": "https://pl.jooble.org/desc/2370141269327127404?ckey=clinical+research&rgn=0&pos=28&groupId=47693&elckey=9030239007107677529&p=1&aq=3366585584620270757&cid=611&jobAge=484&brelb=100&bscr=91.12087&scr=91.12087"
-  },
-  {
-   "tytul": "Associate Director, Clinical Operations - Regional Head, Central Europe",
-   "firma": "Novotech",
-   "miejsce": "Polska",
-   "data": "2026-12-09",
-   "zdalna": false,
-   "inne": true,
-   "url": "https://pl.jooble.org/desc/4818296581367232448?ckey=clinical+trial&rgn=0&pos=118&groupId=47693&elckey=520714016942528836&p=3&aq=-3794542436268275950&cid=611&jobAge=508&brelb=100&bscr=58.03876&scr=58.03876"
-  },
-  {
-   "tytul": "Consulting Clinician - MADRS Clinical Rater (Polish Fluency)",
-   "firma": "Cogstate",
-   "miejsce": "Polska",
-   "data": "2026-12-09",
-   "zdalna": false,
-   "url": "https://pl.jooble.org/desc/8227041689122646092?ckey=clinical+trial&rgn=0&pos=47&groupId=47693&elckey=520714016942528836&p=1&aq=2955259543238835029&cid=611&jobAge=508&brelb=100&bscr=79.68213&scr=79.68213"
-  },
-  {
-   "tytul": "Consulting Clinician - Pediatric Clinical Rater (Polish Fluency)",
-   "firma": "Cogstate",
-   "miejsce": "Polska",
-   "data": "2026-12-09",
-   "zdalna": false,
-   "url": "https://pl.jooble.org/desc/576365435990522109?ckey=clinical+research&rgn=0&pos=63&groupId=47693&elckey=9030239007107677529&p=2&aq=-8552458707416225152&cid=611&jobAge=508&brelb=100&bscr=80.34436&scr=80.34436"
+   "url": "https://pl.jooble.org/desc/-1467031672436862774?ckey=badania+kliniczne&rgn=0&pos=95&groupId=47693&elckey=-7016473456506880501&p=2&aq=-2388801818052777063&cid=611&jobAge=1268&brelb=100&bscr=79.98376&scr=79.98376"
   },
   {
    "tytul": "FSP Clinical Research Associate I/Clinical Research Associate II - Central Poland",
@@ -1157,7 +1140,7 @@
    "miejsce": "Zdalna",
    "data": "2026-12-09",
    "zdalna": true,
-   "url": "https://pl.jooble.org/desc/-805516551327478567?ckey=badania+kliniczne&rgn=0&pos=112&groupId=47693&elckey=3707893420699048494&p=3&aq=4121326678819656887&cid=611&jobAge=508&brelb=100&bscr=82.64115&scr=82.64115"
+   "url": "https://pl.jooble.org/desc/-1126212933993869692?ckey=badania+kliniczne&rgn=0&pos=104&groupId=47693&elckey=-7016473456506880501&p=3&aq=-7697562885302569188&cid=611&jobAge=532&brelb=100&bscr=77.72313&scr=77.72313"
   },
   {
    "tytul": "IQVIA Biotech - Line Manager - Global Site Activation",
@@ -1165,7 +1148,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-09",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/7556785333173027513?ckey=clinical+research&rgn=0&pos=135&groupId=47693&elckey=9030239007107677529&p=3&aq=-622551835939173152&cid=611&jobAge=508&brelb=100&bscr=59.05965&scr=59.05965"
+   "url": "https://pl.jooble.org/desc/7556785333173027513?ckey=clinical+research&rgn=0&pos=130&groupId=47693&elckey=-1694127870098251466&p=3&aq=4001840011592763463&cid=611&jobAge=532&brelb=100&bscr=54.1135&scr=54.1135"
   },
   {
    "tytul": "Pielęgniarka/rz/ lub Ratownik/czka (Badania Kliniczne)",
@@ -1173,23 +1156,7 @@
    "miejsce": "Katowice",
    "data": "2026-12-09",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/978137935430531737?ckey=badania+kliniczne&rgn=0&pos=114&groupId=47693&elckey=3707893420699048494&p=3&aq=4121326678819656887&cid=611&jobAge=508&brelb=100&bscr=82.62414&scr=82.62414"
-  },
-  {
-   "tytul": "Senior CRA",
-   "firma": "ICON",
-   "miejsce": "Warszawa",
-   "data": "2026-12-09",
-   "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-5715433876825382827?ckey=badania+kliniczne&rgn=0&pos=111&groupId=47693&elckey=3707893420699048494&p=3&aq=4121326678819656887&cid=611&jobAge=508&brelb=100&bscr=82.64115&scr=82.64115"
-  },
-  {
-   "tytul": "TMF Specialist I",
-   "firma": "ICON",
-   "miejsce": "Warszawa",
-   "data": "2026-12-09",
-   "zdalna": false,
-   "url": "https://pl.jooble.org/desc/5297139261046111549?ckey=clinical+research&rgn=0&pos=22&groupId=47693&elckey=9030239007107677529&p=1&aq=3366585584620270757&cid=611&jobAge=508&brelb=100&bscr=92.872116&scr=92.872116"
+   "url": "https://pl.jooble.org/desc/978137935430531737?ckey=badania+kliniczne&rgn=0&pos=121&groupId=47693&elckey=-7016473456506880501&p=3&aq=-7697562885302569188&cid=611&jobAge=532&brelb=100&bscr=72.81717&scr=72.81717"
   },
   {
    "tytul": "Clinical Data Coordinator II",
@@ -1197,7 +1164,15 @@
    "miejsce": "Toruń",
    "data": "2026-12-08",
    "zdalna": false,
-   "url": "https://pl.jooble.org/away/5734160027720136698?p=1&pos=5&rgn=0&cid=611&ckey=badania+kliniczne&jobAge=532&brelb=15&scr=141.53064&bscr=141.53064&aq=-6362600945512552890&elckey=3707893420699048494"
+   "url": "https://pl.jooble.org/away/5734160027720136698?p=1&pos=4&rgn=0&cid=611&ckey=badania+kliniczne&jobAge=556&brelb=15&scr=135.13425&bscr=135.13425&aq=-6525745753725763118&elckey=-7016473456506880501"
+  },
+  {
+   "tytul": "Clinical Data Manager II/III",
+   "firma": "NEUCA",
+   "miejsce": "Toruń",
+   "data": "2026-12-08",
+   "zdalna": false,
+   "url": "https://pl.jooble.org/desc/-6676120170251844397?ckey=clinical+trial+manager&rgn=0&pos=53&groupId=-1815082159&elckey=5415214717120382497&p=2&aq=3277712891482742148&cid=611&jobAge=556&brelb=10&bscr=24.779598&scr=24.779598"
   },
   {
    "tytul": "Clinical Research Associate - IQVIA Biotech Poland",
@@ -1205,7 +1180,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-08",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-6837306021396542209?ckey=badania+kliniczne&rgn=0&pos=96&groupId=47693&elckey=3707893420699048494&p=2&aq=-3379706826909897826&cid=611&jobAge=532&brelb=100&bscr=86.56549&scr=86.56549"
+   "url": "https://pl.jooble.org/desc/-6837306021396542209?ckey=badania+kliniczne&rgn=0&pos=87&groupId=47693&elckey=-7016473456506880501&p=2&aq=-2388801818052777063&cid=611&jobAge=556&brelb=100&bscr=81.00274&scr=81.00274"
   },
   {
    "tytul": "Global Country Clinical Operations Associate I",
@@ -1213,7 +1188,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-08",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/560351447003887291?ckey=clinical+operations&rgn=0&pos=10&groupId=62520&elckey=8752341894742387014&p=1&aq=926274945569946656&cid=611&jobAge=532&brelb=10&bscr=205.32698&scr=205.32698"
+   "url": "https://pl.jooble.org/desc/560351447003887291?ckey=clinical+operations&rgn=0&pos=11&groupId=62520&elckey=-1972024982463541981&p=1&aq=1825415562193086784&cid=611&jobAge=556&brelb=10&bscr=195.88405&scr=195.88405"
   },
   {
    "tytul": "Medical Affairs Manager CEMEEA (Advanced Surgery, Anesthesia)",
@@ -1221,7 +1196,15 @@
    "miejsce": "Warszawa",
    "data": "2026-12-08",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-2323841326201688630?ckey=clinical+trial+manager&rgn=0&pos=45&groupId=-1815082159&elckey=-2307162479383240124&p=1&aq=-7432950164745037036&cid=611&jobAge=532&brelb=100&bscr=37.28592&scr=37.28592"
+   "url": "https://pl.jooble.org/desc/-2323841326201688630?ckey=clinical+trial+manager&rgn=0&pos=43&groupId=-1815082159&elckey=5415214717120382497&p=1&aq=-2620251805287231442&cid=611&jobAge=556&brelb=100&bscr=35.95596&scr=35.95596"
+  },
+  {
+   "tytul": "Senior Clinical Project Manager (Renal, Obesity, MASH) - Global Study Leadership - Poland",
+   "firma": "IQVIA",
+   "miejsce": "Warszawa",
+   "data": "2026-12-08",
+   "zdalna": false,
+   "url": "https://pl.jooble.org/desc/7268194893201063824?ckey=clinical+research&rgn=0&pos=161&groupId=47693&elckey=-1694127870098251466&p=4&aq=4858680595873281814&cid=611&jobAge=1340&brelb=100&bscr=49.07217&scr=49.07217"
   },
   {
    "tytul": "Senior Statistical Programmer - Poland or Serbia",
@@ -1230,7 +1213,7 @@
    "data": "2026-12-08",
    "zdalna": true,
    "inne": true,
-   "url": "https://pl.jooble.org/desc/-7287248801276344919?ckey=statistical+programmer&rgn=0&pos=2&groupId=43080&elckey=-7869448796728825037&p=1&aq=833677798959397358&cid=611&jobAge=532&brelb=100&bscr=194.15613&scr=194.15613"
+   "url": "https://pl.jooble.org/desc/5770088554643417958?ckey=statistical+programmer&rgn=0&pos=2&groupId=43080&elckey=-147071600225202416&p=1&aq=-8206703275274678735&cid=611&jobAge=556&brelb=100&bscr=209.13165&scr=209.13165"
   },
   {
    "tytul": "Country Regulatory Specialist",
@@ -1238,7 +1221,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-07",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-5271469468674966350?ckey=regulatory+affairs&rgn=0&pos=173&groupId=47649&elckey=-6153578682640258263&p=4&aq=2522031086926453870&cid=611&jobAge=556&brelb=100&bscr=27.788794&scr=27.788794"
+   "url": "https://pl.jooble.org/desc/6764648575171811487?ckey=regulatory+affairs&rgn=0&pos=155&groupId=47649&elckey=1568798513863364358&p=4&aq=2703204211732106928&cid=611&jobAge=580&brelb=100&bscr=27.430826&scr=27.430826"
   },
   {
    "tytul": "Lekarz / Lekarka Dermatolog w charakterze Główny badacz lub współbadacz",
@@ -1246,7 +1229,7 @@
    "miejsce": "Poznań",
    "data": "2026-12-07",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-4727203898230069171?ckey=wsp%c3%b3%c5%82badacz&rgn=0&pos=1&groupId=0&elckey=-7539459855790784220&p=1&aq=905679276008662913&cid=611&jobAge=556&brelb=100&bscr=47.945374&scr=47.945374"
+   "url": "https://pl.jooble.org/desc/-4727203898230069171?ckey=wsp%c3%b3%c5%82badacz&rgn=0&pos=1&groupId=0&elckey=-8097671607167426407&p=1&aq=5318852456207080841&cid=611&jobAge=580&brelb=100&bscr=46.643177&scr=46.643177"
   },
   {
    "tytul": "Lekarz / Lekarka Reumatolog w charakterze Głównego Badacza lub Współbadacza",
@@ -1254,7 +1237,7 @@
    "miejsce": "Będzin, Śląskie",
    "data": "2026-12-07",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-135122019213832726?ckey=g%c5%82%c3%b3wny+badacz&rgn=0&pos=4&groupId=-184541153&elckey=-6985277679936188366&p=1&aq=6336467323929760043&cid=611&jobAge=556&brelb=100&bscr=140.08305&scr=140.08305"
+   "url": "https://pl.jooble.org/desc/-135122019213832726?ckey=g%c5%82%c3%b3wny+badacz&rgn=0&pos=4&groupId=-184541153&elckey=737099516567434255&p=1&aq=-6826506705712406648&cid=611&jobAge=580&brelb=100&bscr=134.12152&scr=134.12152"
   },
   {
    "tytul": "Lekarz / Lekarka specjalista w charakterze badacza lub współbadacza",
@@ -1262,7 +1245,7 @@
    "miejsce": "Poznań",
    "data": "2026-12-07",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-3523546167841677684?ckey=g%c5%82%c3%b3wny+badacz&rgn=0&pos=2&groupId=-184541153&elckey=-6985277679936188366&p=1&aq=6336467323929760043&cid=611&jobAge=556&brelb=100&bscr=154.2011&scr=154.2011"
+   "url": "https://pl.jooble.org/desc/-3523546167841677684?ckey=g%c5%82%c3%b3wny+badacz&rgn=0&pos=2&groupId=-184541153&elckey=737099516567434255&p=1&aq=-6826506705712406648&cid=611&jobAge=580&brelb=100&bscr=148.8255&scr=148.8255"
   },
   {
    "tytul": "Principal Medical Writer - Sponsor-dedicated (Serbia, Poland, Spain, UK)",
@@ -1271,7 +1254,15 @@
    "data": "2026-12-07",
    "zdalna": true,
    "inne": true,
-   "url": "https://pl.jooble.org/desc/875515745541965662?ckey=clinical+operations&rgn=0&pos=25&groupId=62520&elckey=8752341894742387014&p=1&aq=926274945569946656&cid=611&jobAge=556&brelb=100&bscr=63.810562&scr=63.810562"
+   "url": "https://pl.jooble.org/desc/1499832746591878220?ckey=clinical+operations&rgn=0&pos=25&groupId=62520&elckey=-1972024982463541981&p=1&aq=1825415562193086784&cid=611&jobAge=580&brelb=100&bscr=60.811657&scr=60.811657"
+  },
+  {
+   "tytul": "Clinical Research Associate, Single Sponsor dedicated in Poland",
+   "firma": "IQVIA",
+   "miejsce": "Warszawa",
+   "data": "2026-12-06",
+   "zdalna": false,
+   "url": "https://pl.jooble.org/desc/6824743193729511713?ckey=clinical+research&rgn=0&pos=60&groupId=47693&elckey=-1694127870098251466&p=2&aq=-7813467524226856266&cid=611&jobAge=604&brelb=100&bscr=72.30353&scr=72.30353"
   },
   {
    "tytul": "Lider Zespołu Techników - Badania Kliniczne i Kosmetyczne",
@@ -1279,7 +1270,7 @@
    "miejsce": "Gdańsk",
    "data": "2026-12-05",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/6757858999617311057?ckey=badania+kliniczne&rgn=0&pos=43&groupId=47693&elckey=3707893420699048494&p=1&aq=-6362600945512552890&cid=611&jobAge=604&brelb=100&bscr=94.11203&scr=94.11203"
+   "url": "https://pl.jooble.org/desc/6757858999617311057?ckey=badania+kliniczne&rgn=0&pos=48&groupId=47693&elckey=-7016473456506880501&p=1&aq=-6525745753725763118&cid=611&jobAge=628&brelb=100&bscr=86.330505&scr=86.330505"
   },
   {
    "tytul": "Medical Director - Rheumatology",
@@ -1287,7 +1278,7 @@
    "miejsce": "Zdalna",
    "data": "2026-12-05",
    "zdalna": true,
-   "url": "https://pl.jooble.org/desc/-1550179677252326373?ckey=clinical+research&rgn=0&pos=139&groupId=47693&elckey=9030239007107677529&p=3&aq=-622551835939173152&cid=611&jobAge=604&brelb=100&bscr=58.38826&scr=58.38826"
+   "url": "https://pl.jooble.org/desc/-2116315770135402405?ckey=clinical+research&rgn=0&pos=128&groupId=47693&elckey=-1694127870098251466&p=3&aq=4001840011592763463&cid=611&jobAge=628&brelb=100&bscr=54.35658&scr=54.35658"
   },
   {
    "tytul": "Pharmacovigilance Project Coordinator",
@@ -1295,15 +1286,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-04",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/8753783086745322078?ckey=pharmacovigilance&rgn=0&pos=25&groupId=47754&elckey=6450947264681144664&p=1&aq=-8172753670413007178&cid=611&jobAge=628&brelb=100&bscr=55.99833&scr=55.99833"
-  },
-  {
-   "tytul": "TMF Lead",
-   "firma": "ICON",
-   "miejsce": "Warszawa",
-   "data": "2026-12-04",
-   "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-4107384204361108953?ckey=clinical+research&rgn=0&pos=31&groupId=47693&elckey=9030239007107677529&p=1&aq=3366585584620270757&cid=611&jobAge=628&brelb=100&bscr=89.765465&scr=89.765465"
+   "url": "https://pl.jooble.org/desc/-2454239709500098345?ckey=pharmacovigilance&rgn=0&pos=28&groupId=47754&elckey=-4273419612524784331&p=1&aq=-2580920966419325231&cid=611&jobAge=652&brelb=100&bscr=51.287254&scr=51.287254"
   },
   {
    "tytul": "Clinical Research Associate II, Oncology, Dermatology Neuroscience - Poland",
@@ -1311,7 +1294,7 @@
    "miejsce": "Zdalna",
    "data": "2026-12-03",
    "zdalna": true,
-   "url": "https://pl.jooble.org/desc/-6934629650731703301?ckey=badania+kliniczne&rgn=0&pos=74&groupId=47693&elckey=3707893420699048494&p=2&aq=-3379706826909897826&cid=611&jobAge=652&brelb=100&bscr=90.39453&scr=90.39453"
+   "url": "https://pl.jooble.org/desc/9183758620170288177?ckey=badania+kliniczne&rgn=0&pos=75&groupId=47693&elckey=-7016473456506880501&p=2&aq=-2388801818052777063&cid=611&jobAge=676&brelb=100&bscr=82.71947&scr=82.71947"
   },
   {
    "tytul": "Clinical Trials Assistant, Single Sponsor dedicated, office-based in Warsaw, Poland",
@@ -1319,7 +1302,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-03",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/41860502642533823?ckey=badania+kliniczne&rgn=0&pos=131&groupId=47693&elckey=3707893420699048494&p=3&aq=4121326678819656887&cid=611&jobAge=1309&brelb=100&bscr=79.749756&scr=79.749756"
+   "url": "https://pl.jooble.org/desc/41860502642533823?ckey=badania+kliniczne&rgn=0&pos=115&groupId=47693&elckey=-7016473456506880501&p=3&aq=-7697562885302569188&cid=611&jobAge=1333&brelb=100&bscr=74.8752&scr=74.8752"
   },
   {
    "tytul": "Global Pharmacovigilance Data Management Manager",
@@ -1327,7 +1310,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-03",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-6899346832846444122?ckey=pharmacovigilance&rgn=0&pos=129&groupId=47754&elckey=6450947264681144664&p=3&aq=-3349849666770048794&cid=611&jobAge=652&brelb=100&bscr=28.037537&scr=28.037537"
+   "url": "https://pl.jooble.org/desc/-6899346832846444122?ckey=pharmacovigilance&rgn=0&pos=145&groupId=47754&elckey=-4273419612524784331&p=3&aq=6341644164375640302&cid=611&jobAge=676&brelb=100&bscr=25.787193&scr=25.787193"
   },
   {
    "tytul": "Medical Monitor, Rheumatology, Europe",
@@ -1336,7 +1319,7 @@
    "data": "2026-12-03",
    "zdalna": false,
    "inne": true,
-   "url": "https://pl.jooble.org/desc/-3613220611685174975?ckey=clinical+research&rgn=0&pos=25&groupId=47693&elckey=9030239007107677529&p=1&aq=3366585584620270757&cid=611&jobAge=652&brelb=100&bscr=92.291565&scr=92.291565"
+   "url": "https://pl.jooble.org/desc/-3686612772524407674?ckey=clinical+research&rgn=0&pos=24&groupId=47693&elckey=-1694127870098251466&p=1&aq=7396834868545951274&cid=611&jobAge=676&brelb=100&bscr=85.47727&scr=85.47727"
   },
   {
    "tytul": "Principal Medical Writer",
@@ -1344,15 +1327,7 @@
    "miejsce": "Zdalna",
    "data": "2026-12-03",
    "zdalna": true,
-   "url": "https://pl.jooble.org/desc/-6703372038180165899?ckey=medical+writer&rgn=0&pos=2&groupId=1249&elckey=6127822308753723129&p=1&aq=1256934985528623767&cid=611&jobAge=652&brelb=100&bscr=351.2479&scr=351.2479"
-  },
-  {
-   "tytul": "Clinical Data Coordinator II",
-   "firma": "ICON",
-   "miejsce": "Warszawa",
-   "data": "2026-12-02",
-   "zdalna": false,
-   "url": "https://pl.jooble.org/desc/2568172840359362638?ckey=clinical+research&rgn=0&pos=14&groupId=47693&elckey=9030239007107677529&p=1&aq=3366585584620270757&cid=611&jobAge=676&brelb=100&bscr=110.553986&scr=110.553986"
+   "url": "https://pl.jooble.org/desc/-9009843059611502369?ckey=medical+writer&rgn=0&pos=3&groupId=1249&elckey=-4596544568452205866&p=1&aq=-1445330859679956910&cid=611&jobAge=676&brelb=100&bscr=335.95782&scr=335.95782"
   },
   {
    "tytul": "Clinical Data Enablement Manager",
@@ -1360,15 +1335,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-02",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-30449525883888112?ckey=clinical+trial&rgn=0&pos=121&groupId=47693&elckey=520714016942528836&p=3&aq=-3794542436268275950&cid=611&jobAge=700&brelb=100&bscr=57.54544&scr=57.54544"
-  },
-  {
-   "tytul": "Clinical Data Engineer",
-   "firma": "ICON",
-   "miejsce": "Warszawa",
-   "data": "2026-12-02",
-   "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-136820454766589836?ckey=clinical+data&rgn=0&pos=80&groupId=62017&elckey=-6202437570924070886&p=2&aq=4641532469060022297&cid=611&jobAge=676&brelb=100&bscr=31.22828&scr=31.22828"
+   "url": "https://pl.jooble.org/desc/-30449525883888112?ckey=clinical+trial&rgn=0&pos=126&groupId=47693&elckey=8243091213446151457&p=3&aq=-8684950074894882369&cid=611&jobAge=724&brelb=100&bscr=51.894142&scr=51.894142"
   },
   {
    "tytul": "Clinical Data Ingestion Manager",
@@ -1376,7 +1343,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-02",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/5622996230326419886?ckey=clinical+trial&rgn=0&pos=150&groupId=47693&elckey=520714016942528836&p=3&aq=-3794542436268275950&cid=611&jobAge=700&brelb=100&bscr=53.537666&scr=53.537666"
+   "url": "https://pl.jooble.org/desc/5622996230326419886?ckey=clinical+trial&rgn=0&pos=155&groupId=47693&elckey=8243091213446151457&p=4&aq=-8900697661262461880&cid=611&jobAge=724&brelb=100&bscr=48.0563&scr=48.0563"
   },
   {
    "tytul": "Clinical Data Scientist - R Programmer",
@@ -1384,7 +1351,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-02",
    "zdalna": true,
-   "url": "https://pl.jooble.org/desc/4571209060091454406?ckey=clinical+trial&rgn=0&pos=85&groupId=47693&elckey=520714016942528836&p=2&aq=590846170081703476&cid=611&jobAge=1036&brelb=100&bscr=63.55706&scr=63.55706"
+   "url": "https://pl.jooble.org/desc/4571209060091454406?ckey=clinical+trial&rgn=0&pos=83&groupId=47693&elckey=8243091213446151457&p=2&aq=8356475758993286948&cid=611&jobAge=1060&brelb=100&bscr=59.29984&scr=59.29984"
   },
   {
    "tytul": "Clinical Study Administrator Payments- 3 days Office based - Warsaw",
@@ -1392,15 +1359,7 @@
    "miejsce": "Zdalna",
    "data": "2026-12-02",
    "zdalna": true,
-   "url": "https://pl.jooble.org/desc/5290220540960442775?ckey=clinical+research&rgn=0&pos=103&groupId=47693&elckey=9030239007107677529&p=3&aq=-622551835939173152&cid=611&jobAge=676&brelb=100&bscr=63.507107&scr=63.507107"
-  },
-  {
-   "tytul": "Clinical System Support Project Manager",
-   "firma": "ICON",
-   "miejsce": "Gdańsk",
-   "data": "2026-12-02",
-   "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-4930639763248954124?ckey=clinical+research&rgn=0&pos=242&groupId=47693&elckey=9030239007107677529&p=5&aq=-6766782131471168311&cid=611&jobAge=676&brelb=100&bscr=47.51446&scr=47.51446"
+   "url": "https://pl.jooble.org/desc/2102248431480631700?ckey=clinical+research&rgn=0&pos=100&groupId=47693&elckey=-1694127870098251466&p=2&aq=-7813467524226856266&cid=611&jobAge=700&brelb=100&bscr=58.505642&scr=58.505642"
   },
   {
    "tytul": "Medical Manager (Neurology) (Medical Advisor)",
@@ -1408,15 +1367,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-02",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-337951210210206342?ckey=clinical+research&rgn=0&pos=161&groupId=47693&elckey=9030239007107677529&p=4&aq=-6211648702965116313&cid=611&jobAge=676&brelb=100&bscr=54.663788&scr=54.663788"
-  },
-  {
-   "tytul": "Pharmacovigilance Associate",
-   "firma": "ICON",
-   "miejsce": "Warszawa",
-   "data": "2026-12-02",
-   "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-3666209453203126768?ckey=clinical+research&rgn=0&pos=35&groupId=47693&elckey=9030239007107677529&p=1&aq=3366585584620270757&cid=611&jobAge=676&brelb=100&bscr=87.80558&scr=87.80558"
+   "url": "https://pl.jooble.org/desc/-337951210210206342?ckey=clinical+research&rgn=0&pos=152&groupId=47693&elckey=-1694127870098251466&p=4&aq=4858680595873281814&cid=611&jobAge=700&brelb=100&bscr=50.55386&scr=50.55386"
   },
   {
    "tytul": "Pharmacovigilance Intake Specialist",
@@ -1424,23 +1375,15 @@
    "miejsce": "Warszawa",
    "data": "2026-12-02",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-6315451033163338505?ckey=pharmacovigilance&rgn=0&pos=1&groupId=47754&elckey=6450947264681144664&p=1&aq=-8172753670413007178&cid=611&jobAge=676&brelb=100&bscr=103.6425&scr=103.6425"
-  },
-  {
-   "tytul": "Senior Medical Coding Specialist",
-   "firma": "ICON",
-   "miejsce": "Warszawa",
-   "data": "2026-12-02",
-   "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-1391946998460788330?ckey=badania+kliniczne&rgn=0&pos=89&groupId=47693&elckey=3707893420699048494&p=2&aq=-3379706826909897826&cid=611&jobAge=676&brelb=100&bscr=87.46296&scr=87.46296"
+   "url": "https://pl.jooble.org/desc/-6315451033163338505?ckey=pharmacovigilance&rgn=0&pos=1&groupId=47754&elckey=-4273419612524784331&p=1&aq=-2580920966419325231&cid=611&jobAge=700&brelb=100&bscr=102.45452&scr=102.45452"
   },
   {
    "tytul": "TMF Specialist",
    "firma": "Alimentiv",
-   "miejsce": "Warszawa; Polska",
+   "miejsce": "Polska; Warszawa",
    "data": "2026-12-02",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-6939518520657142074?ckey=clinical+research+associate&rgn=0&pos=141&groupId=44867&elckey=8107215034088901191&p=3&aq=3031964737841013339&cid=611&jobAge=820&brelb=100&bscr=30.14565&scr=30.14565"
+   "url": "https://pl.jooble.org/desc/3092110973740161027?ckey=clinical+research+associate&rgn=0&pos=145&groupId=44867&elckey=-2617151843117027804&p=3&aq=-5634939137227960152&cid=611&jobAge=698&brelb=100&bscr=28.036203&scr=28.036203"
   },
   {
    "tytul": "Trial Vendor Senior Manager - Poland/ Spain/ Serbia/ Romania",
@@ -1449,7 +1392,7 @@
    "data": "2026-12-02",
    "zdalna": true,
    "inne": true,
-   "url": "https://pl.jooble.org/desc/9016544529118729401?ckey=clinical+operations&rgn=0&pos=56&groupId=62520&elckey=8752341894742387014&p=2&aq=-646362280701135868&cid=611&jobAge=676&brelb=100&bscr=57.814762&scr=57.814762"
+   "url": "https://pl.jooble.org/desc/-585406110272657572?ckey=clinical+operations&rgn=0&pos=63&groupId=62520&elckey=-1972024982463541981&p=2&aq=-5605291473376406360&cid=611&jobAge=700&brelb=100&bscr=55.376793&scr=55.376793"
   },
   {
    "tytul": "Associate Regulatory Affairs Director - Regulatory Affairs (Hematologia)",
@@ -1457,23 +1400,7 @@
    "miejsce": "Warszawa",
    "data": "2026-12-01",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-1490283258737319685?ckey=regulatory+affairs&rgn=0&pos=60&groupId=47649&elckey=-6153578682640258263&p=2&aq=-8592377886103285242&cid=611&jobAge=700&brelb=110&bscr=45.894478&scr=45.894478"
-  },
-  {
-   "tytul": "Clinical Study Assistant",
-   "firma": "ICON",
-   "miejsce": "Warszawa",
-   "data": "2026-12-01",
-   "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-6022046626678649398?ckey=clinical+research&rgn=0&pos=56&groupId=47693&elckey=9030239007107677529&p=2&aq=-8552458707416225152&cid=611&jobAge=700&brelb=100&bscr=82.59924&scr=82.59924"
-  },
-  {
-   "tytul": "Country Patient Safety Manager",
-   "firma": "Sandoz",
-   "miejsce": "Warszawa",
-   "data": "2026-12-01",
-   "zdalna": false,
-   "url": "https://pl.jooble.org/desc/7087795090325756607?ckey=patient+safety&rgn=0&pos=3&groupId=47701&elckey=6850936933207779099&p=1&aq=-7307927690471128670&cid=611&jobAge=700&brelb=10&bscr=165.8652&scr=165.8652"
+   "url": "https://pl.jooble.org/desc/-1490283258737319685?ckey=regulatory+affairs&rgn=0&pos=63&groupId=47649&elckey=1568798513863364358&p=2&aq=3168942216313334078&cid=611&jobAge=724&brelb=110&bscr=43.991783&scr=43.991783"
   },
   {
    "tytul": "Medical Director (SERM & Pharmacovigilance - Respiratory, Immunology & Inflammation) - Remote - Based in Poland",
@@ -1481,7 +1408,7 @@
    "miejsce": "Zdalna",
    "data": "2026-12-01",
    "zdalna": true,
-   "url": "https://pl.jooble.org/desc/377361508667138829?ckey=clinical+trial+manager&rgn=0&pos=69&groupId=-1815082159&elckey=-2307162479383240124&p=2&aq=-4037136290175456446&cid=611&jobAge=700&brelb=100&bscr=19.252594&scr=19.252594"
+   "url": "https://pl.jooble.org/desc/377361508667138829?ckey=clinical+trial+manager&rgn=0&pos=66&groupId=-1815082159&elckey=5415214717120382497&p=2&aq=3277712891482742148&cid=611&jobAge=724&brelb=100&bscr=18.565271&scr=18.565271"
   },
   {
    "tytul": "Regulatory Affairs Specialist",
@@ -1489,7 +1416,7 @@
    "miejsce": "Warszawa; Polska",
    "data": "2026-12-01",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/2645204138042563896?ckey=regulatory+affairs&rgn=0&pos=21&groupId=47649&elckey=-6153578682640258263&p=1&aq=-5671801072220530759&cid=611&jobAge=1036&brelb=100&bscr=58.595722&scr=58.595722"
+   "url": "https://pl.jooble.org/desc/1634251680571307301?ckey=regulatory+affairs&rgn=0&pos=24&groupId=47649&elckey=1568798513863364358&p=1&aq=-8014693405309759761&cid=611&jobAge=1060&brelb=100&bscr=55.047607&scr=55.047607"
   },
   {
    "tytul": "Scientific Director (SERM & Pharmacovigilance - Respiratory, Immunology & Inflammation) - Remote - Based in Poland",
@@ -1497,15 +1424,7 @@
    "miejsce": "Zdalna",
    "data": "2026-12-01",
    "zdalna": true,
-   "url": "https://pl.jooble.org/desc/-1857504722796183723?ckey=pharmacovigilance&rgn=0&pos=14&groupId=47754&elckey=6450947264681144664&p=1&aq=-8172753670413007178&cid=611&jobAge=700&brelb=100&bscr=78.43401&scr=78.43401"
-  },
-  {
-   "tytul": "Senior Pharmacovigilance Associate",
-   "firma": "ICON",
-   "miejsce": "Warszawa",
-   "data": "2026-12-01",
-   "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-8080285813523104210?ckey=clinical+research&rgn=0&pos=134&groupId=47693&elckey=9030239007107677529&p=3&aq=-622551835939173152&cid=611&jobAge=700&brelb=100&bscr=59.15014&scr=59.15014"
+   "url": "https://pl.jooble.org/desc/-1857504722796183723?ckey=pharmacovigilance&rgn=0&pos=13&groupId=47754&elckey=-4273419612524784331&p=1&aq=-2580920966419325231&cid=611&jobAge=724&brelb=100&bscr=77.142006&scr=77.142006"
   },
   {
    "tytul": "Pielęgniarka - Badania Kliniczne",
@@ -1513,7 +1432,7 @@
    "miejsce": "Warszawa",
    "data": "2026-11-30",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/1405084927865884675?ckey=badania+kliniczne&rgn=0&pos=192&groupId=47693&elckey=3707893420699048494&p=4&aq=-3167888458893927826&cid=611&jobAge=724&brelb=100&bscr=71.49939&scr=71.49939"
+   "url": "https://pl.jooble.org/desc/1405084927865884675?ckey=badania+kliniczne&rgn=0&pos=199&groupId=47693&elckey=-7016473456506880501&p=4&aq=2254779913617968458&cid=611&jobAge=748&brelb=100&bscr=64.94311&scr=64.94311"
   },
   {
    "tytul": "FSP Clinical Research Associate - Oncology",
@@ -1521,7 +1440,7 @@
    "miejsce": "Zdalna",
    "data": "2026-11-28",
    "zdalna": true,
-   "url": "https://pl.jooble.org/desc/6023975731981235977?ckey=badania+kliniczne&rgn=0&pos=68&groupId=47693&elckey=3707893420699048494&p=2&aq=-3379706826909897826&cid=611&jobAge=772&brelb=100&bscr=91.27469&scr=91.27469"
+   "url": "https://pl.jooble.org/desc/6023975731981235977?ckey=badania+kliniczne&rgn=0&pos=74&groupId=47693&elckey=-7016473456506880501&p=2&aq=-2388801818052777063&cid=611&jobAge=796&brelb=100&bscr=82.855644&scr=82.855644"
   },
   {
    "tytul": "Study Coordinator",
@@ -1529,15 +1448,7 @@
    "miejsce": "Poznań",
    "data": "2026-11-26",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/6556743179348780445?ckey=clinical+operations&rgn=0&pos=69&groupId=62520&elckey=8752341894742387014&p=2&aq=-646362280701135868&cid=611&jobAge=820&brelb=100&bscr=57.286503&scr=57.286503"
-  },
-  {
-   "tytul": "Global Study Lead",
-   "firma": "ICON",
-   "miejsce": "Warszawa",
-   "data": "2026-11-25",
-   "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-4002902806320529450?ckey=study+start-up&rgn=0&pos=11&groupId=0&elckey=8974852363334118563&p=1&aq=6681762591329132799&cid=611&jobAge=844&brelb=100&bscr=134.25949&scr=134.25949"
+   "url": "https://pl.jooble.org/desc/6556743179348780445?ckey=clinical+operations&rgn=0&pos=72&groupId=62520&elckey=-1972024982463541981&p=2&aq=-5605291473376406360&cid=611&jobAge=844&brelb=100&bscr=54.966873&scr=54.966873"
   },
   {
    "tytul": "Regulatory Lead, CDx & IVDs, RA Clinical Trial Unit",
@@ -1545,15 +1456,15 @@
    "miejsce": "Warszawa",
    "data": "2026-11-23",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/3670097225544554398?ckey=clinical+research&rgn=0&pos=33&groupId=47693&elckey=9030239007107677529&p=1&aq=3366585584620270757&cid=611&jobAge=892&brelb=100&bscr=88.472595&scr=88.472595"
+   "url": "https://pl.jooble.org/desc/-4507017544640805867?ckey=clinical+research&rgn=0&pos=112&groupId=47693&elckey=-1694127870098251466&p=3&aq=4001840011592763463&cid=611&jobAge=916&brelb=100&bscr=56.71606&scr=56.71606"
   },
   {
    "tytul": "Global Clinical Study Delivery Graduate Programme, Poland, 2027",
    "firma": "GSK",
-   "miejsce": "Warszawa; Poznań",
+   "miejsce": "Poznań; Warszawa",
    "data": "2026-11-20",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/6170644041434838280?ckey=clinical+research&rgn=0&pos=78&groupId=47693&elckey=9030239007107677529&p=2&aq=-8552458707416225152&cid=611&jobAge=1012&brelb=100&bscr=73.37579&scr=73.37579"
+   "url": "https://pl.jooble.org/desc/-1609946534329607491?ckey=clinical+research&rgn=0&pos=67&groupId=47693&elckey=-1694127870098251466&p=2&aq=-7813467524226856266&cid=611&jobAge=980&brelb=100&bscr=69.53874&scr=69.53874"
   },
   {
    "tytul": "Scientific Director (SERM & Pharmacovigilance - Respiratory, Immunology & Inflammation)",
@@ -1561,23 +1472,7 @@
    "miejsce": "Zdalna",
    "data": "2026-11-20",
    "zdalna": true,
-   "url": "https://pl.jooble.org/desc/-8997758391883950415?ckey=pharmacovigilance&rgn=0&pos=7&groupId=47754&elckey=6450947264681144664&p=1&aq=-8172753670413007178&cid=611&jobAge=964&brelb=100&bscr=91.52654&scr=91.52654"
-  },
-  {
-   "tytul": "Site Contracts Negotiator II (German speaker)",
-   "firma": "ICON",
-   "miejsce": "Warszawa",
-   "data": "2026-11-20",
-   "zdalna": false,
-   "url": "https://pl.jooble.org/desc/6846022134444607927?ckey=study+start-up&rgn=0&pos=54&groupId=0&elckey=8974852363334118563&p=2&aq=3385259406158846806&cid=611&jobAge=964&brelb=100&bscr=56.65638&scr=56.65638"
-  },
-  {
-   "tytul": "Global Clinical Project Manager - Vendor Management Expert (home-based in Poland)",
-   "firma": "IQVIA",
-   "miejsce": "Warszawa",
-   "data": "2026-11-19",
-   "zdalna": true,
-   "url": "https://pl.jooble.org/desc/781084521652843483?ckey=clinical+trial+manager&rgn=0&pos=9&groupId=-1815082159&elckey=-2307162479383240124&p=1&aq=-7432950164745037036&cid=611&jobAge=980&brelb=100&bscr=116.60477&scr=116.60477"
+   "url": "https://pl.jooble.org/desc/3211208029690574853?ckey=pharmacovigilance&rgn=0&pos=3&groupId=47754&elckey=-4273419612524784331&p=1&aq=-2580920966419325231&cid=611&jobAge=988&brelb=100&bscr=91.07304&scr=91.07304"
   },
   {
    "tytul": "Koordynator Badań Klinicznych",
@@ -1585,7 +1480,7 @@
    "miejsce": "Gdańsk",
    "data": "2026-11-19",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/1763930889908475505?ckey=badania+kliniczne&rgn=0&pos=60&groupId=47693&elckey=3707893420699048494&p=2&aq=-3379706826909897826&cid=611&jobAge=988&brelb=100&bscr=92.28549&scr=92.28549"
+   "url": "https://pl.jooble.org/desc/1763930889908475505?ckey=badania+kliniczne&rgn=0&pos=47&groupId=47693&elckey=-7016473456506880501&p=1&aq=-6525745753725763118&cid=611&jobAge=1012&brelb=100&bscr=86.344505&scr=86.344505"
   },
   {
    "tytul": "Medical Director (SERM & Pharmacovigilance - Respiratory, Immunology & Inflammation)",
@@ -1593,7 +1488,7 @@
    "miejsce": "Zdalna",
    "data": "2026-11-19",
    "zdalna": true,
-   "url": "https://pl.jooble.org/desc/1158904836356028257?ckey=clinical+trial+manager&rgn=0&pos=72&groupId=-1815082159&elckey=-2307162479383240124&p=2&aq=-4037136290175456446&cid=611&jobAge=988&brelb=100&bscr=19.252594&scr=19.252594"
+   "url": "https://pl.jooble.org/desc/-3833499666132863717?ckey=clinical+trial+manager&rgn=0&pos=75&groupId=-1815082159&elckey=5415214717120382497&p=2&aq=3277712891482742148&cid=611&jobAge=1012&brelb=100&bscr=18.040806&scr=18.040806"
   },
   {
    "tytul": "Senior Clinical Data Manager",
@@ -1601,7 +1496,7 @@
    "miejsce": "Warszawa",
    "data": "2026-11-18",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-4556187816801320522?ckey=clinical+trial+manager&rgn=0&pos=31&groupId=-1815082159&elckey=-2307162479383240124&p=1&aq=-7432950164745037036&cid=611&jobAge=1012&brelb=100&bscr=52.347664&scr=52.347664"
+   "url": "https://pl.jooble.org/desc/7960951402106551292?ckey=clinical+trial+manager&rgn=0&pos=29&groupId=-1815082159&elckey=5415214717120382497&p=1&aq=-2620251805287231442&cid=611&jobAge=1036&brelb=100&bscr=49.539124&scr=49.539124"
   },
   {
    "tytul": "Site Contracts & Budget Manager (Poland)",
@@ -1609,7 +1504,7 @@
    "miejsce": "Warszawa",
    "data": "2026-11-18",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/2597582893785167931?ckey=clinical+operations&rgn=0&pos=94&groupId=62520&elckey=8752341894742387014&p=2&aq=-646362280701135868&cid=611&jobAge=1012&brelb=100&bscr=55.36259&scr=55.36259"
+   "url": "https://pl.jooble.org/desc/-2331368040441973390?ckey=clinical+operations&rgn=0&pos=94&groupId=62520&elckey=-1972024982463541981&p=2&aq=-5605291473376406360&cid=611&jobAge=1036&brelb=100&bscr=53.260536&scr=53.260536"
   },
   {
    "tytul": "Sr. Manager, Investigator Site Budgets & Contracts",
@@ -1617,7 +1512,7 @@
    "miejsce": "Warszawa",
    "data": "2026-11-11",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-6289254156400876395?ckey=clinical+research&rgn=0&pos=128&groupId=47693&elckey=9030239007107677529&p=3&aq=-622551835939173152&cid=611&jobAge=1172&brelb=100&bscr=59.76502&scr=59.76502"
+   "url": "https://pl.jooble.org/desc/-6289254156400876395?ckey=clinical+research&rgn=0&pos=116&groupId=47693&elckey=-1694127870098251466&p=3&aq=4001840011592763463&cid=611&jobAge=1196&brelb=100&bscr=55.94863&scr=55.94863"
   },
   {
    "tytul": "Clinical Research Associate",
@@ -1625,7 +1520,7 @@
    "miejsce": "Polska",
    "data": "2026-11-10",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/6646658497582838643?ckey=badania+kliniczne&rgn=0&pos=95&groupId=47693&elckey=3707893420699048494&p=2&aq=-3379706826909897826&cid=611&jobAge=1204&brelb=100&bscr=86.77217&scr=86.77217"
+   "url": "https://pl.jooble.org/desc/6646658497582838643?ckey=badania+kliniczne&rgn=0&pos=84&groupId=47693&elckey=-7016473456506880501&p=2&aq=-2388801818052777063&cid=611&jobAge=1228&brelb=100&bscr=81.32785&scr=81.32785"
   },
   {
    "tytul": "Clinical Independent Rater for Clinical Trial - Polish Speaking",
@@ -1633,7 +1528,7 @@
    "miejsce": "Warszawa",
    "data": "2026-11-08",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-8981809621386946649?ckey=koordynator+bada%c5%84+klinicznych&rgn=0&pos=11&groupId=43861&elckey=5333498716082803014&p=1&aq=-3104500097556645518&cid=611&jobAge=1244&brelb=100&bscr=55.01558&scr=55.01558"
+   "url": "https://pl.jooble.org/desc/-8981809621386946649?ckey=koordynator+bada%c5%84+klinicznych&rgn=0&pos=10&groupId=43861&elckey=-5390868161123125981&p=1&aq=-6674890332964416653&cid=611&jobAge=1268&brelb=100&bscr=53.092194&scr=53.092194"
   },
   {
    "tytul": "Local Contact for Pharmacovigilance with Estonian and English language",
@@ -1641,7 +1536,7 @@
    "miejsce": "Warszawa",
    "data": "2026-11-08",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-650639609637511961?ckey=pharmacovigilance&rgn=0&pos=11&groupId=47754&elckey=6450947264681144664&p=1&aq=-8172753670413007178&cid=611&jobAge=1244&brelb=100&bscr=87.72075&scr=87.72075"
+   "url": "https://pl.jooble.org/desc/-650639609637511961?ckey=pharmacovigilance&rgn=0&pos=9&groupId=47754&elckey=-4273419612524784331&p=1&aq=-2580920966419325231&cid=611&jobAge=1268&brelb=100&bscr=84.86669&scr=84.86669"
   },
   {
    "tytul": "Medical Director - Oncology , Sponsor Dedicated (Home-Based)",
@@ -1649,7 +1544,7 @@
    "miejsce": "Warszawa",
    "data": "2026-11-08",
    "zdalna": true,
-   "url": "https://pl.jooble.org/desc/-1831036535107182952?ckey=clinical+research&rgn=0&pos=186&groupId=47693&elckey=9030239007107677529&p=4&aq=-6211648702965116313&cid=611&jobAge=1244&brelb=100&bscr=51.729733&scr=51.729733"
+   "url": "https://pl.jooble.org/desc/-1831036535107182952?ckey=clinical+research&rgn=0&pos=196&groupId=47693&elckey=-1694127870098251466&p=4&aq=4858680595873281814&cid=611&jobAge=1268&brelb=100&bscr=45.65518&scr=45.65518"
   },
   {
    "tytul": "Senior Clinical Project Manager",
@@ -1657,23 +1552,15 @@
    "miejsce": "Warszawa",
    "data": "2026-11-08",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/-5873761914675159387?ckey=clinical+trial+manager&rgn=0&pos=7&groupId=-1815082159&elckey=-2307162479383240124&p=1&aq=-7432950164745037036&cid=611&jobAge=1244&brelb=100&bscr=133.57079&scr=133.57079"
+   "url": "https://pl.jooble.org/desc/-5873761914675159387?ckey=clinical+trial+manager&rgn=0&pos=7&groupId=-1815082159&elckey=5415214717120382497&p=1&aq=-2620251805287231442&cid=611&jobAge=1268&brelb=100&bscr=125.258286&scr=125.258286"
   },
   {
-   "tytul": "Senior Site Contracts Associate, IQVIA Biotech - Poland",
-   "firma": "IQVIA",
-   "miejsce": "Warszawa",
-   "data": "2026-11-08",
-   "zdalna": false,
-   "url": "https://pl.jooble.org/desc/4857231654141357858?ckey=study+start-up&rgn=0&pos=68&groupId=0&elckey=8974852363334118563&p=2&aq=3385259406158846806&cid=611&jobAge=1244&brelb=100&bscr=56.430016&scr=56.430016"
-  },
-  {
-   "tytul": "Senior Clinical Project Manager (Renal, Obesity, MASH) - Global Study Leadership - Poland",
-   "firma": "IQVIA",
+   "tytul": "Senior Specialist, Pharmacovigilance Global Case Management",
+   "firma": "Moderna",
    "miejsce": "Warszawa",
    "data": "2026-11-05",
    "zdalna": false,
-   "url": "https://pl.jooble.org/desc/7268194893201063824?ckey=clinical+research&rgn=0&pos=149&groupId=47693&elckey=9030239007107677529&p=3&aq=-622551835939173152&cid=611&jobAge=1316&brelb=100&bscr=56.518925&scr=56.518925"
+   "url": "https://pl.jooble.org/desc/-3608866507941320088?ckey=pharmacovigilance&rgn=0&pos=15&groupId=47754&elckey=-4273419612524784331&p=1&aq=-2580920966419325231&cid=611&jobAge=1340&brelb=100&bscr=72.03075&scr=72.03075"
   }
  ]
 }
