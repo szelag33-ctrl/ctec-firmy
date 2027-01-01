@@ -1,6 +1,6 @@
 {
- "zaktualizowano": "2027-01-01T04:38:25.613Z",
- "ofert": 300,
+ "zaktualizowano": "2027-01-01T08:17:06.066Z",
+ "ofert": 305,
  "firmy": [
   {
    "nazwa": "Polpharma",
@@ -94,21 +94,21 @@
    "odwiedzone": 9,
    "oferty": [
     {
-     "tytul": "Regulatory Affairs Consultant - CMC Bio/Plasma Products (Home Based)",
-     "miasta": [],
-     "data": "2026-12-29",
-     "inne": true,
-     "zdalna": true,
-     "url": "https://jobs.parexel.com/en/job/italy/regulatory-affairs-consultant-cmc-bio-plasma-products-home-based/877/105210400832",
-     "widziana": "2027-01-01"
-    },
-    {
      "tytul": "Principal Regulatory Affairs Consultant - Home based",
      "miasta": [],
      "data": "2026-12-31",
      "inne": true,
      "zdalna": true,
      "url": "https://jobs.parexel.com/en/job/poland/principal-regulatory-affairs-consultant-home-based/877/105288937168",
+     "widziana": "2027-01-01"
+    },
+    {
+     "tytul": "Regulatory Affairs Consultant - CMC Bio/Plasma Products (Home Based)",
+     "miasta": [],
+     "data": "2026-12-29",
+     "inne": true,
+     "zdalna": true,
+     "url": "https://jobs.parexel.com/en/job/italy/regulatory-affairs-consultant-cmc-bio-plasma-products-home-based/877/105210400832",
      "widziana": "2027-01-01"
     },
     {
@@ -304,6 +304,15 @@
      "widziana": "2027-01-01"
     },
     {
+     "tytul": "Central Monitor II (Senior Data Surveillance Analyst) - Spain / Poland / Serbia - FSP",
+     "miasta": [],
+     "data": "2026-12-30",
+     "inne": true,
+     "zdalna": true,
+     "url": "https://jobs.parexel.com/en/job/spain/central-monitor-ii-senior-data-surveillance-analyst-spain-poland-serbia-fsp/877/105255239456",
+     "widziana": "2027-01-01"
+    },
+    {
      "tytul": "Associate Site Payment Lead/SPL - WRITTEN FRENCH FLUENCY",
      "miasta": [],
      "data": "2026-12-24",
@@ -331,15 +340,6 @@
      "widziana": "2027-01-01"
     },
     {
-     "tytul": "Central Monitor II (Senior Data Surveillance Analyst) - Spain / Poland / Serbia - FSP",
-     "miasta": [],
-     "data": "2026-12-30",
-     "inne": true,
-     "zdalna": true,
-     "url": "https://jobs.parexel.com/en/job/spain/central-monitor-ii-senior-data-surveillance-analyst-spain-poland-serbia-fsp/877/105255239456",
-     "widziana": "2027-01-01"
-    },
-    {
      "tytul": "Site Start Up EUCTR II - Poland/Spain/Romania/Serbia - FSP",
      "url": "https://www.linkedin.com/jobs/view/4498602769/",
      "miasta": [],
@@ -358,7 +358,7 @@
     }
    ],
    "tytul": "Search Poland Jobs at Parexel",
-   "kandydatow": 85,
+   "kandydatow": 82,
    "ok": true,
    "ostatnio": "2027-01-01"
   },
@@ -367,6 +367,22 @@
    "stan": "HTTP 429",
    "odwiedzone": 1,
    "oferty": [
+    {
+     "tytul": "Clinical Lead II - GenMed",
+     "url": "https://www.linkedin.com/jobs/view/4500258094/",
+     "miasta": [],
+     "data": "2026-12-31",
+     "inne": false,
+     "widziana": "2027-01-01"
+    },
+    {
+     "tytul": "Clinical Lead II - Neurology",
+     "url": "https://www.linkedin.com/jobs/view/4500259077/",
+     "miasta": [],
+     "data": "2026-12-31",
+     "inne": false,
+     "widziana": "2027-01-01"
+    },
     {
      "tytul": "Clinical Lead II - Dermatology",
      "url": "https://www.linkedin.com/jobs/view/4482700586/",
@@ -460,14 +476,14 @@
    "odwiedzone": 4,
    "oferty": [
     {
-     "tytul": "Process Lead",
+     "tytul": "Global Study Manager",
      "miasta": [
       "Warszawa"
      ],
-     "data": "2026-12-23",
-     "inne": false,
+     "data": "2026-12-21",
+     "inne": true,
      "zdalna": false,
-     "url": "https://careers.iconplc.com/job/warsaw/process-lead/3784/48019786880",
+     "url": "https://careers.iconplc.com/job/barcelona/global-study-manager/3784/46565685504",
      "widziana": "2027-01-01"
     },
     {
@@ -502,17 +518,6 @@
      "inne": true,
      "zdalna": false,
      "url": "https://careers.iconplc.com/job/bucharest/senior-clinical-trial-manager-biotech/3784/46672263168",
-     "widziana": "2027-01-01"
-    },
-    {
-     "tytul": "Global Study Manager",
-     "miasta": [
-      "Warszawa"
-     ],
-     "data": "2026-10-21",
-     "inne": true,
-     "zdalna": false,
-     "url": "https://careers.iconplc.com/job/madrid/global-study-manager/3784/46562888128",
      "widziana": "2027-01-01"
     },
     {
@@ -706,15 +711,26 @@
      "widziana": "2027-01-01"
     },
     {
+     "tytul": "Process Lead",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-23",
+     "inne": false,
+     "zdalna": false,
+     "url": "https://careers.iconplc.com/job/warsaw/process-lead/3784/48019786880",
+     "widziana": "2027-01-01"
+    },
+    {
      "tytul": "Global Study Manager",
      "miasta": [
       "Warszawa"
      ],
-     "data": "2026-12-21",
+     "data": "2026-10-21",
      "inne": true,
      "zdalna": false,
-     "url": "https://careers.iconplc.com/job/barcelona/global-study-manager/3784/46565685504",
-     "widziana": "2026-12-31"
+     "url": "https://careers.iconplc.com/job/madrid/global-study-manager/3784/46562888128",
+     "widziana": "2027-01-01"
     },
     {
      "tytul": "Clinical Operations Manager",
@@ -1938,7 +1954,18 @@
    "nazwa": "Bayer",
    "stan": "HTTP 429",
    "odwiedzone": 1,
-   "oferty": [],
+   "oferty": [
+    {
+     "tytul": "Senior Product Specialist - Clinical Data Systems",
+     "url": "https://www.linkedin.com/jobs/view/4499845716/",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-31",
+     "inne": false,
+     "widziana": "2027-01-01"
+    }
+   ],
    "tytul": "Bayer Careers",
    "kandydatow": 5,
    "ok": true,
@@ -3244,7 +3271,7 @@
    "odwiedzone": 5,
    "oferty": [],
    "tytul": "Aktualne oferty pracy | Centrum Medyczne Medicover",
-   "kandydatow": 46,
+   "kandydatow": 48,
    "ok": true,
    "ostatnio": "2027-01-01"
   },
@@ -3260,11 +3287,11 @@
   },
   {
    "nazwa": "Warszawski Uniwersytet Medyczny",
-   "stan": "HTTP 403",
+   "stan": "",
    "odwiedzone": 5,
    "oferty": [],
    "tytul": "Biuletyn Informacji Publicznej Warszawskiego Uniwersytetu Medycznego",
-   "kandydatow": 14,
+   "kandydatow": 4,
    "ok": true,
    "ostatnio": "2027-01-01"
   },
@@ -3366,12 +3393,13 @@
   },
   {
    "nazwa": "Uniwersytecki Szpital Kliniczny (Wrocław)",
-   "stan": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.usk.wroc.pl/",
-   "odwiedzone": 0,
+   "stan": "",
+   "odwiedzone": 5,
    "oferty": [],
+   "tytul": "Uniwersytecki Szpital Kliniczny we Wrocławiu",
    "kandydatow": 0,
-   "ok": false,
-   "ostatnio": "2026-12-31"
+   "ok": true,
+   "ostatnio": "2027-01-01"
   },
   {
    "nazwa": "Szpital Uniwersytecki (Kraków)",
@@ -3406,7 +3434,7 @@
   {
    "nazwa": "Uniwersytet Medyczny w Łodzi",
    "stan": "",
-   "odwiedzone": 5,
+   "odwiedzone": 4,
    "oferty": [],
    "tytul": "Uniwersytet Medyczny w Łodzi - największa uczelnia medyczna w Polsce",
    "kandydatow": 2,
@@ -3722,7 +3750,7 @@
      "miasta": [
       "Warszawa"
      ],
-     "data": "2026-12-31",
+     "data": "2027-01-01",
      "inne": true,
      "zdalna": false,
      "url": "https://careers.fortrea.com/us/en/job/264734/Principal-Biostatistician",
@@ -3830,7 +3858,7 @@
    ],
    "mapa": 0,
    "tytul": "Careers at Fortrea | Fortrea Jobs",
-   "kandydatow": 63,
+   "kandydatow": 64,
    "ok": true,
    "ostatnio": "2027-01-01"
   },
@@ -4096,12 +4124,13 @@
   },
   {
    "nazwa": "Balton",
-   "stan": "page.goto: Timeout 25000ms exceeded.",
-   "odwiedzone": 0,
+   "stan": "",
+   "odwiedzone": 4,
    "oferty": [],
-   "kandydatow": 0,
-   "ok": false,
-   "ostatnio": "2026-12-31"
+   "tytul": "Strona główna Balton - Producent wyrobów medycznych jednorazowego użytku",
+   "kandydatow": 1,
+   "ok": true,
+   "ostatnio": "2027-01-01"
   },
   {
    "nazwa": "ChM",
@@ -4235,7 +4264,7 @@
    "odwiedzone": 5,
    "oferty": [],
    "tytul": "Strona główna - Penta Hospitals Polska",
-   "kandydatow": 11,
+   "kandydatow": 16,
    "ok": true,
    "ostatnio": "2027-01-01"
   },
@@ -4730,7 +4759,7 @@
    "odwiedzone": 9,
    "oferty": [],
    "tytul": "ONE STADA CAREER PORTAL",
-   "kandydatow": 11,
+   "kandydatow": 12,
    "ok": true,
    "ostatnio": "2027-01-01"
   },
@@ -5018,7 +5047,7 @@
     }
    ],
    "tytul": "Careers - Join Allucent and Build a Successful Future",
-   "kandydatow": 71,
+   "kandydatow": 80,
    "ok": true,
    "ostatnio": "2027-01-01"
   },
@@ -5087,7 +5116,7 @@
    "odwiedzone": 9,
    "oferty": [],
    "tytul": "Careers at Medidata | Join Our Team",
-   "kandydatow": 45,
+   "kandydatow": 44,
    "ok": true,
    "ostatnio": "2027-01-01"
   },
@@ -5130,7 +5159,7 @@
    "odwiedzone": 9,
    "oferty": [],
    "tytul": "Join Excelya: the global CRO that puts you first",
-   "kandydatow": 35,
+   "kandydatow": 44,
    "ok": true,
    "ostatnio": "2027-01-01"
   },
@@ -5150,7 +5179,7 @@
    "odwiedzone": 9,
    "oferty": [],
    "tytul": "Labcorp Careers",
-   "kandydatow": 22,
+   "kandydatow": 12,
    "ok": true,
    "ostatnio": "2027-01-01"
   },
@@ -5182,6 +5211,42 @@
    "mapa": 0,
    "kandydatow": 0,
    "ok": false
+  },
+  {
+   "nazwa": "Takeda (LinkedIn)",
+   "stan": "",
+   "zrodlo": "powiadomienia",
+   "oferty": [
+    {
+     "tytul": "Manager, Site Start up",
+     "url": "https://www.linkedin.com/jobs/view/4481828232/",
+     "miasta": [
+      "Warszawa"
+     ],
+     "data": "2026-12-31",
+     "inne": false,
+     "widziana": "2027-01-01"
+    }
+   ],
+   "ok": true,
+   "ostatnio": "2027-01-01"
+  },
+  {
+   "nazwa": "Syneos Health (LinkedIn)",
+   "stan": "",
+   "zrodlo": "powiadomienia",
+   "oferty": [
+    {
+     "tytul": "Senior Project Manager - Sponsor-dedicated (Poland, UK, Spain, Italy, France, Germany, Bulgaria)",
+     "url": "https://www.linkedin.com/jobs/view/4507341766/",
+     "miasta": [],
+     "data": "2026-12-31",
+     "inne": false,
+     "widziana": "2027-01-01"
+    }
+   ],
+   "ok": true,
+   "ostatnio": "2027-01-01"
   },
   {
    "nazwa": "Thermo Fisher Scientific (LinkedIn)",
