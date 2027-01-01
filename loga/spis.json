@@ -2056,6 +2056,12 @@
   "wer": 2,
   "plik": "5b51fa0b432c.png"
  },
+ "ośrodek badań klinicznych clinsante": {
+  "adres": "",
+  "dnia": "2027-01-01",
+  "stan": "nieznany adres",
+  "wer": 3
+ },
  "parexel": {
   "adres": "https://www.parexel.com/",
   "dnia": "2026-12-24",
@@ -2210,6 +2216,12 @@
   "stan": "ok",
   "plik": "1db2e5c6ae30.png"
  },
+ "premium plus poland": {
+  "adres": "",
+  "dnia": "2027-01-01",
+  "stan": "nieznany adres",
+  "wer": 3
+ },
  "primevigilance": {
   "adres": "https://primevigilance.com/",
   "dnia": "2026-12-24",
@@ -2247,12 +2259,6 @@
   "dnia": "2026-12-24",
   "stan": "ok",
   "plik": "ca808dc16baa.png"
- },
- "qbd group": {
-  "adres": "",
-  "dnia": "2026-12-31",
-  "stan": "nieznany adres",
-  "wer": 3
  },
  "quanticate": {
   "adres": "https://www.quanticate.com/",
