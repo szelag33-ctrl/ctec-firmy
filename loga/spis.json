@@ -2260,6 +2260,12 @@
   "stan": "ok",
   "plik": "ca808dc16baa.png"
  },
+ "qbd group": {
+  "adres": "",
+  "dnia": "2027-01-02",
+  "stan": "nieznany adres",
+  "wer": 3
+ },
  "quanticate": {
   "adres": "https://www.quanticate.com/",
   "dnia": "2026-12-24",
@@ -2651,6 +2657,12 @@
   "dnia": "2026-12-24",
   "stan": "ok",
   "plik": "70eb64d70386.png"
+ },
+ "urząd pracy miasta stołecznego warszawy": {
+  "adres": "",
+  "dnia": "2027-01-02",
+  "stan": "nieznany adres",
+  "wer": 3
  },
  "urząd rejestracji produktów leczniczych": {
   "adres": "https://www.urpl.gov.pl/",
